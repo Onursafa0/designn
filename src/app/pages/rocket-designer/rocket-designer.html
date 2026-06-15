@@ -1,0 +1,2421 @@
+<div class="page-container">
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Left Panel - Controls -->
+        <aside class="component-panel" #componentPanel>
+            <h2>{{ 'designStudio.rocketComponents' | translate }}</h2>
+
+            <!-- Minimal Component Boxes -->
+            <div class="component-boxes-container">
+                <!-- Nose Cone Box -->
+                <div class="component-box" id="noseConeBox" (click)="openNoseConeModal()">
+                    <div class="component-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M12 3L4 21h16L12 3z"></path>
+                        </svg>
+                    </div>
+                    <div class="component-name">{{ 'designStudio.noseCone' | translate }}</div>
+                    <div class="component-status" id="noseConeStatus"></div>
+                </div>
+
+                <!-- Body Components Box -->
+                <div class="component-box" id="bodyComponentsBox" (click)="openBodyComponentsModal()">
+                    <div class="component-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                            <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"></path>
+                        </svg>
+                    </div>
+                    <div class="component-name">{{ 'designStudio.bodyComponents' | translate }}</div>
+                    <div class="component-status" id="bodyComponentsStatus"></div>
+                </div>
+
+                <!-- Internal Components Box -->
+                <div class="component-box" id="internalComponentsBox" (click)="openInternalComponentsModal()">
+                    <div class="component-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z">
+                            </path>
+                            <polyline points="3.27 6.96 12 12.01 20.73 6.96"></polyline>
+                            <line x1="12" y1="22.08" x2="12" y2="12"></line>
+                        </svg>
+                    </div>
+                    <div class="component-name">{{ 'designStudio.internalComponents' | translate }}</div>
+                    <div class="component-status" id="internalComponentsStatus"></div>
+                </div>
+
+                <!-- Fins Box -->
+                <div class="component-box" id="finsBox" (click)="openFinsModal()">
+                    <div class="component-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M3 3L21 3L21 21L3 3z"></path>
+                        </svg>
+                    </div>
+                    <div class="component-name">{{ 'designStudio.fins' | translate }}</div>
+                    <div class="component-status" id="finsStatus"></div>
+                </div>
+
+                <!-- Engine Box -->
+                <div class="component-box" id="engineBox" (click)="openEngineModal()">
+                    <div class="component-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-linecap="round" stroke-linejoin="round">
+                            <path
+                                d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.066 2.573c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.573 1.066c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.066-2.573c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.573-1.066z">
+                            </path>
+                            <path d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        </svg>
+                    </div>
+                    <div class="component-name">{{ 'designStudio.engine' | translate }}</div>
+                    <div class="component-status" id="engineStatus"></div>
+                </div>
+            </div>
+
+            <!-- Separator Line -->
+            <div class="component-section-divider"></div>
+
+            <div class="desktop-action-stack">
+                <!-- Action Buttons -->
+                <div class="action-buttons-card">
+                    <div class="action-buttons">
+                        <button id="resetBtn" class="btn btn-secondary">{{ 'designStudio.reset' | translate }}</button>
+                        <button id="importBtn" class="btn btn-primary">{{ 'designStudio.import' | translate }}</button>
+                        <button id="exportBtn" class="btn btn-primary">{{ 'designStudio.export' | translate }}</button>
+                        <input type="file" id="importFileInput" accept=".json" style="display: none;">
+                    </div>
+                </div>
+
+                <!-- PDF Report Buttons -->
+                <div class="pdf-report-buttons action-buttons" style="margin-top: 1rem;">
+                    <button class="btn-pdf action-btn-pdf" id="designReportBtn">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        {{ 'designStudio.designReport' | translate }}
+                    </button>
+                    <button class="btn-pdf action-btn-pdf" id="analysisReportBtn">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        {{ 'designStudio.analysisReport' | translate }}
+                    </button>
+                </div>
+
+                <!-- User Manual Button -->
+                <div class="action-buttons-card" style="margin-top: 1rem;">
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" (click)="openPdfModal()" style="width: 100%;">
+                            <i class="bi bi-book"></i>
+                            {{ 'designStudio.userManual' | translate }}
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Canvas Area -->
+        <main class="canvas-area">
+            <div class="canvas-container" #canvasCard>
+                <div class="canvas-wrapper">
+                    <div class="scale-y">
+                        <span class="scale-label">{{ 'designStudio.scaleY' | translate }}</span>
+                    </div>
+                    <div class="scale-x">
+                        <span class="scale-label">{{ 'designStudio.scaleX' | translate }}</span>
+                    </div>
+                    <canvas id="rocketCanvas" width="800" height="600"></canvas>
+                </div>
+            </div>
+        </main>
+
+        <!-- Right Panel - Component List -->
+        <aside id="component-list-panel" class="component-list-panel" #componentListPanel>
+            <!-- Component Tree -->
+            <div class="component-section">
+                <div class="component-section-header">
+                    <h3>{{ 'designStudio.componentTree' | translate }}</h3>
+                    <button class="paste-global-btn" [disabled]="!hasCopiedComponent()" (click)="pasteGlobal($event)">
+                        {{ 'designStudio.paste' | translate }}
+                    </button>
+                </div>
+                <div class="component-tree-container">
+                    <div class="custom-tree">
+                        <ng-container *ngFor="let node of componentTreeData; trackBy: trackByNode">
+                            <div class="tree-node" [class.expanded]="isExpanded(node.treeId)">
+                                <!-- Node content -->
+                                <div class="tree-node-content" (click)="onComponentSelect(node)"
+                                    (dragover)="onTreeDragOver($event, node)"
+                                    (dragleave)="onTreeDragLeave($event, node)" (drop)="onTreeDrop($event, node)"
+                                    [attr.data-tree-id]="node.treeId"
+                                    [class.tree-drop-target]="treeDragOverId === node.treeId">
+                                    <div class="tree-drag-handle-col">
+                                        <span *ngIf="canDragTreeNode(node)" class="tree-drag-handle" draggable="true"
+                                            (dragstart)="onTreeDragStart($event, node)" (dragend)="onTreeDragEnd()"
+                                            (click)="$event.stopPropagation()"
+                                            [attr.title]="'designStudio.treeDragSort' | translate">⠿</span>
+                                    </div>
+                                    <!-- Expand/collapse button for nodes with children -->
+                                    <button *ngIf="hasChildren(node)" class="expand-btn"
+                                        (click)="toggleNode(node.treeId); $event.stopPropagation()"
+                                        [attr.aria-label]="'Toggle ' + node.name">
+                                        <span class="expand-icon">{{isExpanded(node.treeId) ? '▼' : '▶'}}</span>
+                                    </button>
+                                    <!-- Spacer for leaf nodes -->
+                                    <span *ngIf="!hasChildren(node)" class="leaf-spacer"></span>
+
+                                    <input *ngIf="treeRenamingId === node.treeId" id="tree-node-rename-input"
+                                        class="node-rename-input" type="text" [value]="treeRenameValue"
+                                        (input)="onTreeRenameInput($event)" (blur)="onTreeRenameBlur()"
+                                        (keydown)="onTreeRenameKeydown($event)" (click)="$event.stopPropagation()" />
+                                    <ng-container *ngIf="treeRenamingId !== node.treeId">
+                                        <span class="node-name">{{node.name}}</span>
+                                        <button type="button" class="tree-rename-btn"
+                                            *ngIf="canRenameTreeNode(node)"
+                                            (click)="startTreeRename(node, $event)" [attr.title]="'designStudio.rename' | translate">✎</button>
+                                    </ng-container>
+
+                                    <div *ngIf="node.component" class="tree-node-actions"
+                                        (click)="$event.stopPropagation()">
+                                        <button *ngIf="!isNonDeletable(node)" class="delete-btn"
+                                            (click)="onComponentDelete(node); $event.stopPropagation()"
+                                            [attr.title]="'designStudio.deleteComponent' | translate">
+                                            🗑️
+                                        </button>
+                                        <div class="node-menu-wrapper">
+                                            <button class="action-menu-btn" (click)="toggleActionMenu(node, $event)"
+                                                [attr.title]="'designStudio.menuCopyPasteEdit' | translate">
+                                                ⋮
+                                            </button>
+                                            <div class="action-menu" *ngIf="isActionMenuOpen(node)">
+                                                <button class="action-menu-item"
+                                                    (click)="copyComponent(node, $event)">{{ 'designStudio.copy' | translate }}</button>
+                                                <button class="action-menu-item"
+                                                    (click)="startTreeRename(node, $event)">{{ 'designStudio.renameAction' | translate }}</button>
+                                                <button class="action-menu-item"
+                                                    (click)="openEditFromTree(node, $event)">{{ 'designStudio.edit' | translate }}</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Children nodes -->
+                                <div *ngIf="hasChildren(node) && isExpanded(node.treeId)" class="tree-children">
+                                    <ng-container *ngFor="let child of node.children; trackBy: trackByNode">
+                                        <div class="tree-node child-node" [class.expanded]="isExpanded(child.treeId)">
+                                            <!-- Child node content -->
+                                            <div class="tree-node-content" (click)="onComponentSelect(child)"
+                                                (dragover)="onTreeDragOver($event, child)"
+                                                (dragleave)="onTreeDragLeave($event, child)"
+                                                (drop)="onTreeDrop($event, child)"
+                                                [attr.data-tree-id]="child.treeId"
+                                                [class.tree-drop-target]="treeDragOverId === child.treeId">
+                                                <div class="tree-drag-handle-col">
+                                                    <span *ngIf="canDragTreeNode(child)" class="tree-drag-handle"
+                                                        draggable="true"
+                                                        (dragstart)="onTreeDragStart($event, child)"
+                                                        (dragend)="onTreeDragEnd()" (click)="$event.stopPropagation()"
+                                                        [attr.title]="'designStudio.treeDragSort' | translate">⠿</span>
+                                                </div>
+                                                <!-- Expand/collapse button for child nodes with children -->
+                                                <button *ngIf="hasChildren(child)" class="expand-btn"
+                                                    (click)="toggleNode(child.treeId); $event.stopPropagation()"
+                                                    [attr.aria-label]="'Toggle ' + child.name">
+                                                    <span class="expand-icon">{{isExpanded(child.treeId) ? '▼' :
+                                                        '▶'}}</span>
+                                                </button>
+                                                <!-- Spacer for leaf child nodes -->
+                                                <span *ngIf="!hasChildren(child)" class="leaf-spacer"></span>
+
+                                                <input *ngIf="treeRenamingId === child.treeId" id="tree-node-rename-input"
+                                                    class="node-rename-input" type="text" [value]="treeRenameValue"
+                                                    (input)="onTreeRenameInput($event)" (blur)="onTreeRenameBlur()"
+                                                    (keydown)="onTreeRenameKeydown($event)"
+                                                    (click)="$event.stopPropagation()" />
+                                                <ng-container *ngIf="treeRenamingId !== child.treeId">
+                                                    <span class="node-name">{{child.name}}</span>
+                                                    <button type="button" class="tree-rename-btn"
+                                                        *ngIf="canRenameTreeNode(child)"
+                                                        (click)="startTreeRename(child, $event)"
+                                                        [attr.title]="'designStudio.rename' | translate">✎</button>
+                                                </ng-container>
+
+                                                <div *ngIf="child.component" class="tree-node-actions"
+                                                    (click)="$event.stopPropagation()">
+                                                    <button *ngIf="!isNonDeletable(child)" class="delete-btn"
+                                                        (click)="onComponentDelete(child); $event.stopPropagation()"
+                                                        [attr.title]="'designStudio.deleteComponent' | translate">
+                                                        🗑️
+                                                    </button>
+                                                    <div class="node-menu-wrapper">
+                                                        <button class="action-menu-btn"
+                                                            (click)="toggleActionMenu(child, $event)"
+                                                            [attr.title]="'designStudio.menuCopyPasteEdit' | translate">
+                                                            ⋮
+                                                        </button>
+                                                        <div class="action-menu" *ngIf="isActionMenuOpen(child)">
+                                                            <button class="action-menu-item"
+                                                                (click)="copyComponent(child, $event)">{{ 'designStudio.copy' | translate }}</button>
+                                                            <button class="action-menu-item"
+                                                                (click)="startTreeRename(child, $event)">{{ 'designStudio.renameAction' | translate }}</button>
+                                                            <button class="action-menu-item"
+                                                                (click)="openEditFromTree(child, $event)">{{ 'designStudio.edit' | translate }}</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+
+                                            <!-- Grandchildren nodes (if any) -->
+                                            <div *ngIf="hasChildren(child) && isExpanded(child.treeId)"
+                                                class="tree-children">
+                                                <ng-container
+                                                    *ngFor="let grandchild of child.children; trackBy: trackByNode">
+                                                    <div class="tree-node grandchild-node"
+                                                        (click)="onComponentSelect(grandchild)">
+                                                        <div class="tree-node-content"
+                                                            (dragover)="onTreeDragOver($event, grandchild)"
+                                                            (dragleave)="onTreeDragLeave($event, grandchild)"
+                                                            (drop)="onTreeDrop($event, grandchild)"
+                                                            [attr.data-tree-id]="grandchild.treeId"
+                                                            [class.tree-drop-target]="treeDragOverId === grandchild.treeId">
+                                                            <div class="tree-drag-handle-col">
+                                                                <span *ngIf="canDragTreeNode(grandchild)"
+                                                                    class="tree-drag-handle" draggable="true"
+                                                                    (dragstart)="onTreeDragStart($event, grandchild)"
+                                                                    (dragend)="onTreeDragEnd()"
+                                                                    (click)="$event.stopPropagation()"
+                                                                    [attr.title]="'designStudio.treeDragSort' | translate">⠿</span>
+                                                            </div>
+                                                            <span class="leaf-spacer"></span>
+                                                            <input *ngIf="treeRenamingId === grandchild.treeId"
+                                                                id="tree-node-rename-input" class="node-rename-input"
+                                                                type="text" [value]="treeRenameValue"
+                                                                (input)="onTreeRenameInput($event)"
+                                                                (blur)="onTreeRenameBlur()"
+                                                                (keydown)="onTreeRenameKeydown($event)"
+                                                                (click)="$event.stopPropagation()" />
+                                                            <ng-container *ngIf="treeRenamingId !== grandchild.treeId">
+                                                                <span class="node-name">{{grandchild.name}}</span>
+                                                                <button type="button" class="tree-rename-btn"
+                                                                    *ngIf="canRenameTreeNode(grandchild)"
+                                                                    (click)="startTreeRename(grandchild, $event)"
+                                                                    [attr.title]="'designStudio.rename' | translate">✎</button>
+                                                            </ng-container>
+                                                            <div *ngIf="grandchild.component" class="tree-node-actions"
+                                                                (click)="$event.stopPropagation()">
+                                                                <button *ngIf="!isNonDeletable(grandchild)"
+                                                                    class="delete-btn"
+                                                                    (click)="onComponentDelete(grandchild); $event.stopPropagation()"
+                                                                    [attr.title]="'designStudio.deleteComponent' | translate">
+                                                                    🗑️
+                                                                </button>
+                                                                <div class="node-menu-wrapper">
+                                                                    <button class="action-menu-btn"
+                                                                        (click)="toggleActionMenu(grandchild, $event)"
+                                                                        [attr.title]="'designStudio.menuCopyPasteEdit' | translate">
+                                                                        ⋮
+                                                                    </button>
+                                                                    <div class="action-menu"
+                                                                        *ngIf="isActionMenuOpen(grandchild)">
+                                                                        <button class="action-menu-item"
+                                                                            (click)="copyComponent(grandchild, $event)">{{ 'designStudio.copy' | translate }}</button>
+                                                                        <button class="action-menu-item"
+                                                                            (click)="startTreeRename(grandchild, $event)">{{ 'designStudio.renameAction' | translate }}</button>
+                                                                        <button class="action-menu-item"
+                                                                            (click)="openEditFromTree(grandchild, $event)">{{ 'designStudio.edit' | translate }}</button>
+                                                                    </div>
+                                                                </div>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </ng-container>
+                                            </div>
+                                        </div>
+                                    </ng-container>
+                                </div>
+                            </div>
+                        </ng-container>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Total Rocket Properties -->
+            <div class="component-section">
+                <h3>{{ 'designStudio.rocketTotalsTitle' | translate }}</h3>
+                <div class="property-display">
+                    <div class="property-item">
+                        <span class="property-label">{{ 'designStudio.pdf.totalWeight' | translate }}:</span>
+                        <span id="totalWeight">0 g</span>
+                    </div>
+                    <div class="property-item">
+                        <span class="property-label">{{ 'designStudio.pdf.overallCd' | translate }}:</span>
+                        <span id="overallDrag">1.0</span>
+                    </div>
+                    <div class="property-item">
+                        <span class="property-label">{{ 'designStudio.pdf.maxVelocity' | translate }}:</span>
+                        <span id="maxVelocity">0 m/s</span>
+                    </div>
+                    <div class="property-item">
+                        <span class="property-label">{{ 'designStudio.pdf.maxAltitude' | translate }}:</span>
+                        <span id="maxAltitude">0 m</span>
+                    </div>
+                    <div class="property-item">
+                        <span class="property-label">{{ 'designStudio.stability.staticMargin' | translate }}:</span>
+                        <span id="staticMargin">0.00 Caliber</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mobile-action-stack">
+                <div class="action-buttons-card">
+                    <div class="action-buttons">
+                        <button class="btn btn-secondary" (click)="triggerDesktopAction('resetBtn')">{{ 'designStudio.reset' | translate }}</button>
+                        <button class="btn btn-primary" (click)="triggerDesktopAction('importBtn')">{{ 'designStudio.import' | translate }}</button>
+                        <button class="btn btn-primary" (click)="triggerDesktopAction('exportBtn')">{{ 'designStudio.export' | translate }}</button>
+                    </div>
+                </div>
+
+                <div class="pdf-report-buttons action-buttons" style="margin-top: 0.75rem;">
+                    <button class="btn-pdf action-btn-pdf" (click)="triggerDesktopAction('designReportBtn')">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        {{ 'designStudio.designReport' | translate }}
+                    </button>
+                    <button class="btn-pdf action-btn-pdf" (click)="triggerDesktopAction('analysisReportBtn')">
+                        <i class="bi bi-file-earmark-pdf"></i>
+                        {{ 'designStudio.analysisReport' | translate }}
+                    </button>
+                </div>
+
+                <div class="action-buttons-card" style="margin-top: 0.75rem;">
+                    <div class="action-buttons">
+                        <button class="btn btn-primary" (click)="openPdfModal()" style="width: 100%;">
+                            <i class="bi bi-book"></i>
+                            {{ 'designStudio.userManual' | translate }}
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+</div>
+
+<!-- Custom Fin Drawing Modal -->
+<div id="finModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.customFinTitle' | translate }}</h2>
+            <button id="closeFinModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="fin-canvas-wrapper">
+                <div class="scale-y-label">{{ 'designStudio.modalCommon.axisY' | translate }}</div>
+                <div class="scale-x-label">{{ 'designStudio.modalCommon.axisX' | translate }}</div>
+                <div class="fin-canvas-container">
+                    <canvas id="finDrawerCanvas" width="350" height="280"></canvas>
+                </div>
+            </div>
+            <div id="fin-coordinates-table-container">
+                <h4>{{ 'designStudio.modalCommon.pointCoordinates' | translate }}</h4>
+                <div id="fin-coordinates-table"></div>
+            </div>
+            <div class="fin-modal-controls">
+                <button id="resetFinShapeBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.resetShape' | translate }}</button>
+                <button id="saveFinShapeBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.saveShape' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Özel Malzeme Ekleme Modal -->
+<div id="customMaterialModal" class="fin-modal" style="display: none; z-index: 2000 !important;">
+    <div class="fin-modal-content" style="max-width: 600px; max-height: min(560px, calc(100vh - 32px)); max-height: min(560px, calc(100svh - 32px)); overflow-y: auto;">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.customMaterialTitle' | translate }}</h2>
+            <button id="closeCustomMaterialModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="control-group">
+                <label for="customMaterialName">{{ 'designStudio.modalCommon.materialName' | translate }}</label>
+                <input type="text" id="customMaterialName" [attr.placeholder]="'designStudio.modalCommon.materialNamePh' | translate" maxlength="50">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialDensity"></label>
+                <input type="number" id="customMaterialDensity" min="0.1" max="50" step="0.01" placeholder="1.45">
+            </div>
+            <h4 style="margin-top: 20px; margin-bottom: 10px; color: var(--text-primary);">{{ 'designStudio.modalCommon.customMaterialStrengthSection' | translate }}</h4>
+            <div class="control-group">
+                <label for="customMaterialYieldStrength">{{ 'designStudio.modalCommon.yieldStrength' | translate }}</label>
+                <input type="number" id="customMaterialYieldStrength" min="0" step="0.1" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialTensileStrength">{{ 'designStudio.modalCommon.tensileStrength' | translate }}</label>
+                <input type="number" id="customMaterialTensileStrength" min="0" step="0.1" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialCompressiveStrength">{{ 'designStudio.modalCommon.compressiveStrength' | translate }}</label>
+                <input type="number" id="customMaterialCompressiveStrength" min="0" step="0.1" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialYoungModulus">{{ 'designStudio.modalCommon.youngModulus' | translate }}</label>
+                <input type="number" id="customMaterialYoungModulus" min="0" step="0.1" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialShearModulus">{{ 'designStudio.modalCommon.shearModulus' | translate }}</label>
+                <input type="number" id="customMaterialShearModulus" min="0" step="0.1" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="control-group">
+                <label for="customMaterialPoissonRatio">{{ 'designStudio.modalCommon.poissonRatio' | translate }}</label>
+                <input type="number" id="customMaterialPoissonRatio" min="0" max="0.5" step="0.01" [attr.placeholder]="'designStudio.modalCommon.placeholderEg' | translate">
+            </div>
+            <div class="fin-modal-controls">
+                <button id="saveCustomMaterialBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelCustomMaterialBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Ebeveyn Gövde Seçim Modal -->
+<div id="parentBodySelectionModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.parentBodyTitle' | translate }}</h2>
+            <button id="closeParentSelectionModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <p style="margin-bottom: 1.5rem; color: #666; font-size: 0.9rem;">
+                {{ 'designStudio.modalCommon.parentBodyPrompt' | translate }}
+            </p>
+            <div id="parentBodyOptions" class="parent-body-options">
+                <!-- Gövde seçenekleri buraya dinamik olarak eklenecek -->
+            </div>
+            <div class="fin-modal-controls">
+                <button id="confirmParentSelectionBtn" class="btn btn-primary" disabled>{{ 'designStudio.modalCommon.select' | translate }}</button>
+                <button id="cancelParentSelectionBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Nose Cone Configuration Modal -->
+<div id="noseConeModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.noseConeTitle' | translate }}</h2>
+            <button id="closeNoseConeModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <!-- Sekme Navigasyonu -->
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="dimensions-shape">{{ 'designStudio.modalCommon.tabDimensionsShape' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="material-surface">{{ 'designStudio.modalCommon.tabMaterialSurface' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="shoulder">{{ 'designStudio.modalCommon.tabShoulder' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="advanced">{{ 'designStudio.modalCommon.advanced' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="properties-notes">{{ 'designStudio.modalCommon.tabPropertiesNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <!-- Sekme 1: Boyutlar - Şekil -->
+            <div class="nose-cone-tab-content active" id="tab-dimensions-shape">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeLength"></label>
+                        <input type="number" id="noseConeLength" min="0.01" value="25" step="0.01">
+                    </div>
+
+                    <div class="control-group">
+                        <label for="noseConeDiameter"></label>
+                        <input type="number" id="noseConeDiameter" min="0.01" value="10" step="0.01">
+                    </div>
+
+                    <div class="control-group">
+                        <label for="noseConeWallThickness"></label>
+                        <input type="number" id="noseConeWallThickness" min="0.001" value="2" step="0.001">
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.shapeAndType' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeShape">{{ 'designStudio.modalCommon.shape' | translate }}:</label>
+                        <select id="noseConeShape">
+                            <option value="conical">{{ 'designStudio.noseShape.conical' | translate }}</option>
+                            <option value="ogive">{{ 'designStudio.noseShape.ogive' | translate }}</option>
+                            <option value="parabolic">{{ 'designStudio.noseShape.parabolic' | translate }}</option>
+                            <option value="haack">{{ 'designStudio.noseShape.haack' | translate }}</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="noseConeTipRadius"></label>
+                        <input type="number" id="noseConeTipRadius" min="0" value="1" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 2: Malzeme ve Yüzey -->
+            <div class="nose-cone-tab-content" id="tab-material-surface">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.materialAndSurface' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="noseConeMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="foam">{{ 'designStudio.materialOptions.foam' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="noseConeFinish">{{ 'designStudio.modalCommon.finish' | translate }}:</label>
+                        <select id="noseConeFinish">
+                            <option value="smooth">{{ 'designStudio.finishOptions.smooth' | translate }}</option>
+                            <option value="sanded">{{ 'designStudio.finishOptions.sanded' | translate }}</option>
+                            <option value="rough">{{ 'designStudio.finishOptions.rough' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 3: Omuzluk -->
+            <div class="nose-cone-tab-content" id="tab-shoulder">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.shoulderSection' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeShoulderEnabled">{{ 'designStudio.modalCommon.shoulderAdd' | translate }}:</label>
+                        <input type="checkbox" id="noseConeShoulderEnabled">
+                    </div>
+
+                    <div class="control-group shoulder-controls" id="shoulderControls" style="display: none;">
+                        <label for="noseConeShoulderLength"></label>
+                        <input type="number" id="noseConeShoulderLength" min="0.01" value="3" step="0.01">
+
+                        <label for="noseConeShoulderDiameter"></label>
+                        <input type="number" id="noseConeShoulderDiameter" min="0.01" value="9.5" step="0.01">
+
+                        <label for="noseConeShoulderThickness"></label>
+                        <input type="number" id="noseConeShoulderThickness" min="0.01" value="2" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 4: Gelişmiş -->
+            <div class="nose-cone-tab-content" id="tab-advanced">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.advancedOptions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeAerodynamic">{{ 'designStudio.modalCommon.aerodynamicOptimization' | translate }}:</label>
+                        <input type="checkbox" id="noseConeAerodynamic">
+                    </div>
+
+                    <div class="control-group">
+                        <label for="noseConeInternalStructure">{{ 'designStudio.modalCommon.internalStructure' | translate }}:</label>
+                        <select id="noseConeInternalStructure">
+                            <option value="hollow" selected>{{ 'designStudio.modalCommon.internalHollow' | translate }}</option>
+                            <option value="solid">{{ 'designStudio.modalCommon.internalSolid' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 5: Özellikler ve Notlar -->
+            <div class="nose-cone-tab-content" id="tab-properties-notes">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.properties' | translate }}</h4>
+                    <div class="property-display">
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.weight' | translate }}:</span>
+                            <span id="noseConeWeight">0 g</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.volume' | translate }}:</span>
+                            <span id="noseConeVolume">0 cm³</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.density' | translate }}:</span>
+                            <span id="noseConeDensity">0 g/cm³</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.dragEstimate' | translate }}:</span>
+                            <span id="noseConeDrag">1.0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="noseConeUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="noseConeColorHex" class="color-hex-input" maxlength="7"
+                                    value="#2E7D32" placeholder="#FFFFFF">
+                                <input type="color" id="noseConeColorPicker" class="color-picker-input" value="#2E7D32">
+                            </div>
+                            <small class="color-help-text">{{ 'designStudio.modalCommon.colorHelp' | translate }}</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="noseConeNotes">{{ 'designStudio.modalCommon.noseNotesLabel' | translate }}</label>
+                        <textarea id="noseConeNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.notesDetailedPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveNoseConeBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelNoseConeBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Body Components Configuration Modal (Sadece Ekleme) -->
+<div id="bodyComponentsModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.bodyAddTitle' | translate }}</h2>
+            <button id="closeBodyComponentsModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="control-subsection">
+                <h4>{{ 'designStudio.modalCommon.bodyAddSection' | translate }}</h4>
+                <div class="control-group internal-add-buttons">
+                    <button id="addBodyTubeBtn" class="btn btn-primary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="6" rx="7" ry="2" />
+                                <path d="M5 6v12M19 6v12" />
+                                <ellipse cx="12" cy="18" rx="7" ry="2" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addBodyTube' | translate }}</span>
+                    </button>
+                    <button id="addTransitionBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="6.5" rx="4.2" ry="1.35" />
+                                <path d="M7.8 6.5L10.2 17.5M16.2 6.5L13.8 17.5" />
+                                <ellipse cx="12" cy="17.5" rx="7" ry="2" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addTransition' | translate }}</span>
+                    </button>
+                </div>
+            </div>
+            <div class="fin-modal-controls">
+                <button id="cancelBodyComponentsBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.close' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Body Tube Parameter Modal -->
+<div id="bodyTubeModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.bodyTubeTitle' | translate }}</h2>
+            <button id="closeBodyTubeModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="bodyTube-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="bodyTube-material">{{ 'designStudio.modalCommon.materialAndSurface' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="bodyTube-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-bodyTube-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group body-tube-length-stepper-group">
+                        <label for="bodyTubeLength"></label>
+                        <div class="length-numeric-stepper">
+                            <input type="number" id="bodyTubeLength" class="length-numeric-stepper-input" min="0" value="30" step="1" lang="en">
+                            <div class="length-numeric-stepper-side" role="group" [attr.aria-label]="'designStudio.modalCommon.lengthStepGroupAria' | translate">
+                                <button type="button" class="length-numeric-stepper-btn" id="bodyTubeLengthInc" tabindex="-1" [attr.title]="'designStudio.modalCommon.lengthIncTitle' | translate" [attr.aria-label]="'designStudio.modalCommon.lengthIncAria' | translate">▲</button>
+                                <button type="button" class="length-numeric-stepper-btn" id="bodyTubeLengthDec" tabindex="-1" [attr.title]="'designStudio.modalCommon.lengthDecTitle' | translate" [attr.aria-label]="'designStudio.modalCommon.lengthDecAria' | translate">▼</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <label for="bodyTubeDiameter"></label>
+                        <input type="number" id="bodyTubeDiameter" min="0.01" value="10" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="bodyTubeWallThickness"></label>
+                        <input type="number" id="bodyTubeWallThickness" min="0.001" value="2" step="0.001">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-bodyTube-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.materialAndSurface' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bodyTubeMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="bodyTubeMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="cardboard">{{ 'designStudio.materialOptions.cardboard' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="bodyTubeFinish">{{ 'designStudio.modalCommon.finish' | translate }}:</label>
+                        <select id="bodyTubeFinish">
+                            <option value="smooth">{{ 'designStudio.finishOptions.smooth' | translate }}</option>
+                            <option value="sanded">{{ 'designStudio.finishOptions.sanded' | translate }}</option>
+                            <option value="rough">{{ 'designStudio.finishOptions.rough' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-bodyTube-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.properties' | translate }}</h4>
+                    <div class="property-display">
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.weight' | translate }}:</span>
+                            <span id="bodyTubeWeight">0 g</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.volume' | translate }}:</span>
+                            <span id="bodyTubeVolume">0 cm³</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bodyTubeColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="bodyTubeUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="bodyTubeColorHex" class="color-hex-input" maxlength="7"
+                                    value="#1565C0" placeholder="#FFFFFF">
+                                <input type="color" id="bodyTubeColorPicker" class="color-picker-input" value="#1565C0">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bodyTubeNotes">{{ 'designStudio.modalCommon.bodyTubeNotesLabel' | translate }}</label>
+                        <textarea id="bodyTubeNotes" rows="3" [attr.placeholder]="'designStudio.modalCommon.placeholderProduction' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveBodyTubeBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelBodyTubeBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Transition Parameter Modal -->
+<div id="transitionModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.transitionTitle' | translate }}</h2>
+            <button id="closeTransitionModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="transition-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="transition-material">{{ 'designStudio.modalCommon.materialAndSurface' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="transition-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-transition-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="transitionLength"></label>
+                        <input type="number" id="transitionLength" min="0.01" value="5" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="transitionFromDiameter"></label>
+                        <input type="number" id="transitionFromDiameter" min="0.01" value="10" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="transitionToDiameter"></label>
+                        <input type="number" id="transitionToDiameter" min="0.01" value="8" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="transitionWallThickness"></label>
+                        <input type="number" id="transitionWallThickness" min="0.001" value="2" step="0.001">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-transition-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.materialAndSurface' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="transitionMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="transitionMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="transitionFinish">{{ 'designStudio.modalCommon.finish' | translate }}:</label>
+                        <select id="transitionFinish">
+                            <option value="smooth">{{ 'designStudio.finishOptions.smooth' | translate }}</option>
+                            <option value="sanded">{{ 'designStudio.finishOptions.sanded' | translate }}</option>
+                            <option value="rough">{{ 'designStudio.finishOptions.rough' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-transition-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.properties' | translate }}</h4>
+                    <div class="property-display">
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.weight' | translate }}:</span>
+                            <span id="transitionWeight">0 g</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.volume' | translate }}:</span>
+                            <span id="transitionVolume">0 cm³</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="transitionColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="transitionUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="transitionColorHex" class="color-hex-input" maxlength="7"
+                                    value="#FFA000" placeholder="#FFFFFF">
+                                <input type="color" id="transitionColorPicker" class="color-picker-input"
+                                    value="#FFA000">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="transitionNotes">{{ 'designStudio.modalCommon.transitionNotesLabel' | translate }}</label>
+                        <textarea id="transitionNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.placeholderProduction' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveTransitionBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelTransitionBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Internal Components Configuration Modal (Sadece Ekleme) -->
+<div id="internalComponentsModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.internalAddTitle' | translate }}</h2>
+            <button id="closeInternalComponentsModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="control-subsection">
+                <h4>{{ 'designStudio.modalCommon.internalAddSection' | translate }}</h4>
+                <div class="control-group internal-add-buttons">
+                    <button id="addInnerTubeBtn" class="btn btn-primary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <ellipse cx="12" cy="6" rx="7" ry="2" />
+                                <path d="M5 6v12M19 6v12" />
+                                <ellipse cx="12" cy="18" rx="7" ry="2" />
+                                <ellipse cx="12" cy="6" rx="3.2" ry="0.95" />
+                                <path d="M8.8 6v12M15.2 6v12" />
+                                <ellipse cx="12" cy="18" rx="3.2" ry="0.95" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addInnerTube' | translate }}</span>
+                    </button>
+                    <button id="addBulkheadBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                                <!-- Üstten görünüm: tüp iç çapı + evenodd halka (bölme plakası) + merkez deliği -->
+                                <circle cx="12" cy="12" r="8.55" />
+                                <path fill="currentColor" fill-opacity="0.24" fill-rule="evenodd" stroke="currentColor" stroke-width="1.15"
+                                    d="M12 3.45A8.55 8.55 0 1 1 12 20.55A8.55 8.55 0 1 1 12 3.45ZM12 9.15A2.85 2.85 0 1 0 12 14.85A2.85 2.85 0 1 0 12 9.15Z" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addBulkhead' | translate }}</span>
+                    </button>
+                    <button id="addEngineBlockBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <circle cx="12" cy="12" r="7.5" />
+                                <circle cx="12" cy="12" r="3.4" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addEngineBlock' | translate }}</span>
+                    </button>
+                    <button id="addParachuteBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3.5 15.5Q12 4 20.5 15.5" />
+                                <path d="M7.5 15v5M12 15.2v6M16.5 15v5" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addParachute' | translate }}</span>
+                    </button>
+                    <button id="addShockCordBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M5 5c3 4 1 8 4 12s5 4 6 8M9 4c2.5 3.5 1 7.5 3.5 11.5S17 20 18.5 22" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addShockCord' | translate }}</span>
+                    </button>
+                    <button id="addMassComponentBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M8.5 7h7l2.2 10.5H6.3L8.5 7z" />
+                                <line x1="10" y1="11" x2="14" y2="11" />
+                                <line x1="9.5" y1="14" x2="14.5" y2="14" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addMassComponent' | translate }}</span>
+                    </button>
+                    <button id="addAvionicsPartBtn" class="btn btn-secondary internal-add-btn" type="button">
+                        <span class="internal-add-btn__icon" aria-hidden="true">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round">
+                                <!-- Kısa devre şeması: ana hat, direnç, kondansatör, IC -->
+                                <path d="M2.5 12h4M17.5 12h4" />
+                                <circle cx="6.5" cy="12" r="0.95" fill="currentColor" />
+                                <path d="M7.8 12h.45l.38-1.45.78 2.9.78-2.9.78 2.9.38-1.45h.85" />
+                                <path d="M14.2 10.4v3.2M15.6 10.4v3.2M13.1 12h1.1M15.6 12h1.3" />
+                                <circle cx="18.5" cy="12" r="0.95" fill="currentColor" />
+                                <rect x="9.6" y="5" width="4.8" height="3.4" rx="0.4" />
+                                <path d="M12 8.4v1.6M10.2 6.7H8.8M13.8 6.7h1.4" />
+                            </svg>
+                        </span>
+                        <span class="internal-add-btn__label">{{ 'designStudio.modalCommon.addAvionicsPart' | translate }}</span>
+                    </button>
+                </div>
+            </div>
+            <div class="fin-modal-controls">
+                <button id="cancelInternalComponentsBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.close' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Inner Tube Parameter Modal -->
+<div id="innerTubeModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.innerTubeTitle' | translate }}</h2>
+            <button id="closeInnerTubeModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="innerTube-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="innerTube-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="innerTube-material">{{ 'designStudio.modalCommon.material' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="innerTube-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-innerTube-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="innerTubeModalLength"></label>
+                        <input type="number" id="innerTubeModalLength" min="0.01" value="10" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="innerTubeModalOuterDiameter"></label>
+                        <input type="number" id="innerTubeModalOuterDiameter" min="0.01" value="5" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="innerTubeModalWallThickness"></label>
+                        <input type="number" id="innerTubeModalWallThickness" min="0.001" value="1.5" step="0.001">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-innerTube-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="innerTubeModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="innerTubeModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="innerTubeModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="innerTubeModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="innerTubeModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-innerTube-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.material' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="innerTubeModalMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="innerTubeModalMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="cardboard">{{ 'designStudio.materialOptions.cardboard' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-innerTube-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="innerTubeModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="innerTubeModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="innerTubeModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#8D6E63" placeholder="#FFFFFF">
+                                <input type="color" id="innerTubeModalColorPicker" class="color-picker-input"
+                                    value="#8D6E63">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="innerTubeModalNotes">{{ 'designStudio.modalCommon.innerTubeNotesLabel' | translate }}</label>
+                        <textarea id="innerTubeModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.placeholderProduction' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveInnerTubeModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelInnerTubeModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Bulkhead Parameter Modal -->
+<div id="bulkheadModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.bulkheadTitle' | translate }}</h2>
+            <button id="closeBulkheadModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="bulkhead-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="bulkhead-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="bulkhead-material">{{ 'designStudio.modalCommon.material' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="bulkhead-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-bulkhead-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bulkheadModalThickness"></label>
+                        <input type="number" id="bulkheadModalThickness" min="0.001" value="3" step="0.001">
+                    </div>
+                    <div class="control-group">
+                        <label for="bulkheadModalOuterDiameter"></label>
+                        <input type="number" id="bulkheadModalOuterDiameter" min="0.01" value="10" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="bulkheadModalInnerDiameter"></label>
+                        <input type="number" id="bulkheadModalInnerDiameter" min="0.01" value="0" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="bulkheadModalScrewHoles">{{ 'designStudio.modalCommon.screwHoles' | translate }}</label>
+                        <input type="number" id="bulkheadModalScrewHoles" min="0" value="0" step="1">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-bulkhead-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bulkheadModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="bulkheadModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="bulkheadModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="bulkheadModalPositionSlider" min="-50" max="50" value="0" step="0.1"
+                                style="flex: 1;">
+                            <input type="number" id="bulkheadModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-bulkhead-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.material' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bulkheadModalMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="bulkheadModalMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="cardboard">{{ 'designStudio.materialOptions.cardboard' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-bulkhead-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bulkheadModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="bulkheadModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="bulkheadModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#795548" placeholder="#FFFFFF">
+                                <input type="color" id="bulkheadModalColorPicker" class="color-picker-input"
+                                    value="#795548">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bulkheadModalNotes">{{ 'designStudio.modalCommon.bulkheadNotesLabel' | translate }}</label>
+                        <textarea id="bulkheadModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.placeholderProduction' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveBulkheadModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelBulkheadModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Engine Block Parameter Modal -->
+<div id="engineBlockModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.engineBlockTitle' | translate }}</h2>
+            <button id="closeEngineBlockModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="engineBlock-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="engineBlock-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="engineBlock-material">{{ 'designStudio.modalCommon.material' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="engineBlock-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-engineBlock-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineBlockModalThickness"></label>
+                        <input type="number" id="engineBlockModalThickness" min="0.01" value="5" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineBlockModalOuterDiameter"></label>
+                        <input type="number" id="engineBlockModalOuterDiameter" min="0.01" value="10" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineBlockModalInnerDiameter"></label>
+                        <input type="number" id="engineBlockModalInnerDiameter" min="0.01" value="0" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-engineBlock-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineBlockModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="engineBlockModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="engineBlockModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="engineBlockModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="engineBlockModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-engineBlock-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.material' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineBlockModalMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="engineBlockModalMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="cardboard">{{ 'designStudio.materialOptions.cardboard' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-engineBlock-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineBlockModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="engineBlockModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="engineBlockModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#5D4037" placeholder="#FFFFFF">
+                                <input type="color" id="engineBlockModalColorPicker" class="color-picker-input"
+                                    value="#5D4037">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineBlockModalNotes">{{ 'designStudio.modalCommon.engineBlockNotesLabel' | translate }}</label>
+                        <textarea id="engineBlockModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.placeholderProduction' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveEngineBlockModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelEngineBlockModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Parachute Parameter Modal -->
+<div id="parachuteModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.parachuteTitle' | translate }}</h2>
+            <button id="closeParachuteModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="parachute-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="parachute-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="parachute-canopy">{{ 'designStudio.modalCommon.canopyTab' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="parachute-shroud-lines">{{ 'designStudio.modalCommon.shroudLinesTab' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="parachute-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-parachute-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalPackedDiameter"></label>
+                        <input type="number" id="parachuteModalPackedDiameter" min="0.01" value="5" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalPackedLength"></label>
+                        <input type="number" id="parachuteModalPackedLength" min="0.01" value="8" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalMass"></label>
+                        <input type="number" id="parachuteModalMass" min="0.01" value="20" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-parachute-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="parachuteModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="parachuteModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="parachuteModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-parachute-canopy">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.canopyTab' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalCanopyDiameter"></label>
+                        <input type="number" id="parachuteModalCanopyDiameter" min="0.1" value="40" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalCanopyMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="parachuteModalCanopyMaterial">
+                            <option value="cellophane">{{ 'designStudio.parachuteCanopyMaterials.cellophane' | translate }}</option>
+                            <option value="mylar">{{ 'designStudio.parachuteCanopyMaterials.mylar' | translate }}</option>
+                            <option value="ripstopNylon" selected>{{ 'designStudio.parachuteCanopyMaterials.ripstopNylon' | translate }}</option>
+                            <option value="silk">{{ 'designStudio.parachuteCanopyMaterials.silk' | translate }}</option>
+                            <option value="paper">{{ 'designStudio.parachuteCanopyMaterials.paper' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalCanopyDrag"></label>
+                        <input type="number" id="parachuteModalCanopyDrag" min="0.01" max="3" value="0.800" step="0.001">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-parachute-shroud-lines">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.shroudLinesTab' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalShroudLineCount"></label>
+                        <input type="number" id="parachuteModalShroudLineCount" min="0" max="64" value="6" step="1">
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalShroudLineLength"></label>
+                        <input type="number" id="parachuteModalShroudLineLength" min="0" value="50" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="parachuteModalShroudLineMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="parachuteModalShroudLineMaterial">
+                            <option value="braidedNylon">{{ 'designStudio.parachuteShroudMaterials.braidedNylon' | translate }}</option>
+                            <option value="elasticCord">{{ 'designStudio.parachuteShroudMaterials.elasticCord' | translate }}</option>
+                            <option value="elasticRubberBand">{{ 'designStudio.parachuteShroudMaterials.elasticRubberBand' | translate }}</option>
+                            <option value="kevlar12Strand">{{ 'designStudio.parachuteShroudMaterials.kevlar12Strand' | translate }}</option>
+                            <option value="kevlar138">{{ 'designStudio.parachuteShroudMaterials.kevlar138' | translate }}</option>
+                            <option value="kevlar207">{{ 'designStudio.parachuteShroudMaterials.kevlar207' | translate }}</option>
+                            <option value="kevlar346">{{ 'designStudio.parachuteShroudMaterials.kevlar346' | translate }}</option>
+                            <option value="kevlar415">{{ 'designStudio.parachuteShroudMaterials.kevlar415' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-parachute-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="parachuteModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="parachuteModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#FF5722" placeholder="#FFFFFF">
+                                <input type="color" id="parachuteModalColorPicker" class="color-picker-input"
+                                    value="#FF5722">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="parachuteModalNotes">{{ 'designStudio.modalCommon.parachuteNotesLabel' | translate }}</label>
+                        <textarea id="parachuteModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.parachuteNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveParachuteModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelParachuteModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Shock Cord Parameter Modal -->
+<div id="shockCordModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.shockCordTitle' | translate }}</h2>
+            <button id="closeShockCordModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="shockCord-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="shockCord-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="shockCord-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-shockCord-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="shockCordModalLength"></label>
+                        <input type="number" id="shockCordModalLength" min="0.01" value="30" step="0.01">
+                    </div>
+                    <small style="color: #666; font-size: 0.75rem;">{{ 'designStudio.modalCommon.shockCordLengthHint' | translate }}</small>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-shockCord-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="shockCordModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="shockCordModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="shockCordModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="shockCordModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="shockCordModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <label for="shockCordModalVerticalOffset">{{ 'designStudio.modalCommon.verticalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="shockCordModalVerticalSlider" min="-10" max="10" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="shockCordModalVerticalOffset" min="-10" max="10" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-shockCord-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="shockCordModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="shockCordModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="shockCordModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#FFD700" placeholder="#FFFFFF">
+                                <input type="color" id="shockCordModalColorPicker" class="color-picker-input"
+                                    value="#FFD700">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="shockCordModalNotes">{{ 'designStudio.modalCommon.shockCordNotesLabel' | translate }}</label>
+                        <textarea id="shockCordModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.shockCordNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveShockCordModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelShockCordModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Mass Component Parameter Modal -->
+<div id="massComponentModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.massComponentTitle' | translate }}</h2>
+            <button id="closeMassComponentModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="massComponent-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="massComponent-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="massComponent-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-massComponent-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="massComponentModalDiameter"></label>
+                        <input type="number" id="massComponentModalDiameter" min="0.01" value="3" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="massComponentModalLength"></label>
+                        <input type="number" id="massComponentModalLength" min="0.01" value="1" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="massComponentModalMass"></label>
+                        <input type="number" id="massComponentModalMass" min="0.01" value="50" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-massComponent-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="massComponentModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="massComponentModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="massComponentModalPositionOffset">{{ 'designStudio.modalCommon.horizontalPositionCm' | translate }}:</label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="massComponentModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="massComponentModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-massComponent-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="massComponentModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="massComponentModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="massComponentModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#9E9E9E" placeholder="#FFFFFF">
+                                <input type="color" id="massComponentModalColorPicker" class="color-picker-input"
+                                    value="#9E9E9E">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="massComponentModalNotes">{{ 'designStudio.modalCommon.massComponentNotesLabel' | translate }}</label>
+                        <textarea id="massComponentModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.massNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveMassComponentModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelMassComponentModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Avionics Part Parameter Modal -->
+<div id="avionicsPartModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.avionicsTitle' | translate }}</h2>
+            <button id="closeAvionicsPartModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="avionicsPart-general">{{ 'designStudio.modalCommon.tabGeneral' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="avionicsPart-dimensions">{{ 'designStudio.modalCommon.dimensions' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="avionicsPart-position">{{ 'designStudio.modalCommon.position' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="avionicsPart-properties">{{ 'designStudio.modalCommon.propertiesAndNotes' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <div class="nose-cone-tab-content active" id="tab-avionicsPart-general">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.tabGeneral' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="avionicsPartModalName">{{ 'designStudio.modalCommon.nameLabel' | translate }}</label>
+                        <input type="text" id="avionicsPartModalName" class="styled-input" maxlength="50"
+                            [attr.placeholder]="'designStudio.modalCommon.avionicsNamePlaceholder' | translate">
+                    </div>
+                    <div class="control-group">
+                        <label for="avionicsPartModalShape">{{ 'designStudio.modalCommon.shape' | translate }}:</label>
+                        <select id="avionicsPartModalShape">
+                            <option value="rectangle">{{ 'designStudio.modalCommon.shapeOptionRectangle' | translate }}</option>
+                            <option value="circle">{{ 'designStudio.modalCommon.shapeOptionCircle' | translate }}</option>
+                            <option value="triangle">{{ 'designStudio.modalCommon.shapeOptionTriangle' | translate }}</option>
+                            <option value="pentagon">{{ 'designStudio.modalCommon.shapeOptionPentagon' | translate }}</option>
+                            <option value="hexagon">{{ 'designStudio.modalCommon.shapeOptionHexagon' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-avionicsPart-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.dimensions' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="avionicsPartModalWidth"></label>
+                        <input type="number" id="avionicsPartModalWidth" min="0.01" value="2" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="avionicsPartModalHeight"></label>
+                        <input type="number" id="avionicsPartModalHeight" min="0.01" value="3" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label>{{ 'designStudio.modalCommon.previewLabel' | translate }}</label>
+                        <div class="avionics-preview-wrapper" id="avionicsPartModalPreviewWrapper">
+                            <canvas id="avionicsPartModalPreview" width="200" height="140"></canvas>
+                            <small style="display:block;margin-top:0.35rem;color:#666;">{{ 'designStudio.modalCommon.previewShapeHint' | translate }}</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-avionicsPart-position">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.position' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="avionicsPartModalParent">{{ 'designStudio.modalCommon.attachedBody' | translate }}:</label>
+                        <select id="avionicsPartModalParent"></select>
+                    </div>
+                    <div class="control-group">
+                        <label for="avionicsPartModalPositionOffset"></label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="avionicsPartModalPositionSlider" min="-50" max="50" value="0"
+                                step="0.1" style="flex: 1;">
+                            <input type="number" id="avionicsPartModalPositionOffset" min="-50" max="50" value="0"
+                                step="0.1" style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="nose-cone-tab-content" id="tab-avionicsPart-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="avionicsPartModalColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="avionicsPartModalUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="avionicsPartModalColorHex" class="color-hex-input" maxlength="7"
+                                    value="#00BCD4" placeholder="#FFFFFF">
+                                <input type="color" id="avionicsPartModalColorPicker" class="color-picker-input"
+                                    value="#00BCD4">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="avionicsPartModalNotes">{{ 'designStudio.modalCommon.avionicsNotesLabel' | translate }}</label>
+                        <textarea id="avionicsPartModalNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.avionicsNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveAvionicsPartModalBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelAvionicsPartModalBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Fins Add Modal (Sadece Ekleme) -->
+<div id="finsModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.finsAddTitle' | translate }}</h2>
+            <button id="closeFinsModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="control-subsection">
+                <h4>{{ 'designStudio.modalCommon.finsModalSection' | translate }}</h4>
+                <div class="control-group">
+                    <button id="addFinBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.addFin' | translate }}</button>
+                </div>
+            </div>
+            <div class="fin-modal-controls">
+                <button id="cancelFinsBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.close' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Fin Parameter Modal (Detaylı Yapılandırma) -->
+<div id="finParameterModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content nose-cone-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.finParameterTitle' | translate }}</h2>
+            <button id="closeFinParameterModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <div class="nose-cone-tabs">
+            <button class="nose-cone-tab active" data-tab="fin-general">{{ 'designStudio.modalCommon.finTabGeneral' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="fin-dimensions">{{ 'designStudio.modalCommon.finTabShapePosition' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="fin-material">{{ 'designStudio.modalCommon.finTabMaterial' | translate }}</button>
+            <button class="nose-cone-tab" data-tab="fin-properties">{{ 'designStudio.modalCommon.finTabProperties' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <!-- Genel Tab -->
+            <div class="nose-cone-tab-content active" id="tab-fin-general">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.finGeneralSettings' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="finCount">{{ 'designStudio.modalCommon.finCount' | translate }}</label>
+                        <input type="number" id="finCount" min="2" value="4" step="1">
+                    </div>
+                    <div class="control-group">
+                        <label for="finParentBodySelect">{{ 'designStudio.modalCommon.finParentBodySelect' | translate }}</label>
+                        <select id="finParentBodySelect">
+                            <option value="">{{ 'designStudio.modalCommon.finNoBodyOption' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Şekil ve Konum Tab -->
+            <div class="nose-cone-tab-content" id="tab-fin-dimensions">
+                <div class="control-subsection" id="fin-dimensions">
+                    <h4>{{ 'designStudio.modalCommon.finShapePositionHeading' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="finType">{{ 'designStudio.modalCommon.finType' | translate }}</label>
+                        <select id="finType">
+                            <option value="trapezoidal" selected>Trapezoidal</option>
+                            <option value="elliptical">Elliptical</option>
+                            <option value="custom">{{ 'designStudio.modalCommon.finTypeCustom' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group" id="openFinDrawerBtnContainer" style="display: none;">
+                        <button id="openFinDrawerBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.finOpenDrawer' | translate }}</button>
+                    </div>
+                    <div id="fin-dimension-inputs">
+                        <div class="control-group" id="finRootChordGroup">
+                            <label for="finRootChord"></label>
+                            <input type="number" id="finRootChord" min="0.01" value="12" step="0.01">
+                        </div>
+                        <div class="control-group" id="finTipChordGroup">
+                            <label for="finTipChord"></label>
+                            <input type="number" id="finTipChord" min="0.01" value="6" step="0.01">
+                        </div>
+                        <div class="control-group" id="finHeightGroup">
+                            <label for="finHeight"></label>
+                            <input type="number" id="finHeight" min="0.01" value="8" step="0.01">
+                        </div>
+                        <div class="control-group" id="finSweepLengthGroup">
+                            <label for="finSweepLength"></label>
+                            <input type="number" id="finSweepLength" min="0" value="4" step="0.01">
+                        </div>
+                        <div class="control-group" id="finSweepAngleGroup">
+                            <label for="finSweepAngle"></label>
+                            <input type="number" id="finSweepAngle" value="15" step="0.01">
+                        </div>
+                        <div class="control-group" id="finPositionOffsetGroup">
+                            <label for="finPositionOffset"></label>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <input type="range" id="finPositionOffset" min="0" max="50" value="0" step="0.1"
+                                    style="flex: 1;">
+                                <input type="number" id="finPositionOffsetValue" min="0" max="50" value="0" step="0.1"
+                                    style="width: 80px;">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Özel Fin Çizim Butonu -->
+                <div class="control-subsection" id="custom-fin-controls" style="display: none;">
+                    <h4>{{ 'designStudio.modalCommon.finCustomShapeHeading' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="customFinPositionOffset"></label>
+                        <div style="display: flex; align-items: center; gap: 10px;">
+                            <input type="range" id="customFinPositionOffset" min="0" max="50" value="0" step="0.1"
+                                style="flex: 1;">
+                            <input type="number" id="customFinPositionOffsetValue" min="0" max="50" value="0" step="0.1"
+                                style="width: 80px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Malzeme Tab -->
+            <div class="nose-cone-tab-content" id="tab-fin-material">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.finStructuralProps' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="finThickness"></label>
+                        <input type="number" id="finThickness" min="0.01" value="3" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="finCrossSection">{{ 'designStudio.modalCommon.finCrossSection' | translate }}</label>
+                        <select id="finCrossSection">
+                            <option value="square">{{ 'designStudio.modalCommon.finCrossSquare' | translate }}</option>
+                            <option value="rounded">{{ 'designStudio.modalCommon.finCrossRounded' | translate }}</option>
+                            <option value="airfoil">{{ 'designStudio.modalCommon.finCrossAirfoil' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="finMaterial">{{ 'designStudio.modalCommon.material' | translate }}:</label>
+                        <select id="finMaterial">
+                            <option value="plastic">{{ 'designStudio.materialOptions.plasticAbs' | translate }}</option>
+                            <option value="aluminum">{{ 'designStudio.materialOptions.aluminum' | translate }}</option>
+                            <option value="carbon">{{ 'designStudio.materialOptions.carbonFiber' | translate }}</option>
+                            <option value="fiberglass">{{ 'designStudio.materialOptions.fiberglass' | translate }}</option>
+                            <option value="custom">{{ 'designStudio.materialOptions.custom' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Özellikler ve Notlar Tab -->
+            <div class="nose-cone-tab-content" id="tab-fin-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.finCalculatedProps' | translate }}</h4>
+                    <div class="property-display">
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.finTotalWeight' | translate }}</span>
+                            <span id="finsTotalWeight">0 g</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.finSurfaceArea' | translate }}</span>
+                            <span id="finSurfaceArea">0 cm²</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="finColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="finUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="finColorHex" class="color-hex-input" maxlength="7"
+                                    value="#4CAF50" placeholder="#FFFFFF">
+                                <input type="color" id="finColorPicker" class="color-picker-input" value="#4CAF50">
+                            </div>
+                            <small class="color-help-text">{{ 'designStudio.modalCommon.colorHelp' | translate }}</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="finNotes">{{ 'designStudio.modalCommon.finNotesLabel' | translate }}</label>
+                        <textarea id="finNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.finNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveFinsBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelFinParameterBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Engine Configuration Modal -->
+<div id="engineModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content engine-modal">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.modalCommon.engineModalTitle' | translate }}</h2>
+            <button id="closeEngineModalBtn" class="close-btn">&times;</button>
+        </div>
+
+        <!-- Sekme Navigasyonu -->
+        <div class="engine-tabs">
+            <button class="engine-tab active" data-tab="engine-search">{{ 'designStudio.modalCommon.engineTabSearch' | translate }}</button>
+            <button class="engine-tab" data-tab="engine-dimensions">{{ 'designStudio.modalCommon.engineTabDimensions' | translate }}</button>
+            <button class="engine-tab" data-tab="engine-performance">{{ 'designStudio.modalCommon.engineTabPerformance' | translate }}</button>
+            <button class="engine-tab" data-tab="engine-properties">{{ 'designStudio.modalCommon.engineTabProperties' | translate }}</button>
+        </div>
+
+        <div class="fin-modal-body">
+            <!-- Sekme 1: Motor Seçimi -->
+            <div class="engine-tab-content active" id="tab-engine-search">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.engineSearchHeading' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineNameSearch">{{ 'designStudio.modalCommon.engineNameSearch' | translate }}</label>
+                        <input type="text" id="engineNameSearch" [attr.placeholder]="'designStudio.modalCommon.engineNameSearchPh' | translate">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineManufacturer">{{ 'designStudio.modalCommon.engineManufacturer' | translate }}</label>
+                        <select id="engineManufacturer">
+                            <option value="">{{ 'designStudio.modalCommon.engineManufacturerAll' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <button id="searchEngineBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.engineSearchBtn' | translate }}</button>
+                    </div>
+                    <div class="control-group">
+                        <label for="engineSelect">{{ 'designStudio.modalCommon.engineFoundMotors' | translate }}</label>
+                        <select id="engineSelect">
+                            <option value="">{{ 'designStudio.modalCommon.engineSelectCustom' | translate }}</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 2: Fiziksel Boyutlar -->
+            <div class="engine-tab-content" id="tab-engine-dimensions">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.enginePhysicalHeading' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineParentBodySelect">{{ 'designStudio.modalCommon.finParentBodySelect' | translate }}</label>
+                        <select id="engineParentBodySelect">
+                            <option value="">{{ 'designStudio.modalCommon.finNoBodyOption' | translate }}</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="engineLength"></label>
+                        <input type="number" id="engineLength" min="0.01" value="70" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineDiameter"></label>
+                        <input type="number" id="engineDiameter" min="0.01" value="18" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineMotorOffsetTowardNose"></label>
+                        <input type="number" id="engineMotorOffsetTowardNose" value="0" step="0.01">
+                        <small style="display:block;margin-top:4px;opacity:0.85;">{{ 'designStudio.modalCommon.engineMotorOffsetHelp' | translate }}</small>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 3: Performans -->
+            <div class="engine-tab-content" id="tab-engine-performance">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.enginePerformanceHeading' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineTotalWeight"></label>
+                        <input type="number" id="engineTotalWeight" min="0.01" value="16.2" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="enginePropellantWeight">{{ 'designStudio.modalCommon.enginePropellantWeightLabel' | translate }}</label>
+                        <input type="number" id="enginePropellantWeight" min="0.01" value="3.1" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineThrust">{{ 'designStudio.modalCommon.engineAvgThrustLabel' | translate }}</label>
+                        <input type="number" id="engineThrust" min="0.01" value="4.8" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineMaxThrust">{{ 'designStudio.modalCommon.engineMaxThrustLabel' | translate }}</label>
+                        <input type="number" id="engineMaxThrust" min="0.01" value="0" step="0.01" readonly>
+                    </div>
+                    <div class="control-group">
+                        <label for="engineTotalImpulseInput">{{ 'designStudio.modalCommon.engineTotalImpulseInputLabel' | translate }}</label>
+                        <input type="number" id="engineTotalImpulseInput" min="0.01" value="0" step="0.01" readonly>
+                    </div>
+                    <div class="control-group">
+                        <label for="engineBurnTime">{{ 'designStudio.modalCommon.engineBurnTimeLabel' | translate }}</label>
+                        <input type="number" id="engineBurnTime" min="0.1" value="0.66" step="0.01">
+                    </div>
+                    <div class="control-group">
+                        <label for="engineDelay">{{ 'designStudio.modalCommon.engineDelayLabel' | translate }}</label>
+                        <input type="number" id="engineDelay" min="0" value="3" step="0.01">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sekme 4: Özellikler ve Notlar -->
+            <div class="engine-tab-content" id="tab-engine-properties">
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.visualization' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineColorHex">{{ 'designStudio.modalCommon.color' | translate }}:</label>
+                        <div class="color-control">
+                            <label class="color-default-option">
+                                <input type="checkbox" id="engineUseDefaultColor" checked>
+                                {{ 'designStudio.modalCommon.useDefault' | translate }}
+                            </label>
+                            <div class="color-input-wrapper">
+                                <input type="text" id="engineColorHex" class="color-hex-input" maxlength="7"
+                                    value="#424242" placeholder="#FFFFFF">
+                                <input type="color" id="engineColorPicker" class="color-picker-input" value="#424242">
+                            </div>
+                            <small class="color-help-text">{{ 'designStudio.modalCommon.colorHelp' | translate }}</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection">
+                    <h4>{{ 'designStudio.modalCommon.engineCalculatedHeading' | translate }}</h4>
+                    <div class="property-display">
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.engineDisplayTotalImpulse' | translate }}</span>
+                            <span id="engineTotalImpulseDisplay">0 Ns</span>
+                        </div>
+                        <div class="property-item">
+                            <span class="property-label">{{ 'designStudio.modalCommon.engineThrustToWeightLabel' | translate }}</span>
+                            <span id="engineThrustToWeight">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="control-subsection notes-section">
+                    <h4>{{ 'designStudio.modalCommon.notes' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="engineNotes">{{ 'designStudio.modalCommon.engineNotesLabel' | translate }}</label>
+                        <textarea id="engineNotes" rows="3"
+                            [attr.placeholder]="'designStudio.modalCommon.engineNotesPlaceholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="fin-modal-controls">
+                <button id="saveEngineBtn" class="btn btn-primary">{{ 'designStudio.modalCommon.save' | translate }}</button>
+                <button id="cancelEngineBtn" class="btn btn-secondary">{{ 'designStudio.modalCommon.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Launch Conditions Modal -->
+<div id="launchConditionsModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: min(560px, 100%); max-width: 100% !important; box-sizing: border-box;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.launchConditions' | translate }}</h2>
+            <button id="closeLaunchConditionsModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div class="control-subsection">
+                <h4>{{ 'designStudio.launchConditionsModal.environmentSection' | translate }}</h4>
+                <div class="control-group">
+                    <label for="lcAltitudeGround"></label>
+                    <input type="number" id="lcAltitudeGround" min="0" step="1" value="970">
+                </div>
+                <div class="control-group">
+                    <label for="lcLatitudeDeg"></label>
+                    <input type="number" id="lcLatitudeDeg" min="-90" max="90" step="0.01" value="38.4">
+                </div>
+                <div class="control-group">
+                    <label for="lcWindSpeedAvg"></label>
+                    <input type="number" id="lcWindSpeedAvg" min="0" step="0.01" value="2">
+                </div>
+                <div class="control-group">
+                    <label for="lcWindSigma"></label>
+                    <input type="number" id="lcWindSigma" min="0" step="0.01" value="0.2">
+                </div>
+                <div class="control-group">
+                    <label for="lcTurbIntensityPct"></label>
+                    <input type="number" id="lcTurbIntensityPct" min="0" max="100" step="1" value="10">
+                </div>
+                <div class="control-group">
+                    <label for="lcWindDirDeg"></label>
+                    <input type="number" id="lcWindDirDeg" min="0" max="360" step="1" value="90">
+                </div>
+                <div class="control-group">
+                    <label for="lcRailLengthCm"></label>
+                    <input type="number" id="lcRailLengthCm" min="1" step="1" value="600">
+                </div>
+                <div class="control-group">
+                    <label for="lcRailAngleDeg"></label>
+                    <input type="number" id="lcRailAngleDeg" min="0" max="89" step="0.1" value="5">
+                </div>
+            </div>
+            <div class="fin-modal-controls">
+                <button id="saveLaunchConditionsBtn" class="btn btn-primary">{{ 'designStudio.launchConditionsModal.save' | translate }}</button>
+                <button id="cancelLaunchConditionsBtn" class="btn btn-secondary">{{ 'designStudio.appDialog.cancel' | translate }}</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Trajectory Analysis Modal (yapı birebir CD / Stability ile: tek iç scroll) -->
+<div id="trajectoryAnalysisModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.trajectoryAnalysis' | translate }}</h2>
+            <button id="closeTrajectoryModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="trajectoryAnalysisBodyScroll" style="max-height: 500px; overflow-y: auto; width: 100%;">
+                <div id="trajectoryAnalysisList" class="trajectory-analysis-list" role="region" [attr.aria-label]="'designStudio.trajectorySummaryAria' | translate">
+                </div>
+                <div
+                    id="trajectoryAnalysisChartsWrap"
+                    class="trajectory-analysis-charts-wrap"
+                    style="display: none;"
+                    role="region"
+                    [attr.aria-label]="'designStudio.trajectoryModal.chartsSectionAria' | translate">
+                    <h4 class="fin-modal-analysis-subtitle">{{ 'designStudio.trajectoryModal.chartAltitudeTime' | translate }}</h4>
+                    <div class="trajectory-chart-canvas-box">
+                        <canvas id="trajectoryChartAltitudeTime" class="trajectory-analysis-chart-canvas" aria-hidden="true"></canvas>
+                    </div>
+                    <h4 class="fin-modal-analysis-subtitle">{{ 'designStudio.trajectoryModal.chartVelocityTime' | translate }}</h4>
+                    <div class="trajectory-chart-canvas-box">
+                        <canvas id="trajectoryChartVelocityTime" class="trajectory-analysis-chart-canvas" aria-hidden="true"></canvas>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- 2-D trajectory simulation (CD / Stability ile aynı dış kutu; içerik aynı 500px scroll) -->
+<div id="trajectory2dSimulationModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'designStudio.trajectory2d' | translate }}</h2>
+            <button id="closeTrajectory2dSimulationModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="trajectory2dSimulationBodyScroll" style="max-height: 500px; overflow-y: auto; width: 100%;">
+                <div class="trajectory-simulation-embed">
+                    <app-rocket-simulation
+                        [simulationData]="trajectorySimulationForView"
+                        [rocketParams]="trajectoryRocketParamsForView"
+                        [isSimulated]="!!trajectorySimulationForView"
+                        [showHeader]="false">
+                    </app-rocket-simulation>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Weight Summary Modal -->
+<div id="weightSummaryModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.partWeights' | translate }}</h2>
+            <button id="closeWeightSummaryModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="weightSummaryList" style="max-height: 500px; overflow-y: auto; width: 100%;">
+                <!-- Weight list will be populated here -->
+            </div>
+            <div style="margin-top: 1.5rem; padding-top: 1rem; border-top: 1px solid var(--border-color);">
+                <div style="display: flex; justify-content: space-between; align-items: center; font-weight: 600; font-size: 1.1rem;">
+                    <span>{{ 'designStudio.pdf.totalWeight' | translate }}:</span>
+                    <span id="weightSummaryTotal">0 g</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- CD Analysis Modal -->
+<div id="cdAnalysisModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.cdAnalysis' | translate }}</h2>
+            <button id="closeCdAnalysisModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="cdAnalysisResults" style="max-height: 500px; overflow-y: auto; width: 100%;">
+                <!-- Results will be populated here -->
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Buckling Analysis Modal -->
+<div id="bucklingAnalysisModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.bucklingAnalysis' | translate }}</h2>
+            <button id="closeBucklingAnalysisModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="bucklingAnalysisBodyScroll" style="max-height: 500px; overflow-y: auto; width: 100%;">
+                <div class="buckling-params-form control-subsection">
+                    <h4>{{ 'designStudio.bucklingModal.paramsSection' | translate }}</h4>
+                    <div class="control-group">
+                        <label for="bucklingSafetyFactor">{{ 'designStudio.bucklingModal.safetyFactor' | translate }}</label>
+                        <input type="number" id="bucklingSafetyFactor" min="1" step="0.1" value="2">
+                    </div>
+                    <div class="control-group">
+                        <label for="bucklingKdf">{{ 'designStudio.bucklingModal.kdf' | translate }}</label>
+                        <input type="number" id="bucklingKdf" min="0.01" max="1" step="0.01" value="0.65">
+                    </div>
+                    <div class="control-group">
+                        <label for="bucklingDlf">{{ 'designStudio.bucklingModal.dlf' | translate }}</label>
+                        <input type="number" id="bucklingDlf" min="1" step="0.1" value="1.5">
+                    </div>
+                </div>
+                <div id="bucklingAnalysisResults" class="buckling-analysis-results" role="region" [attr.aria-label]="'designStudio.bucklingModal.summaryAria' | translate">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Buckling Simulation Modal -->
+<div id="bucklingSimulationModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 720px; max-width: 720px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.bucklingSimulation' | translate }}</h2>
+            <button id="closeBucklingSimulationModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="bucklingSimulationBodyScroll" style="max-height: 560px; overflow-y: auto; width: 100%;">
+                <div class="buckling-simulation-embed">
+                    <app-buckling-simulation
+                        *ngIf="bucklingSimulationForView"
+                        [results]="bucklingSimulationForView">
+                    </app-buckling-simulation>
+                    <p *ngIf="!bucklingSimulationForView" class="buckling-sim-empty">
+                        {{ 'designStudio.bucklingSimulationModal.missingBody' | translate }}
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Stability Analysis Modal (sadece çizimdeki CP / CG istasyonları) -->
+<div id="stabilityAnalysisModal" class="fin-modal" style="display: none;">
+    <div class="fin-modal-content" style="width: 600px; max-width: 600px !important;">
+        <div class="fin-modal-header">
+            <h2>{{ 'navbar.stabilityAnalysis' | translate }}</h2>
+            <button id="closeStabilityAnalysisModalBtn" class="close-btn">&times;</button>
+        </div>
+        <div class="fin-modal-body">
+            <div id="stabilityAnalysisResults" style="max-height: 500px; overflow-y: auto; width: 100%;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Uygulama Uyarı Modalı (Alert) -->
+<div id="appAlertModal" class="app-dialog-overlay app-alert-modal" style="display: none;">
+    <div class="app-dialog-box app-alert-dialog">
+        <div class="app-dialog-header">
+            <span id="appAlertTitle" class="app-dialog-title"></span>
+            <button type="button" id="appAlertCloseBtn" class="close-btn" [attr.aria-label]="'designStudio.appDialog.closeAria' | translate">&times;</button>
+        </div>
+        <div class="app-dialog-body">
+            <p id="appAlertMessage" class="app-dialog-message"></p>
+        </div>
+        <div class="app-dialog-footer">
+            <button type="button" id="appAlertOkBtn" class="btn btn-primary app-dialog-btn">{{ 'designStudio.appDialog.ok' | translate }}</button>
+        </div>
+    </div>
+</div>
+
+<!-- Uygulama Onay Modalı (Confirm) -->
+<div id="appConfirmModal" class="app-dialog-overlay app-confirm-modal" style="display: none;">
+    <div class="app-dialog-box app-confirm-dialog">
+        <div class="app-dialog-header app-confirm-header">
+            <span class="app-dialog-title">{{ 'designStudio.appDialog.confirmTitle' | translate }}</span>
+            <button type="button" id="appConfirmCloseBtn" class="close-btn" [attr.aria-label]="'designStudio.appDialog.closeAria' | translate">&times;</button>
+        </div>
+        <div class="app-dialog-body">
+            <p id="appConfirmMessage" class="app-dialog-message"></p>
+        </div>
+        <div class="app-dialog-footer">
+            <button type="button" id="appConfirmCancelBtn" class="btn btn-secondary app-dialog-btn">{{ 'designStudio.appDialog.cancel' | translate }}</button>
+            <button type="button" id="appConfirmOkBtn" class="btn btn-primary app-dialog-btn">{{ 'designStudio.appDialog.deleteConfirmAction' | translate }}</button>
+        </div>
+    </div>
+</div>
+
+<!-- PDF Modal - Full Screen -->
+<div class="pdf-modal-overlay" *ngIf="isPdfModalOpen" (click)="closePdfModal()">
+    <div class="pdf-modal-content" (click)="$event.stopPropagation()">
+        <div class="pdf-modal-header">
+            <h4>{{ selectedPdfTitle }}</h4>
+            <button type="button" class="close-modal-btn" (click)="closePdfModal()">×</button>
+        </div>
+        <div class="pdf-modal-body">
+            <iframe 
+                [src]="selectedPdfUrl" 
+                class="pdf-modal-iframe"
+                frameborder="0">
+            </iframe>
+        </div>
+    </div>
+</div>

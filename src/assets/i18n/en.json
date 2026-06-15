@@ -1,0 +1,3385 @@
+{
+  "unitSystem": {
+    "MKS": {
+      "short": "MKS",
+      "long": "MKS (meter, kilogram, second)"
+    },
+    "MMGS": {
+      "short": "MMGS", 
+      "long": "MMGS (millimeter, gram, second)"
+    },
+    "IPS": {
+      "short": "IPS",
+      "long": "IPS (inch, pound, second)"
+    },
+    "CMGS": {
+      "short": "CMGS",
+      "long": "CMGS (centimeter, gram, second)"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "highlight": "Model Rocket Performance",
+        "main": "Analysis Platform"
+      },
+      "description": "213 Lab Premium, developed within 213 Technic, takes model rocket engineering to the next level. While the free version simplifies fundamental rocket calculations, the Premium version introduces advanced professional tools. With two comprehensive modules, Orbital Analysis and Structural Analysis, you can simulate, test, and optimize every aspect of your model rocket mission. From orbital transfers to structural loads, from trajectory reliability to safety margins, design with confidence and precision using 213 Lab Premium.",
+      "actions": {
+        "startSimulation": "Start Simulation",
+        "exploreModules": "Explore Modules"
+      }
+    },
+    "stats": {
+      "modules": {
+        "value": "15",
+        "label": "Analysis Modules"
+      },
+      "accuracy": {
+        "value": "+95%",
+        "label": "Accuracy"
+      },
+      "quality": {
+        "value": "Premium",
+        "label": "Design"
+      },
+      "reporting": {
+        "value": "PDF",
+        "label": "Reporting"
+      }
+    },
+    "features": {
+      "title": "213 LAB Analysis Modules",
+      "description": "Modules specially designed for every stage of model rocket performance analysis",
+      "modules": {
+        "trajectory": {
+          "title": "Trajectory Analysis",
+          "description": "Calculate and visualize rocket flight path using Newton's laws"
+        },
+        "stability": {
+          "title": "Static Margin Analysis",
+          "description": "Analyze rocket static stability and ensure safe flight"
+        },
+        "pressure": {
+          "title": "Pressure & Shear Force Analysis",
+          "description": "Calculate pressure and shear forces on rocket surface"
+        },
+        "monteCarlo": {
+          "title": "Monte Carlo Landing",
+          "description": "Analyze landing point uncertainty with Monte Carlo simulation"
+        },
+        "optimization": {
+          "title": "Design Optimization",
+          "description": "Optimize rocket design and maximize performance"
+        },
+        "dof": {
+          "title": "6-DOF Analysis",
+          "description": "Model rocket motion with six degrees of freedom analysis"
+        },
+        "heating": {
+          "title": "Heating Analysis",
+          "description": "Perform thermal analysis during atmospheric entry"
+        },
+        "composite": {
+          "title": "Composite Calculator",
+          "description": "Perform composite material calculations"
+        },
+        "parachute": {
+          "title": "Parachute Analysis",
+          "description": "Analyze parachute landing systems"
+        },
+        "buckling": {
+          "title": "Buckling Analysis",
+          "description": "Analyze rocket shell buckling and critical load calculation"
+        },
+        "thermal": {
+          "title": "Thermal Stress Analysis",
+          "description": "Analyze thermal stress effects on rocket structure"
+        },
+        "cd": {
+          "title": "Rocket CD Calculator",
+          "description": "Calculate rocket drag coefficient (Cd) across flight regimes"
+        }
+      }
+    },
+    "modules": {
+      "header": {
+        "title": "213 LAB Analysis Modules",
+        "description": "Comprehensive analysis and simulation tools for every aspect of rocket engineering. Professional engineering solutions from Newton's laws to Monte Carlo simulations, from material analysis to optimization."
+      },
+      "orbit": {
+        "title": "Rocket Orbit Analysis",
+        "description": "Comprehensive analysis tools for rocket flight dynamics, orbital analysis and atmospheric interactions. Optimize your rocket's flight performance from Newton's laws to Monte Carlo simulations.",
+        "trajectory": "Trajectory Analysis",
+        "stability": "Stability Analysis",
+        "pressure": "Pressure & Shear Force Analysis",
+        "heating": "Thermal Analysis",
+        "cd": "Cd Coefficient Calculator",
+        "dof": "6-DOF Analysis",
+        "parachute": "Landing Parachute",
+        "monteCarlo": "Monte Carlo Landing"
+      },
+      "structural": {
+        "title": "Rocket Structural Analysis",
+        "description": "Advanced engineering tools for rocket structural integrity, material analysis and safety factors. Ensure your design's safety from composite materials to vibration analysis and optimization.",
+        "fatigue": "Fatigue Analysis",
+        "safety": "Safety Factor Analysis",
+        "thermal": "Thermal Stress Analysis",
+        "buckling": "Buckling Analysis",
+        "composite": "Composite Calculator",
+        "vibration": "Vibration Analysis",
+        "optimization": "Design Optimization"
+      },
+      "designer": {
+        "title": "213 LAB Studio",
+        "description": "Design, visualize and customize your rocket components in 3D. Control every detail from nose cones to fins, from engines to internal components.",
+        "features": {
+          "3d": "3D Visualization",
+          "components": "Component Design",
+          "customization": "Customization",
+          "export": "Export"
+        },
+        "button": "Open Design Studio"
+      }
+    },
+    "about": {
+      "title": "Why Model Rocket Performance Analysis?",
+      "features": {
+        "accuracy": {
+          "title": "High Accuracy",
+          "description": "In your journey to the skies, every detail must be perfect. With advanced physics models and proven engineering calculations, plan every second of your rocket's flight with confidence."
+        },
+        "realtime": {
+          "title": "Real-Time Simulation",
+          "description": "Watch your dream rocket paint its path across the sky in real-time. Experience your design's real-world performance live through interactive visualizations."
+        },
+        "reporting": {
+          "title": "Detailed Reporting",
+          "description": "Behind every successful launch lies a detailed story. Document your rocket's journey with professional PDF reports and compelling graphics, building valuable knowledge for future projects."
+        },
+        "scientific": {
+          "title": "Scientific Approach",
+          "description": "Rocket engineering is where science meets art. Optimize your design with the power of science through academic-standard methods and modern analysis techniques."
+        }
+      }
+    },
+    "cta": {
+      "title": "Start Analyzing Your Rocket",
+      "description": "The time has come to turn your dream rocket into reality. Begin your journey to the skies today with professional analysis tools",
+      "button": "Start First Simulation"
+    },
+    "society": {
+      "title": "Welcome to 213 Society",
+      "description": "213 Society is not just a community it's a selective circle where passion for engineering and innovation units. As a member, you are part of an exclusive network built within 213 Technic, bringing together curious minds, future engineers, and visionaries.\n\nBeing here means more than joining a group it means accessing projects 213 Lab Premium, participating in workshops, and contributing to groundbreaking work in rocket science and beyond.\n\nYou are not just a visitor you are a valued member of 213 Society, shaping the future together with us."
+    },
+    "footer": {
+      "title": "Model Rocket Performance Analysis",
+      "subtitle": "213 Technic Software and Analysis Program",
+      "address": {
+        "title": "Address",
+        "location1": "University of Kyrenia",
+        "location2": "Şehit Yahya Bakır Street",
+        "location3": "Karakum Kyrenia, KKTC"
+      },
+      "call": {
+        "title": "Call Us",
+        "phone": "+90 538 361 4844"
+      },
+      "email": {
+        "title": "Email Us",
+        "email": "213tech.mill@gmail.com"
+      },
+      "copyright": "© 2025 Model Rocket Performance Analysis. All rights reserved.",
+      "userManual": "User Manual & Legal Information"
+    }
+  },
+  "trajectory": {
+    "title": "Trajectory Analysis",
+    "subtitle": "Professional model rocket trajectory to apogee with ISA atmosphere, Mach-dependent drag, and robust integration.",
+    "form": {
+      "title": "Rocket Parameters",
+      "rocket": {
+        "title": "Rocket Properties",
+        "name": "Rocket Name",
+        "diameter": "Diameter",
+        "mass_dry": "Dry Mass",
+        "mass_prop": "Propellant Mass",
+        "Isp": "Isp",
+        "Cd0": "Cd0",
+        "thrust": "Thrust",
+        "burn_time": "Burn Time"
+      },
+      "environment": {
+        "title": "Environment Parameters",
+        "pad_alt": "Launch Altitude",
+        "wind_speed": "Wind Speed",
+        "wind_dir_deg": "Wind Direction (°)"
+      },
+      "launch": {
+        "title": "Launch Parameters",
+        "elev_deg": "Elevation Angle (°)",
+        "azim_deg": "Azimuth Angle (°)"
+      },
+      "solver": {
+        "title": "Solver Parameters",
+        "max_time": "Maximum Time",
+        "RelTol": "Relative Tolerance",
+        "AbsTol": "Absolute Tolerance"
+      }
+    },
+    "actions": {
+      "calculate": "Calculate",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "results": {
+      "title": "Trajectory Analysis Results",
+      "apogee": "Apogee",
+      "maxHorizontal": "Max Horizontal Distance",
+      "maxSpeed": "Max Speed",
+      "maxMach": "Max Mach Number",
+      "maxAcceleration": "Max Acceleration",
+      "maxGForce": "Max G Force",
+      "flightTime": "Flight Time"
+    },
+    "charts": {
+      "altitude": "Altitude",
+      "horizontal": "Horizontal Distance",
+      "speed": "Speed",
+      "acceleration": "Acceleration"
+    },
+    "pdf": {
+      "title": "Trajectory Analysis Report",
+      "description": "This report contains data and results obtained from the trajectory analysis performed for the model rocket.",
+      "statsTitle": "Trajectory Statistics",
+      "chartsTitle": "Trajectory Charts",
+      "generatedOn": "Report generated on:"
+    },
+    "axis": {
+      "value": "Value",
+      "time": "Time (s)"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page performs professional model rocket trajectory analysis to apogee. Uses ISA atmosphere, Mach-dependent drag, and robust integration."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis uses the rocket's physical properties to:",
+        "rocket": "Diameter, mass, thrust and aerodynamic parameters",
+        "environment": "Atmosphere, wind and gravity conditions",
+        "launch": "Angle and direction parameters",
+        "solver": "Numerical integration parameters"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "apogee": "Maximum altitude and time",
+        "horizontal": "Maximum horizontal range",
+        "speed": "Maximum speed and Mach number",
+        "acceleration": "Maximum acceleration and g-force"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify rocket properties in the form fields on the left",
+        "step2": "Start Calculation: Click the \"Calculate\" button",
+        "step3": "Review Results: Analyze trajectory results and charts",
+        "step4": "Download PDF: Download the report in PDF format if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Trajectory analysis is performed to apogee",
+        "tip2": "ISA atmosphere model is used",
+        "tip3": "Mach-dependent drag coefficient is calculated",
+        "tip4": "Download PDF report to save results"
+      },
+      "note": "Please wait during calculation. This process may take a few seconds."
+    },
+    "analysis": {
+      "pdf": {
+        "documentation": {
+          "title": "Documentation",
+          "parameters": "Parameter Meaning and Usage",
+          "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+          "codeLogic": "Code Working Logic",
+          "codeLogicDesc": "Technical details of algorithm and code structure"
+        }
+      }
+    }
+  },
+  "thermal-stress-analysis": {
+    "title": "Thermal Stress Analysis",
+    "subtitle": "Analyze thermal stress effects on rocket structure and calculate safety factors",
+    "form": {
+      "title": "Analysis Parameters",
+      "material": {
+        "title": "Material Properties",
+        "materialChoice": "Material Selection",
+        "materialChoiceHelp": "Select material or enter custom properties",
+        "customMaterial": "Custom Material",
+        "elasticityModulus": "Elasticity Modulus (Pa)",
+        "elasticityModulusHelp": "Young's modulus in Pascal",
+        "poissonRatio": "Poisson Ratio",
+        "poissonRatioHelp": "Poisson's ratio (dimensionless)",
+        "yieldStrength": "Yield Strength (Pa)",
+        "yieldStrengthHelp": "Material yield strength in Pascal",
+        "thermalExpansion": "Thermal Expansion Coefficient (/°C)",
+        "thermalExpansionHelp": "Linear thermal expansion coefficient",
+        "thermalConductivity": "Thermal Conductivity (W/mK)",
+        "thermalConductivityHelp": "Thermal conductivity coefficient"
+      },
+      "loading": {
+        "title": "Loading Conditions",
+        "maxLoad": "Maximum Load",
+        "minLoad": "Minimum Load",
+        "temperatureChange": "Temperature Change (°C)",
+        "knockDownFactor": "KDF (Knockdown Factor)",
+        "knockDownFactorHelp": "Safety factor for design (e.g., 0.9)",
+        "stressConcentrationFactor": "SCF (Stress Concentration Factor)",
+        "stressConcentrationFactorHelp": "Stress concentration factor (e.g., 1.5)"
+      },
+      "actions": {
+        "analyze": "Start Analysis",
+        "calculating": "Calculating",
+        "downloadPdf": "Download PDF"
+      },
+      "geometry": {
+        "title": "Rocket Geometry",
+        "wallThickness": "Rocket Wall Thickness",
+        "rocketRadius": "Rocket Radius"
+      }
+    },
+    "results": {
+      "title": "Analysis Results",
+      "calculatedStress": "Calculated Maximum Stress",
+      "safetyFactor": "Safety Factor (FOS)",
+      "totalDeformation": "Total Deformation",
+      "parameter": "Parameter",
+      "value": "Value",
+      "unit": "Unit",
+      "mechanicalStress": "Mechanical Stress",
+      "thermalStress": "Thermal Stress",
+      "totalStress": "Total Stress",
+      "thermalDeformation": "Thermal Deformation",
+      "mechanicalDeformation": "Mechanical Deformation",
+      "material": "Material",
+      "status": "Status",
+      "detailedResults": "Detailed Results",
+      "statusValues": {
+        "safe": "ROCKET STRUCTURE IS SAFE and below yield strength",
+        "unsafe": "WARNING: ROKET STRUCTURE is below safety limit. DEFORMATION or FRACTURE may occur!",
+        "safeShort": "SAFE",
+        "unsafeShort": "RISKY"
+      }
+    },
+    "info": {
+      "title": "Thermal Stress Analysis Information",
+      "description": "This analysis calculates thermal stress effects on rocket structure considering both mechanical and thermal loads.",
+      "calculations": {
+        "title": "Calculation Methods",
+        "mechanicalStress": "Mechanical stress is calculated using simple cylindrical shell theory",
+        "thermalStress": "Thermal stress is calculated using theoretical maximum thermal stress formula",
+        "totalStress": "Total stress combines mechanical and thermal stresses with safety factors",
+        "deformation": "Deformation includes both thermal expansion and mechanical deformation"
+      },
+      "materials": {
+        "title": "Material Library",
+        "al7075": "Aluminum 7075",
+        "steel": "Steel",
+        "carbonFiber": "Carbon Fiber",
+        "fiberGlass": "Fiber Glass"
+      },
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page performs detailed thermal stress analysis of rocket structures, calculating stress effects considering both mechanical and thermal loads. It determines maximum stress values, safety factors, and deformation characteristics."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "This analysis calculates thermal stress effects on rocket structure considering both mechanical and thermal loads:",
+        "material": "Material Properties: Uses material elasticity modulus, Poisson ratio, and yield strength",
+        "loading": "Loading Conditions: Considers mechanical loads and temperature changes",
+        "geometry": "Rocket Geometry: Uses rocket wall thickness and radius for calculations",
+        "analysis": "Analysis Process: Combines mechanical and thermal stresses with safety factors"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "mechanicalStress": "Mechanical Stress: Stress caused by applied loads",
+        "thermalStress": "Thermal Stress: Stress caused by temperature changes",
+        "totalStress": "Total Stress: Combined mechanical and thermal stresses",
+        "safetyFactor": "Safety Factor: Ratio of yield strength to total stress",
+        "deformation": "Deformation: Both thermal expansion and mechanical deformation"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify material properties and loading conditions",
+        "step2": "Start Analysis: Click the \"Start Analysis\" button",
+        "step3": "Review Results: Analyze stress values and safety factors",
+        "step4": "Download PDF: Export the analysis report if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic material properties for accurate results",
+        "tip2": "Consider temperature changes during flight phases",
+        "tip3": "Safety factor should be above 1.0 for safe design",
+        "tip4": "Download PDF report to save analysis results"
+      },
+      "accuracy": {
+        "title": "Analysis Accuracy",
+        "note": "This analysis provides theoretical calculations based on simplified models. For critical applications, detailed finite element analysis is recommended."
+      }
+    },
+    "pdf": {
+      "title": "Thermal Stress Analysis Report",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "valueAxis": "Value",
+      "parameterAxis": "Parameter",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "fatigue": {
+    "title": "Fatigue Analysis",
+    "subtitle": "Analyze your model rocket's fatigue life and calculate safety factors",
+    "form": {
+      "title": "Analysis Parameters",
+      "loading": {
+        "title": "Loading Conditions",
+        "maxLoad": "Maximum Load",
+        "maxLoadHelp": "Maximum applied stress",
+        "minLoad": "Minimum Load",
+        "minLoadHelp": "Minimum applied stress",
+        "totalCyclesRequired": "Required Total Load Cycles",
+        "totalCyclesRequiredHelp": "Total number of load cycles the rocket must withstand"
+      },
+      "structural": {
+        "title": "Structural and Material Factors",
+        "stressConcentrationFactor": "Stress Concentration Factor",
+        "stressConcentrationFactorHelp": "Factor accounting for stress concentrations (e.g., 1.5)",
+        "knockDownFactor": "Knock-down Factor",
+        "knockDownFactorHelp": "Safety factor for design (e.g., 0.9)",
+        "materialChoice": "Material Selection",
+        "materialChoiceHelp": "Select material or define custom properties"
+      },
+      "manual": {
+        "title": "Manual Material Properties",
+        "materialName": "Material Name",
+        "materialNameHelp": "Name of the custom material",
+        "ultimateStrength": "Ultimate Strength",
+        "ultimateStrengthHelp": "Material ultimate tensile strength",
+        "snCurveSlope": "S-N Curve Slope",
+        "snCurveSlopeHelp": "Slope of the S-N curve (typically negative, e.g., -0.09)",
+        "referenceCycles": "Reference Cycles",
+        "referenceCyclesHelp": "Reference number of cycles for S-N curve (e.g., 1,000,000)"
+      },
+      "material": {
+        "title": "Material Selection",
+        "materialChoice": "Select Material",
+        "materialChoiceHelp": "Select material or enter custom properties",
+        "customMaterial": "Custom Material",
+        "materialName": "Material Name",
+        "materialNameHelp": "Name of the custom material",
+        "ultimateStrength": "Ultimate Strength",
+        "ultimateStrengthHelp": "Material ultimate tensile strength",
+        "snCurveSlope": "S-N Curve Slope",
+        "snCurveSlopeHelp": "Slope of the S-N curve (typically negative, e.g., -0.09)",
+        "referenceCycles": "Reference Cycles",
+        "referenceCyclesHelp": "Reference number of cycles for S-N curve (e.g., 1,000,000)"
+      },
+      "analysis": {
+        "title": "Analysis Process"
+      }
+    },
+    "actions": {
+      "analyze": "Start Analysis",
+      "downloadPdf": "Download PDF"
+    },
+    "results": {
+      "title": "Analysis Results",
+      "report": {
+        "title": "Fatigue Analysis Report",
+        "material": "Material",
+        "stressAmplitude": "Stress Amplitude",
+        "fatigueLife": "Estimated Fatigue Life",
+        "safetyFactor": "Safety Factor"
+      },
+      "chart": {
+        "title": "Fatigue Analysis S-N Curve",
+        "idealCurve": "Ideal Material Curve",
+        "realCurve": "Adjusted Curve (with KDF)",
+        "workingPoint": "Working Point"
+      },
+      "safe": "Your design is safe and meets expected life requirements.",
+      "unsafe": "Your design is risky and fatigue failure is expected.",
+      "stressAmplitude": "Stress Amplitude",
+      "fatigueLife": "Fatigue Life",
+      "safetyFactor": "Safety Factor"
+    },
+    "materials": {
+      "Al7075": "7075-T6 Aluminum",
+      "Steel": "Structural Steel",
+      "CarbonFiber": "Carbon Fiber Composite",
+      "FiberGlass": "Fiberglass Composite",
+      "Manual": "User-Defined Material"
+    },
+    "axis": {
+      "cycles": "Load Cycles (N)",
+      "stress": "Stress Amplitude (Pa)"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page performs detailed fatigue analysis of rocket structures, calculating fatigue life considering cyclic loading conditions and material properties. It determines stress amplitude, estimated fatigue life, and safety factors."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "This analysis calculates fatigue life using S-N curve methodology:",
+        "loading": "Loading Conditions: Considers maximum and minimum stress levels and required cycles",
+        "structural": "Structural Factors: Accounts for stress concentration and knock-down factors",
+        "material": "Material Properties: Uses material ultimate strength and S-N curve characteristics",
+        "analysis": "Analysis Process: Calculates stress amplitude and fatigue life using material S-N curves"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "stressAmplitude": "Stress amplitude calculated from maximum and minimum loads",
+        "fatigueLife": "Estimated number of cycles before fatigue failure",
+        "safetyFactor": "Ratio of allowable stress to actual stress amplitude",
+        "snCurve": "S-N curve visualization showing material fatigue behavior"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify loading conditions and material properties",
+        "step2": "Start Analysis: Click the \"Start Analysis\" button",
+        "step3": "Review Results: Analyze fatigue life and safety factors",
+        "step4": "Check Chart: Examine S-N curve and working point",
+        "step5": "Download PDF: Export the analysis report if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic stress levels based on actual flight conditions",
+        "tip2": "Consider stress concentration factors for critical areas",
+        "tip3": "Safety factor should be above 1.0 for safe design",
+        "tip4": "Download PDF report to save analysis results"
+      },
+      "note": "This analysis provides theoretical calculations based on simplified S-N curve models. For critical applications, detailed finite element analysis and experimental validation are recommended."
+    },
+    "pdf": {
+      "title": "Fatigue Analysis Report",
+      "description": "Model Rocket Fatigue Life Analysis",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "material": "Material",
+      "stressAmplitude": "Stress Amplitude",
+      "fatigueLife": "Fatigue Life",
+      "safetyFactor": "Safety Factor",
+      "status": "Status",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "stability": {
+    "subtitle": "The rocket's balance and stability are calculated based on its center of mass (CG).",
+    "form": {
+      "title": "Analysis Parameters",
+      "physical": {
+        "title": "Physical Rocket Parameters",
+        "D": "Body Diameter",
+        "L_nose": "Nose Length",
+        "L_body": "Body Length",
+        "nose_type": "Nose Type",
+        "D.help": "Body diameter",
+        "L_nose.help": "Nose length",
+        "L_body.help": "Body length",
+        "nose_type.help": "Nose type",
+        "nose_type_options": {
+          "conical": "Conical",
+          "ogive": "Ogive",
+          "parabolic": "Parabolic",
+          "elliptical": "Elliptical"
+        }
+      },
+      "fin": {
+        "title": "Fin Geometry",
+        "Nfin": "Number of Fins",
+        "root_chord": "Root Chord",
+        "tip_chord": "Tip Chord",
+        "span": "Fin Span",
+        "x_root_LE": "Fin Starting Position",
+        "Nfin.help": "Number of fins",
+        "root_chord.help": "Fin root chord",
+        "tip_chord.help": "Fin tip chord",
+        "span.help": "Fin height",
+        "x_root_LE.help": "Fin starting position"
+      },
+      "mass": {
+        "title": "Mass and Center of Gravity",
+        "x_cg": "Center of Gravity Position",
+        "x_cg.help": "CG position (from nose tip)"
+      },
+      "analysis": {
+        "title": "Analysis Parameters",
+        "min_Mach": "Minimum Mach Number",
+        "max_Mach": "Maximum Mach Number",
+        "min_Mach.help": "Minimum Mach number",
+        "max_Mach.help": "Maximum Mach number"
+      },
+      "advanced": {
+        "title": "Advanced Calculation Options",
+        "calculationMode": "Calculation Mode",
+        "calculationModeDesc": "Calculation accuracy and complexity",
+        "mode": {
+          "standard": "Standard",
+          "advanced": "Advanced",
+          "experimental": "Experimental"
+        },
+        "transonicModeling": "Transonic Modeling",
+        "transonicModelingDesc": "Transonic region calculation method",
+        "transonic": {
+          "simplified": "Simplified",
+          "enhanced": "Enhanced",
+          "experimental": "Experimental"
+        },
+        "viscousEffects": "Include Viscous Effects",
+        "viscousEffectsDesc": "Effects of air viscosity on aerodynamics",
+        "compressibilityEffects": "Include Compressibility Effects",
+        "compressibilityEffectsDesc": "Air compressibility effects at high speeds"
+      }
+    },
+    "validation": {
+      "finCount": "Number of fins must be between 2-8",
+      "rootChord": "Root chord must be between 0.01-1.0 m",
+      "tipChord": "Tip chord must be between 0.01-0.5 m",
+      "span": "Fin span must be between 0.01-0.5 m",
+      "finPosition": "Fin position must be between 0-10 m"
+    },
+    "actions": {
+      "calculate": "Calculate",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page analyzes the static stability of a model rocket. It performs basic calculations for Mach=0 and shows changes with Mach through graphs."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis uses the rocket's physical properties to:",
+        "physical": "Physical Parameters",
+        "physicalDesc": "Considers body diameter, nose length and type",
+        "fin": "Fin Geometry",
+        "finDesc": "Calculates number of fins, dimensions and position",
+        "mass": "Mass Distribution",
+        "massDesc": "Analyzes center of gravity position",
+        "mach": "Mach Analysis",
+        "machDesc": "Evaluates stability at different Mach numbers"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "staticMargin": "Static Margin",
+        "staticMarginDesc": "Degree of rocket stability",
+        "neutralPoint": "Neutral Point",
+        "neutralPointDesc": "Aerodynamic center position",
+        "charts": "Charts",
+        "chartsDesc": "Changes with Mach number"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify rocket properties in the form fields on the left",
+        "step2": "Start Calculation: Click the \"Calculate\" button",
+        "step3": "Review Results: Analyze stability status and charts",
+        "step4": "Download PDF: Download the report in PDF format if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Static margin between 1.5-2.5 calibers is ideal",
+        "tip2": "Always measure CG position - this is a critical parameter",
+        "tip3": "Check stability at different Mach numbers",
+        "tip4": "Download PDF report to save results"
+      },
+      "note": "<span class=\"accuracy-label\">Note:</span> This analysis provides theoretical calculations based on simplified aerodynamic models. For critical applications, detailed CFD analysis and experimental validation are recommended."
+    },
+    "advanced": {
+      "title": "Advanced Features",
+      "description": "This analysis uses advanced aerodynamic calculation methods:",
+      "calculationModes": "Calculation Modes",
+      "mode": {
+        "standard": "Basic aerodynamic calculations",
+        "advanced": "Advanced Mach corrections and geometry effects",
+        "experimental": "Experimental data-based calculations"
+      },
+      "effects": "Physical Effects",
+      "viscous": "Effects of air viscosity on aerodynamic coefficients",
+      "compressibility": "Air compressibility effects at high speeds",
+      "transonic": "Shock wave and boundary layer effects in transonic region"
+    },
+    "methodology": {
+      "title": "Calculation Methodology",
+      "description": "This analysis uses the following scientific methods:",
+      "machCorrections": "Aerodynamic coefficient corrections based on Mach number",
+      "finGeometry": "Fin geometry and aerodynamic center calculations",
+      "aerodynamicCenter": "Nose, body, and fin aerodynamic centers",
+      "confidenceCalculation": "Calculation reliability and accuracy analysis",
+      "advancedCalculations": "Advanced transonic and supersonic calculations",
+      "transonicModeling": "Special modeling techniques for transonic region",
+      "validation": "Result validation and warning system"
+    },
+    "results": {
+      "title": "Analysis Results",
+      "staticMargin": "Static Margin",
+      "neutralPoint": "Neutral Point",
+      "centerOfGravity": "Center of Gravity",
+      "status": "Stability Status"
+    },
+    "status": {
+      "excellent": {
+        "title": "Excellent stability! This range is ideal.",
+        "description": "The rocket shows excellent stability. Ideal range for optimal flight performance."
+      },
+      "stable": {
+        "title": "Stable",
+        "description": "The rocket has sufficient stability for safe flight."
+      },
+      "unstable": {
+        "title": "Unstable! Rocket will not fly. Review the design.",
+        "description": "The rocket is unstable. Does not have sufficient stability for safe flight. Review the design."
+      },
+      "notAnalyzed": "Not Analyzed",
+      "pleaseAnalyze": "Please start analysis",
+      "marginal": "Marginal",
+      "stableMsg": "Rocket is stable (Min: {min}, Max: {max} calibers)",
+      "unstableMsg": "CRITICAL: Rocket is unstable ({value} calibers)",
+      "marginalMsg": "WARNING: Rocket is marginally stable ({value} calibers)"
+    },
+    "charts": {
+      "staticMargin": "Static Margin",
+      "cnaTotal": "C<sub>Nα</sub> Total",
+      "neutralPoint": "Neutral Point",
+      "centerOfGravity": "Center of Gravity"
+    },
+    "table": {
+      "mach": "Mach",
+      "staticMargin": "Static Margin",
+      "neutralPoint": "Neutral Point",
+      "cna": "C<sub>Nα</sub>"
+    },
+    "metrics": {
+      "confidence": "Confidence",
+      "accuracy": "Accuracy"
+    },
+    "warnings": {
+      "title": "Analysis Warnings",
+      "issues": "issues detected"
+    },
+    "recommendations": {
+      "title": "Recommendations"
+    },
+    "axis": {
+      "value": "Value",
+      "staticMargin": "Static Margin (calibers)",
+      "staticMarginShort": "Static Margin",
+      "cna": "C<sub>Nα</sub> (1/rad)",
+      "cnaShort": "C<sub>Nα</sub>",
+      "mach": "Mach Number",
+      "position": "Position (m)",
+      "positionShort": "Position"
+    },
+    "pdf": {
+      "title": "Stability Analysis Report",
+      "description": "This report contains data and results obtained from the static stability analysis performed for the model rocket. The report was prepared to present the rocket's stability status, static margin, and changes with Mach number.",
+      "statsTitle": "Stability Statistics",
+      "chartsTitle": "Stability Charts",
+      "statusTitle": "Stability Status",
+      "generatedOn": "Report generated on:",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "pressure": {
+    "title": "Pressure and Shear Force Analysis",
+    "subtitle": "Analysis of pressure and shear forces on rocket body during flight.",
+    "form": {
+      "title": "Analysis Parameters",
+      "physical": {
+        "title": "Physical Properties",
+        "diameter": "Rocket Diameter (m)",
+        "timeStep": "Time Step (s)"
+      },
+      "mass": {
+        "title": "Mass Parameters",
+        "payload": "Payload Mass (kg)",
+        "fuel": "Fuel Mass (kg)",
+        "structure": "Structure Mass (kg)"
+      },
+      "thrust": {
+        "title": "Thrust Parameters",
+        "thrust": "Thrust Force (N)",
+        "burnTime": "Burn Time (s)"
+      },
+      "aero": {
+        "title": "Aerodynamic Parameters",
+        "drag": "Drag Coefficient",
+        "wind": "Wind Velocity (m/s)",
+        "windDirection": "Wind Direction (°)",
+        "windDirectionDesc": "0° = headwind, 180° = tailwind"
+      },
+      "environmental": {
+        "title": "Environmental Conditions",
+        "altitude": "Launch Altitude (m)",
+        "altitudeDesc": "Launch site elevation above sea level",
+        "temperature": "Temperature (°C)",
+        "temperatureDesc": "Ambient temperature",
+        "humidity": "Humidity (%)",
+        "humidityDesc": "Air humidity level",
+        "pressure": "Atmospheric Pressure",
+        "pressureDesc": "Initial atmospheric pressure"
+      },
+      "advanced": {
+        "title": "Advanced Calculation Options",
+        "calculationMode": "Calculation Mode",
+        "calculationModeDesc": "Calculation accuracy and complexity",
+        "mode": {
+          "standard": "Standard",
+          "advanced": "Advanced",
+          "experimental": "Experimental"
+        },
+        "turbulenceModeling": "Turbulence Modeling",
+        "turbulenceModelingDesc": "Calculation of turbulence effects",
+        "turbulence": {
+          "simplified": "Simplified",
+          "enhanced": "Enhanced",
+          "experimental": "Experimental"
+        },
+        "atmosphericEffects": "Include Atmospheric Effects",
+        "atmosphericEffectsDesc": "Effects of altitude changes on atmospheric properties",
+        "viscousEffects": "Include Viscous Effects",
+        "viscousEffectsDesc": "Effects of air viscosity on drag",
+        "compressibilityEffects": "Include Compressibility Effects",
+        "compressibilityEffectsDesc": "Air compressibility effects at high speeds",
+        "windEffects": "Include Wind Effects",
+        "windEffectsDesc": "Effects of wind on rocket motion"
+      }
+    },
+    "validation": {
+      "errors": "Validation Errors"
+    },
+    "actions": {
+      "analyze": "Start Analysis",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page analyzes pressure and shear forces on the rocket body during flight. Detailed pressure distribution is calculated considering aerodynamic effects, atmospheric conditions, and rocket geometry."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "This analysis calculates pressure and shear forces on the rocket body during flight:",
+        "physical": "Physical properties include rocket geometry and time step parameters",
+        "mass": "Mass parameters specify payload, fuel, and structure masses",
+        "thrust": "Thrust parameters define engine performance and burn time",
+        "aero": "Aerodynamic parameters include drag coefficient and wind conditions"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "maxHeight": "Maximum altitude and flight profile",
+        "maxVelocity": "Maximum velocity and acceleration characteristics",
+        "maxPressure": "Maximum pressure values and distribution",
+        "maxShear": "Maximum shear force and critical points",
+        "table": "Detailed time-based data table"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify rocket properties and environmental conditions",
+        "step2": "Start Analysis: Click the \"Start Analysis\" button",
+        "step3": "Review Results: Analyze pressure and shear force values",
+        "step4": "Download PDF: Export the analysis report if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic rocket dimensions and mass values",
+        "tip2": "Specify environmental conditions (wind, temperature) correctly",
+        "tip3": "Advanced modes provide more accurate results but take longer",
+        "tip4": "Perform structural safety check for high pressure values",
+        "tip5": "Download PDF report to save analysis results"
+      },
+      "note": "This analysis provides theoretical calculations based on simplified aerodynamic models. For critical applications, detailed CFD analysis and experimental validation are recommended."
+    },
+    "results": {
+      "title": "Analysis Results",
+      "maxHeight": "Maximum Altitude",
+      "maxVelocity": "Maximum Velocity",
+      "maxPressure": "Maximum Pressure",
+      "maxShear": "Maximum Shear Force",
+      "maxMach": "Maximum Mach Number",
+      "maxReynolds": "Maximum Reynolds Number",
+      "flightTime": "Flight Time"
+    },
+    "table": {
+      "title": "Detailed Data Table",
+      "time": "Time (s)",
+      "height": "Altitude (m)",
+      "velocity": "Velocity (m/s)",
+      "pressure": "Pressure (Pa)",
+      "shear": "Shear Force (N)",
+      "mach": "Mach Number",
+      "reynolds": "Reynolds Number"
+    },
+    "metrics": {
+      "confidence": "Confidence",
+      "accuracy": "Accuracy"
+    },
+    "warnings": {
+      "title": "Analysis Warnings",
+      "issues": "issues detected",
+      "transonicRegion": "Transonic flight - careful analysis required",
+      "supersonicFlight": "Supersonic flight - heating effects should be considered",
+      "laminarFlow": "Laminar flow regime - low Reynolds number",
+      "highReynoldsNumber": "High Reynolds number - turbulent flow",
+      "highStructuralPressure": "High structural pressure - safety check required"
+    },
+    "recommendations": {
+      "title": "Recommendations",
+      "criticalHighPressure": "CRITICAL: Very high pressure values - urgent design change required",
+      "warningHighPressure": "WARNING: High pressure values - safety factor should be checked",
+      "goodStructuralPressure": "GOOD: Structural pressure values within safe limits",
+      "criticalHighShear": "CRITICAL: Very high shear force - structural integrity risk",
+      "warningHighShear": "WARNING: High shear force - structural check required",
+      "goodShearForce": "GOOD: Shear force values within safe limits",
+      "supersonicHeating": "Supersonic flight detected - heating analysis recommended",
+      "windTunnelTesting": "Low confidence - wind tunnel testing recommended",
+      "reviewParameters": "Review parameters and use realistic values",
+      "redesignRecommended": "Continuous high pressure - design should be reconsidered"
+    },
+    "pdf": {
+      "title": "Pressure and Shear Force Analysis Report",
+      "description": "Model Rocket Pressure and Shear Force Analysis",
+      "statsTitle": "Analysis Summary",
+      "tableTitle": "Detailed Data Table",
+      "generatedOn": "Report Generated On",
+      "error": "PDF generation error - please try again"
+    }
+  },
+  "vibration": {
+    "title": "Vibration Analysis",
+    "subtitle": "Analyze your rocket's natural frequencies and check for resonance risks",
+    "form": {
+      "title": "Analysis Parameters",
+      "geometry": {
+        "title": "Rocket Geometry",
+        "length": "Body Length",
+        "outerDiameter": "Outer Diameter",
+        "shellThickness": "Shell Thickness",
+        "lengthHelp": "Total length of rocket body",
+        "outerDiameterHelp": "Outer diameter of rocket body",
+        "shellThicknessHelp": "Thickness of rocket shell"
+      },
+      "material": {
+        "title": "Material Selection",
+        "materialChoice": "Select Material",
+        "customMaterial": "Custom Material",
+        "materialName": "Material Name",
+        "youngsModulus": "Young's Modulus (Pa)",
+        "density": "Density (kg/m³)",
+        "poissonRatio": "Poisson's Ratio",
+        "yieldStrength": "Yield Strength (Pa)",
+        "ultimateStrength": "Ultimate Strength (Pa)",
+        "motorFrequency": "Motor Vibration Frequency (Hz)",
+        "materialChoiceHelp": "Select material type for analysis",
+        "motorFrequencyHelp": "Vibration frequency of rocket motor"
+      },
+      "masses": {
+        "title": "Point Masses",
+        "addMass": "Add Mass",
+        "removeMass": "Remove",
+        "mass": "Mass",
+        "position": "Position from Nose"
+      },
+      "manual": {
+        "title": "Custom Material Properties",
+        "materialName": "Material Name",
+        "youngsModulus": "Young's Modulus (Pa)",
+        "density": "Density (kg/m³)",
+        "poissonRatio": "Poisson's Ratio",
+        "yieldStrength": "Yield Strength (Pa)",
+        "ultimateStrength": "Ultimate Strength (Pa)",
+        "materialNameHelp": "Name of custom material",
+        "youngsModulusHelp": "Elastic modulus of material",
+        "densityHelp": "Mass density of material",
+        "poissonRatioHelp": "Poisson's ratio (typically 0.3)",
+        "yieldStrengthHelp": "Yield strength of material",
+        "ultimateStrengthHelp": "Ultimate tensile strength"
+      },
+      "analysis": {
+        "title": "Analysis Settings"
+      }
+    },
+    "actions": {
+      "analyze": "Start Analysis",
+      "downloadPdf": "Download PDF"
+    },
+    "results": {
+      "title": "Resonance Analysis Results",
+      "safe": "Motor vibration frequency is sufficiently far from natural frequencies. Low resonance risk.",
+      "unsafe": "Motor frequency is close to natural frequency. High resonance risk detected!",
+      "safeShort": "Low resonance risk",
+      "unsafeShort": "High resonance risk detected!",
+      "warning": "Resonance Risk Detected!",
+      "warningText": "Motor frequency is dangerously close to the {mode} natural frequency. Consider design modifications.",
+      "naturalFrequencies": "Natural Frequencies",
+      "resonanceCheck": "Resonance Check",
+      "report": {
+        "title": "Analysis Report",
+        "material": "Material",
+        "motorFrequency": "Motor Frequency"
+      },
+      "table": {
+        "mode": "Mode",
+        "frequency": "Frequency (Hz)",
+        "firstMode": "1st Mode",
+        "secondMode": "2nd Mode",
+        "thirdMode": "3rd Mode",
+        "fourthMode": "4th Mode",
+        "motorFrequency": "Motor Frequency",
+        "status": "Resonance Status"
+      },
+      "chart": {
+        "title": "Natural Frequencies vs Motor Frequency",
+        "thicknessTitle": "Effect of Shell Thickness on Natural Frequencies",
+        "modes": "Vibration Modes",
+        "frequency": "Frequency (Hz)",
+        "thickness": "Shell Thickness (mm)",
+        "naturalFrequencies": "Natural Frequencies",
+        "motorFrequency": "Motor Frequency"
+      }
+    },
+    "materials": {
+      "AL7075": "7075-T6 Aluminum",
+      "Steel": "Structural Steel",
+      "CarbonFiber": "Carbon Fiber Composite",
+      "FiberGlass": "Fiberglass Composite",
+      "Manual": "Custom Material"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose",
+        "text": "This analysis calculates the natural frequencies of your rocket structure and checks for potential resonance risks with motor vibration frequencies."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis uses finite element methods to calculate natural frequencies:",
+        "geometry": "Defines rocket dimensions and shell thickness for structural modeling",
+        "material": "Specifies material properties including Young's modulus and density",
+        "masses": "Adds point masses to simulate payload and motor weight distribution",
+        "analysis": "Performs modal analysis to find natural frequencies and resonance risks"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "naturalFrequencies": "First four natural frequencies of the rocket structure",
+        "resonanceCheck": "Safety assessment comparing motor frequency to natural frequencies",
+        "frequencyChart": "Visual representation of natural frequencies and motor frequency",
+        "thicknessChart": "Effect of shell thickness on natural frequencies"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Geometry: Specify rocket length, outer diameter, and shell thickness",
+        "step2": "Select Material: Choose material type or enter custom properties",
+        "step3": "Add Masses: Define point masses and their positions along the rocket",
+        "step4": "Start Analysis: Click the analyze button to calculate natural frequencies",
+        "step5": "Review Results: Check resonance status and examine frequency charts"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Ensure motor frequency is at least 20% different from natural frequencies",
+        "tip2": "Consider adding masses at different positions to see frequency changes",
+        "tip3": "Thicker shells generally increase natural frequencies",
+        "tip4": "Carbon fiber composites provide higher stiffness-to-weight ratios"
+      }
+    },
+    "pdf": {
+      "title": "Vibration Analysis Report",
+      "subtitle": "Natural Frequency Analysis and Resonance Risk Assessment",
+      "status": "Resonance Status",
+      "material": "Material Properties",
+      "geometry": "Rocket Geometry",
+      "masses": "Point Masses",
+      "frequencies": "Natural Frequencies",
+      "motorFreq": "Motor Frequency",
+      "analysis": "Analysis Results",
+      "recommendations": "Recommendations",
+      "analysisResults": "Analysis Results",
+      "charts": "Charts",
+      "materialProperties": "Material Properties",
+      "pointMasses": "Point Masses",
+      "property": "Property",
+      "value": "Value",
+      "unit": "Unit",
+      "parameter": "Parameter",
+      "frequency": "Frequency",
+      "mode": "Mode",
+      "materialName": "Material Name",
+      "youngModulus": "Young's Modulus",
+      "density": "Density",
+      "poissonRatio": "Poisson's Ratio",
+      "length": "Length",
+      "outerDiameter": "Outer Diameter",
+      "thickness": "Thickness",
+      "massNumber": "Mass #",
+      "mass": "Mass",
+      "position": "Position",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "thermal": {
+    "title": "Thermal Analysis",
+    "subtitle": "Analyze thermal loads your model rocket will be exposed to during flight",
+    "form": {
+      "title": "Analysis Parameters",
+      "material": {
+        "title": "Material Selection",
+        "materialChoice": "Select Material",
+        "materialChoiceHelp": "Select material or enter custom properties",
+        "customMaterial": "Custom Material",
+        "density": "Density (kg/m³)",
+        "specificHeat": "Specific Heat (J/kg·K)",
+        "thermalConductivity": "Thermal Conductivity (W/m·K)",
+        "temperatureLimit": "Temperature Limit (°C)"
+      },
+      "geometry": {
+        "title": "Geometric Parameters",
+        "radius": "Rocket Base Radius",
+        "length": "Nose Cone Length",
+        "wallThickness": "Wall Thickness",
+        "diameter": "Rocket Diameter"
+      },
+      "noseCone": {
+        "title": "Nose Cone Type",
+        "shape": "Nose Cone Shape",
+        "conical": "Conical",
+        "ogive": "Ogive",
+        "elliptical": "Elliptical",
+        "parabolic": "Parabolic"
+      },
+      "thermal": {
+        "title": "Thermal Parameters",
+        "emissivity": "Emissivity",
+        "emissivityHelp": "Surface emissivity value",
+        "ambientTemperature": "Ambient Temperature (°C)",
+        "ambientTemperatureHelp": "Ambient temperature"
+      },
+      "flight": {
+        "title": "Flight Profile",
+        "maxTime": "Maximum Time",
+        "maxTimeHelp": "Analysis duration",
+        "maxVelocity": "Maximum Velocity",
+        "maxVelocityHelp": "Maximum flight velocity",
+        "maxAltitude": "Maximum Altitude",
+        "maxAltitudeHelp": "Maximum flight altitude"
+      }
+    },
+    "actions": {
+      "analyze": "Start Thermal Analysis",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF",
+      "reset": "Reset Form"
+    },
+    "results": {
+      "title": "Thermal Analysis Results",
+      "temperatureChart": "Temperature Chart",
+      "heatFlowChart": "Heat Flow Chart",
+      "safetyStatus": "Safety Status",
+      "warnings": "Warning Messages",
+      "maxTemperature": "Maximum Surface Temperature",
+      "materialLimit": "Material Limit Temperature",
+      "status": {
+        "safe": "SAFE",
+        "warning": "WARNING",
+        "critical": "CRITICAL"
+      },
+      "chartTitles": {
+        "temperature": "Rocket Surface Temperature vs Time",
+        "heatFlow": "Net Heat Flow vs Time"
+      },
+      "chartLabels": {
+        "temperature": "Surface Temperature (°C)",
+        "heatFlow": "Net Heat Flow (W/m²)",
+        "time": "Time (s)",
+        "temperatureAxis": "Temperature (°C)",
+        "heatFlowAxis": "Net Heat Flow (W/m²)"
+      }
+    },
+    "materials": {
+      "Al7075": "7075-T6 Aluminum",
+      "Steel": "Structural Steel",
+      "CarbonFiber": "Carbon Fiber Composite",
+      "FiberGlass": "Fiberglass Composite"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This module analyzes thermal loads your model rocket will be exposed to during flight. It calculates temperature distribution on rocket surface, heat flow, and material safety limits."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "Thermal analysis performs calculations using the following parameters:",
+        "material": "Thermal properties of rocket material",
+        "geometry": "Rocket dimensions and shape",
+        "thermal": "Emissivity and ambient temperature",
+        "flight": "Velocity, altitude and time parameters"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "Information you will obtain from thermal analysis results:",
+        "temperatureChart": "Time-based surface temperature variation",
+        "heatFlowChart": "Net heat flow variation over time",
+        "safetyStatus": "Comparison with material limits",
+        "warnings": "Recommendations for critical situations"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Material Selection: Select your rocket material or enter custom material properties",
+        "step2": "Geometric Parameters: Determine rocket dimensions and shape",
+        "step3": "Thermal Parameters: Adjust emissivity and ambient temperature",
+        "step4": "Start Analysis: Click the \"Start Thermal Analysis\" button"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic values in material selection",
+        "tip2": "Adjust flight profile parameters according to your rocket's characteristics",
+        "tip3": "If you receive critical warnings, make material or design changes",
+        "tip4": "If using custom materials, enter correct thermal properties",
+        "tip5": "Save results by exporting to PDF"
+      },
+      "note": "<span class=\"accuracy-label\">Note:</span> This analysis is for educational purposes and is not sufficient for professional design. More detailed thermal analysis is required for real rocket designs."
+    },
+    "loading": {
+      "title": "Thermal Analysis in Progress",
+      "message": "Calculating rocket surface temperature and heat flow..."
+    },
+    "warnings": {
+      "safe": "Temperature is very low, design is safe.",
+      "safeModerate": "Temperature is at reasonable level, design is safe.",
+      "warning": "Temperature is close to limits, be careful.",
+      "critical": "CRITICAL! Temperature exceeds material limit. Urgent design change required. Material selection or thermal protection system should be reviewed."
+    },
+    "pdfReport": {
+      "title": "Thermal Analysis Report",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "description": "Model Rocket Thermal Analysis",
+      "material": "Material Properties",
+      "geometry": "Rocket Geometry",
+      "thermal": "Thermal Parameters",
+      "flight": "Flight Profile",
+      "results": "Analysis Results",
+      "charts": "Analysis Charts",
+      "generatedOn": "Report Generated On",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    },
+    "axis": {
+      "time": "Time (s)",
+      "value": "Value"
+    },
+    "pdf": {
+      "title": "Analysis Results",
+      "maxTemperature": "Maximum Temperature",
+      "materialLimit": "Material Temperature Limit",
+      "status": {
+        "safe": "SAFE",
+        "warning": "WARNING",
+        "critical": "CRITICAL"
+      },
+      "chartTitles": {
+        "temperature": "Temperature vs Time",
+        "heatFlow": "Heat Flow vs Time"
+      },
+      "temperatureChart": "Temperature (°C)",
+      "heatFlowChart": "Heat Flow (W/m²)",
+      "safetyStatus": "Safety Status",
+      "warnings": "Warnings"
+    }
+  },
+  "rocket-cd-calculator": {
+    "title": "CD Coefficient Calculator",
+    "subtitle": "Rocket drag coefficient and velocity simulation (Burnout CD Smoothing)",
+    "form": {
+      "title": "Rocket Parameters",
+      "dimensions": {
+        "title": "Rocket Dimensions",
+        "rocketLength": "Rocket Length",
+        "rocketDiameter": "Body Diameter",
+        "noseLength": "Nose Length"
+      },
+      "fin": {
+        "title": "Fin Parameters",
+        "finLength": "Fin Length",
+        "finWidth": "Fin Width",
+        "finThickness": "Fin Thickness",
+        "numberOfFins": "Number of Fins",
+        "finEfficiency": "Fin Efficiency"
+      },
+      "motor": {
+        "title": "Motor and Mass Parameters",
+        "initialMass": "Initial Mass",
+        "finalMass": "Final Mass",
+        "thrust": "Thrust Force",
+        "burnTime": "Burn Time"
+      },
+      "atmosphere": {
+        "title": "Atmospheric Parameters",
+        "airDensity": "Air Density",
+        "soundSpeed": "Sound Speed",
+        "gravity": "Gravity"
+      },
+      "configuration": {
+        "title": "Configuration",
+        "noseType": "Nose Cone Type",
+        "timeStep": "Time Step",
+        "maxTime": "Maximum Time",
+        "smoothingFactor": "CD Smoothing"
+      },
+      "actions": {
+        "simulate": "Start Simulation",
+        "calculating": "Calculating...",
+        "downloadPdf": "Download PDF"
+      }
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This calculator analyzes the drag coefficient (CD) of the rocket in different flight regimes and provides realistic results with post-burnout CD smoothing. It evaluates the rocket's aerodynamic performance based on Mach number."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The simulation calculates CD using the following components:",
+        "dimensions": "Rocket dimensions: Length, diameter and nose cone geometry",
+        "fin": "Fin parameters: Fin dimensions, number and efficiency",
+        "motor": "Motor and mass: Thrust force, burn time and mass change",
+        "atmosphere": "Atmospheric conditions: Air density, sound speed and gravity",
+        "configuration": "Simulation settings: Time step and CD smoothing"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "The simulation results in the following graphs and data:",
+        "velocity": "Rocket velocity: Velocity change over time and maximum velocity",
+        "dragCoefficient": "Drag coefficient: CD change over time",
+        "height": "Altitude profile: Rocket height-time graph",
+        "charts": "Visual graphs: Velocity, CD and height charts"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Rocket Dimensions: Enter rocket length, diameter and nose cone length",
+        "step2": "Fin Parameters: Determine fin dimensions, number and efficiency",
+        "step3": "Motor Parameters: Set thrust force, burn time and mass values",
+        "step4": "Start Simulation: Click 'Start Simulation' button to run the analysis"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Enter realistic rocket dimensions (e.g., 1m length, 0.1m diameter)",
+        "tip2": "Compare different nose cone types to optimize aerodynamic performance",
+        "tip3": "Observe drag changes based on Mach number",
+        "tip4": "Optimize results by adjusting CD smoothing factor (0.1-0.3 recommended)"
+      },
+      "note": "This simulation uses academic standard physics models and provides <strong>95%+ accuracy</strong>."
+    },
+    "results": {
+      "title": "Simulation Results",
+      "maxVelocity": "Maximum Velocity",
+      "maxCd": "Maximum CD",
+      "maxHeight": "Maximum Height",
+      "maxDragForce": "Maximum Drag",
+      "maxMach": "Maximum Mach",
+        "charts": {
+          "title": "Simulation Charts",
+          "velocity": "Rocket Velocity vs Time",
+          "cd": "Drag Coefficient (CD) vs Time",
+          "height": "Height vs Time"
+        },
+        "axis": {
+          "value": "Value",
+          "velocity": "Velocity (m/s)",
+          "cd": "CD",
+          "height": "Height (m)",
+          "time": "Time (s)"
+        }
+    },
+    "noseTypes": {
+      "Konik": "Conical",
+      "Ogive": "Ogive",
+      "Eliptik": "Elliptical",
+      "Parabolik": "Parabolic"
+    },
+    "pdf": {
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "buckling": {
+    "title": "Buckling Analysis",
+    "subtitle": "Model rocket buckling analysis. Includes material library, yield stress control, target safety factor, buckling deformation and elastic deformation calculations.",
+    "form": {
+      "title": "Buckling Analysis Parameters",
+      "material": {
+        "title": "Material Selection",
+        "select": "Select Material",
+        "subtitle": "Select material or enter custom properties",
+        "custom": "Define Your Own Material",
+        "customTitle": "Custom Material Properties",
+        "youngModulus": "Young's Modulus (GPa)",
+        "poissonRatio": "Poisson Ratio",
+        "yieldStrength": "Yield Strength (MPa)",
+        "density": "Density (kg/m³)",
+        "youngModulusDesc": "Young's modulus (GPa)",
+        "poissonRatioDesc": "Poisson ratio (0-1 range)",
+        "yieldStrengthDesc": "Yield strength (MPa)",
+        "densityDesc": "Density (kg/m³)"
+      },
+      "geometry": {
+        "title": "Rocket Geometry",
+        "radius": "Shell Radius",
+        "length": "Shell Length",
+        "radiusDesc": "Shell radius",
+        "lengthDesc": "Shell length"
+      },
+      "loading": {
+        "title": "Loading Parameters",
+        "axialLoad": "Applied Axial Load",
+        "kdf": "Conditional Support Factor (KDF)",
+        "sdf": "Structural Deviation Factor (SDF)",
+        "targetSafetyFactor": "Target Safety Factor",
+        "axialLoadDesc": "Applied axial load",
+        "kdfDesc": "Conditional support factor",
+        "sdfDesc": "Structural deviation factor",
+        "targetSafetyFactorDesc": "Target safety factor"
+      }
+    },
+    "actions": {
+      "calculate": "Start Analysis",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page performs model rocket buckling analysis by calculating the buckling resistance of the rocket body. It includes material library, yield stress control, target safety factor, buckling deformation and elastic deformation calculations."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis uses your rocket's physical properties to:",
+        "material": "Evaluate material properties and Young's modulus",
+        "geometry": "Calculate rocket geometry and shell thickness",
+        "loading": "Analyze axial load, KDF and SDF factors"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "minThickness": "Minimum shell thickness calculation",
+        "criticalStress": "Critical buckling stress analysis",
+        "estimatedWeight": "Estimated body weight calculation",
+        "elasticDeformation": "Elastic deformation (elongation/shortening)",
+        "bucklingDeformation": "Buckling deformation calculation",
+        "criticalLoad": "Critical buckling load evaluation"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Select Material: Choose from predefined materials or enter custom material properties",
+        "step2": "Enter Geometry: Specify rocket shell radius and length",
+        "step3": "Loading Parameters: Enter axial load, KDF, SDF and target safety factor values",
+        "step4": "Start Analysis: Click \"Start Analysis\" button and review results"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic values - very high loading values may yield non-physical results",
+        "tip2": "Keep target safety factor around 2.0 - suitable for typical engineering applications",
+        "tip3": "Try different materials to optimize your design",
+        "tip4": "If buckling deformation occurs, review your design",
+        "tip5": "Download the PDF report to save results"
+      },
+      "note": "<span class=\"accuracy-label\">Accuracy Note:</span> Calculations on this page are performed according to engineering standards."
+    },
+    "results": {
+      "title": "Analysis Results",
+      "minThickness": "Minimum Shell Thickness",
+      "criticalStress": "Critical Buckling Stress",
+      "estimatedWeight": "Estimated Body Weight",
+      "elasticDeformation": "Elastic Deformation",
+      "bucklingDeformation": "Buckling Deformation",
+      "criticalLoad": "Critical Buckling Load",
+      "safetyFactor": "Safety Factor",
+      "noBuckling": "No buckling occurs"
+    },
+    "status": {
+      "safe": "SAFE",
+      "unsafe": "RISKY",
+      "safeDescription": "Design is safe: Calculated thickness and material prevent buckling under applied load.",
+      "unsafeDescription": "Design is unsafe: Shell thickness is insufficient or applied load exceeds critical load."
+    },
+    "summary": {
+      "material": {
+        "title": "Material Summary",
+        "name": "Material",
+        "youngModulus": "Young's Modulus",
+        "poissonRatio": "Poisson Ratio",
+        "yieldStrength": "Yield Strength",
+        "density": "Density"
+      },
+      "geometry": {
+        "title": "Geometry Summary",
+        "radius": "Radius",
+        "length": "Length",
+        "minThickness": "Minimum Thickness"
+      }
+    },
+    "pdf": {
+      "title": "Buckling Analysis Report",
+      "description": "This report contains data obtained from model rocket buckling analysis and calculations. The report was prepared to visually and numerically present the buckling resistance and safety factor of the rocket.",
+      "resultsTitle": "Analysis Results",
+      "summaryTitle": "Parameter Summary",
+      "generatedOn": "Report generated on:",
+      "analysisResults": "Analysis Results",
+      "charts": "Analysis Charts",
+      "materialProperties": "Material Properties",
+      "geometry": "Geometry",
+      "loadingParameters": "Loading Parameters",
+      "property": "Property",
+      "value": "Value",
+      "unit": "Unit",
+      "parameter": "Parameter",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    },
+    "chart1": {
+      "title": "Effect of Shell Thickness on Critical Load",
+      "xAxis": "Shell Thickness (mm)",
+      "yAxis": "Critical Buckling Load (N)",
+      "theoreticalCurve": "Theoretical Curve",
+      "targetSafetyPoint": "Target Safety Point",
+      "appliedLoad": "Applied Load"
+    },
+    "chart2": {
+      "title": "Load - Buckling Deformation Relationship",
+      "xAxis": "Applied Load Pa (N)",
+      "yAxis": "Buckling Deformation (mm)",
+      "theoreticalBucklingCurve": "Theoretical Buckling Curve",
+      "analysisPoint": "Analysis Point"
+    },
+    "charts": {
+      "title": "Chart Analysis",
+      "chart1Title": "Effect of Shell Thickness on Critical Load",
+      "chart2Title": "Load - Buckling Deformation Relationship"
+    },
+    "materials": {
+      "aluminum7075": "1. Aluminum 7075",
+      "steel": "2. Steel",
+      "carbonFiber": "3. Carbon Fiber",
+      "fiberglass": "4. Fiberglass"
+    }
+  },
+  "pressureShear": {
+    "title": "Pressure and Shear Force Analysis",
+    "subtitle": "Analysis calculating rocket flight to apogee. Material selection, pressure distribution, shear force and moment analysis.",
+    "form": {
+      "title": "Rocket and Material Parameters",
+      "rocket": {
+        "title": "Rocket Parameters",
+        "L": "Rocket length",
+        "D": "Rocket diameter",
+        "t_wall": "Wall thickness",
+        "m_dry": "Dry mass",
+        "m_prop": "Motor mass / propellant",
+        "t_burn": "Motor burn time",
+        "Cd": "Drag coefficient (Cd)",
+        "ThrustN": "Motor thrust (constant)",
+        "D.help": "Rocket diameter",
+        "t_wall.help": "Wall thickness",
+        "m_dry.help": "Dry mass",
+        "m_prop.help": "Propellant mass",
+        "t_burn.help": "Burn time",
+        "Cd.help": "Drag coefficient",
+        "ThrustN.help": "Motor thrust"
+      },
+      "material": {
+        "title": "Material Selection",
+        "choice": "Select Material",
+        "choiceHelp": "Select material or enter custom properties",
+        "custom": "Custom Material",
+        "custom_E": "Young's Modulus",
+        "custom_G": "Shear Modulus",
+        "custom_sigma_y": "Yield stress",
+        "custom_rho": "Density",
+        "custom_E.help": "Young's modulus",
+        "custom_G.help": "Shear modulus",
+        "custom_sigma_y.help": "Yield stress",
+        "custom_rho.help": "Density"
+      }
+    },
+    "actions": {
+      "simulate": "Start Analysis",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "calculating": "Calculation in progress, please wait...",
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This analysis calculates rocket flight up to apogee, performing pressure distribution, shear force and moment analysis."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis follows these steps:",
+        "rocket": "Enter rocket dimensions, mass and motor parameters",
+        "material": "Select material properties or enter custom values",
+        "simulate": "Start simulation and analyze results"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "The analysis provides these results:",
+        "dynamicPressure": "Dynamic pressure variation during flight",
+        "vonMisesStress": "Von-Mises stress analysis and safety factor",
+        "table": "Time step results table"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Rocket Dimensions: Enter rocket length, diameter and wall thickness",
+        "step2": "Mass Information: Specify dry mass and propellant mass",
+        "step3": "Motor Parameters: Enter burn time and thrust",
+        "step4": "Material Selection: Choose from preset materials or enter custom values"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic rocket dimensions",
+        "tip2": "Enter material properties correctly",
+        "tip3": "Set motor parameters according to manufacturer data",
+        "tip4": "Analyze results carefully"
+      }
+    },
+    "results": {
+      "title": "Analysis Results",
+      "apogee": "Apogee",
+      "maxDynamicPressure": "Max Dynamic Pressure",
+      "maxVonMisesStress": "Max Von-Mises Stress",
+      "safetyFactor": "Safety Factor",
+      "tableTitle": "Time Step Results"
+    },
+    "charts": {
+      "dynamicPressure": "Dynamic Pressure Analysis",
+      "vonMisesStress": "Von-Mises Stress Analysis"
+    },
+    "table": {
+      "time": "Time (s)",
+      "altitude": "Altitude (m)",
+      "velocity": "Velocity (m/s)",
+      "dynamicPressure": "Dynamic Pressure (Pa)",
+      "vonMisesStress": "Von-Mises Stress (MPa)"
+    },
+    "axis": {
+      "value": "Value",
+      "time": "Time (s)"
+    },
+    "pdf": {
+      "title": "Pressure and Shear Force Analysis Report",
+      "description": "This report contains data and graphical outputs obtained from pressure and shear force analyses performed for the rocket.",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "generatedOn": "Report generated on:",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "rocket-design-optimization": {
+    "title": "Rocket Design Optimization",
+    "subtitle": "The most efficient design options are determined by considering all probabilities and optimization rules. The outputs guide the design development process.",
+    "form": {
+      "title": "Optimization Parameters",
+      "material": {
+        "title": "Material Properties",
+        "rho_nose": "Nose Density",
+        "rho_body": "Body Density",
+        "rho_fin": "Fin Density"
+      },
+      "rocket": {
+        "title": "Rocket Properties",
+        "m_fuel": "Fuel Mass",
+        "Thrust": "Thrust",
+        "tburn": "Burn Time",
+        "Cd": "Drag Coefficient",
+        "body_radius": "Body Radius"
+      },
+      "bounds": {
+        "title": "Design Variable Bounds",
+        "nose_min": "Nose Length Min",
+        "nose_max": "Nose Length Max",
+        "body_min": "Body Length Min",
+        "body_max": "Body Length Max",
+        "fin_min": "Fin Area Min",
+        "fin_max": "Fin Area Max"
+      }
+    },
+    "actions": {
+      "run": "Run Optimization",
+      "downloadPdf": "Download PDF"
+    },
+    "results": {
+      "sectionTitle": "Optimization Results",
+      "nose": "Optimal Nose Length",
+      "body": "Optimal Body Length",
+      "fin": "Optimal Fin Area",
+      "apogee": "Maximum Apogee"
+    },
+    "charts": {
+      "noseTitle": "Nose Length Sensitivity",
+      "bodyTitle": "Body Length Sensitivity",
+      "finTitle": "Fin Area Sensitivity",
+      "noseDataset": "Nose Length",
+      "bodyDataset": "Body Length",
+      "finDataset": "Fin Area"
+    },
+    "axis": {
+      "apogee": "Apogee [m]",
+      "apogeeShort": "Apogee",
+      "parameterValue": "Parameter Value",
+      "noseLength": "Nose Length",
+      "bodyLength": "Body Length",
+      "finArea": "Fin Area"
+    },
+    "errors": {
+      "warningPrefix": "Optimization Warning:",
+      "outOfBounds": "is outside bounds",
+      "finNonPositive": "Fin Area cannot be negative or zero ({value} m²). Please check your input parameters.",
+      "apogeeNonPositive": "Apogee cannot be negative or zero ({value} m). Please check your input parameters."
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page optimizes your rocket's design. By analyzing combinations of different parameters, it identifies the best design options to reach maximum altitude. The optimization algorithm calculates the most suitable dimensions to maximize performance."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The optimization algorithm uses your rocket's physical properties to:",
+        "material": "Material Properties: Considers densities of nose, body, and fins",
+        "rocket": "Rocket Properties: Fuel mass, thrust, burn time, and aerodynamic parameters",
+        "bounds": "Design Variable Bounds: Min-max values for nose length, body length, and fin area"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When optimization completes, you will obtain:",
+        "nose": "Optimal Nose Length: Best nose size to reach max altitude",
+        "body": "Optimal Body Length: Body size for best performance",
+        "fin": "Optimal Fin Area: Fin size for stability and performance",
+        "apogee": "Maximum Apogee: Highest point achievable with these parameters",
+        "sens": "Sensitivity Charts: Visual analysis of parameter impacts"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Set material and rocket properties in the form",
+        "step2": "Set Bounds: Choose min/max for design variables",
+        "step3": "Start Optimization: Click \"Run Optimization\"",
+        "step4": "Review Results: Analyze optimal values and sensitivity charts",
+        "step5": "Download PDF: Save the report if needed"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use real material densities (e.g., aluminum: 2700 kg/m³)",
+        "tip2": "Keep bounds realistic — very wide ranges increase compute time",
+        "tip3": "Set fuel mass and thrust according to your motor specs",
+        "tip4": "Use sensitivity charts to identify influential parameters",
+        "tip5": "Download the PDF report to save results"
+      }
+    },
+    "pdf": {
+      "title": "Rocket Design Optimization Report",
+      "description": "This analysis focuses on optimizing rocket design parameters to achieve maximum performance and efficiency. Iterative simulations identify the best trade-off between stability, altitude, and structural weight.",
+      "resultsTitle": "Optimization Results",
+      "chartsTitle": "Sensitivity Analysis Charts",
+      "generatedOn": "Report generated on:",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "parameter-save": {
+    "title": "Parameter Management",
+    "description": "Save and load your parameters",
+    "actions": {
+      "save": "Save Parameters",
+      "load": "Load Parameters",
+      "parameterCount": "({{count}} saved)"
+    },
+    "save": {
+      "title": "Save Parameters",
+      "name": "Name *",
+      "namePlaceholder": "Enter a name for the parameter set",
+      "nameHelp": "Maximum 50 characters",
+      "description": "Description",
+      "descriptionPlaceholder": "Optional description (maximum 200 characters)",
+      "descriptionHelp": "Maximum 200 characters",
+      "cancel": "Cancel",
+      "save": "Save",
+      "saving": "Saving...",
+      "success": "Parameters saved successfully!",
+      "error": "An error occurred while saving parameters.",
+      "nameRequired": "Please enter a name.",
+      "nameExists": "This name is already in use. Please choose a different name."
+    },
+    "load": {
+      "title": "Load Saved Parameters",
+      "load": "Load",
+      "loadTooltip": "Load parameters",
+      "edit": "Edit",
+      "editTooltip": "Edit parameters",
+      "delete": "Delete",
+      "deleteTooltip": "Delete parameters",
+      "noParameters": {
+        "title": "No saved parameters yet",
+        "description": "Use the \"Save\" button to save your parameters."
+      }
+    },
+    "edit": {
+      "title": "Edit Parameters",
+      "name": "Name *",
+      "namePlaceholder": "Enter a name for the parameter set",
+      "nameHelp": "Maximum 50 characters",
+      "description": "Description",
+      "descriptionPlaceholder": "Optional description (maximum 200 characters)",
+      "descriptionHelp": "Maximum 200 characters",
+      "cancel": "Cancel",
+      "update": "Update",
+      "updating": "Updating...",
+      "success": "Parameters updated successfully!",
+      "error": "An error occurred while updating parameters.",
+      "nameRequired": "Please enter a name.",
+      "nameExists": "This name is already in use. Please choose a different name."
+    },
+    "delete": {
+      "title": "Delete Parameters",
+      "confirmMessage": "Are you sure you want to delete the parameter set \"{{name}}\"?",
+      "warning": "This action cannot be undone.",
+      "cancel": "Cancel",
+      "delete": "Delete",
+      "deleting": "Deleting...",
+      "success": "Parameters deleted successfully!",
+      "error": "An error occurred while deleting parameters."
+    }
+  },
+  "buckling-simulation": {
+    "title": "Buckling Simulation",
+    "subtitle": "Observe the rocket's buckling behavior by changing the load",
+    "loadControl": "Load Control (N)",
+    "currentLoad": "Current Load",
+    "reset": "Reset",
+    "criticalLoad": "Critical Load",
+    "loadRatio": "Load Ratio",
+    "status": "Status",
+    "safe": "SAFE",
+    "buckling": "BUCKLING",
+    "legend": {
+      "title": "Simulation Description",
+      "safeZone": "Safe Zone (P < Pcr)",
+      "warningZone": "Warning Zone (P ≈ Pcr)",
+      "bucklingZone": "Buckling Zone (P > Pcr)",
+      "description": "The rocket bends sinusoidally according to the Euler buckling formula when the critical load (Pcr) is exceeded. Buckling deformation increases as the load increases and threatens the structural integrity of the rocket."
+    },
+    "canvas": {
+      "simulationData": "SIMULATION DATA",
+      "critical": "Critical",
+      "ratio": "Ratio",
+      "status": "Status",
+      "safe": "SAFE",
+      "buckling": "BUCKLING"
+    },
+    "analysisResults": {
+      "title": "Analysis Results",
+      "minThickness": "Min. Thickness",
+      "estimatedWeight": "Estimated Weight",
+      "elasticDeformation": "Elastic Deformation",
+      "bucklingDeformation": "Buckling Deformation",
+      "safetyStatus": "Safety Status",
+      "safe": "SAFE",
+      "unsafe": "UNSAFE"
+    }
+  },
+  "composite": {
+    "subtitle": "The strength and performance results of composite materials are obtained through calculations based on default estimates.",
+    "form": {
+      "title": "Composite Parameters",
+      "materials": {
+        "title": "Materials",
+        "addButton": "+ Add Material",
+        "material": "Material",
+        "ex": "Ex",
+        "ey": "Ey",
+        "gxy": "Gxy",
+        "vxy": "vxy [-]",
+        "density": "Density",
+        "xt": "Xt (Long. Tensile)",
+        "xc": "Xc (Long. Compressive)",
+        "yt": "Yt (Trans. Tensile)",
+        "yc": "Yc (Trans. Compressive)",
+        "s": "S (Shear Strength)"
+      },
+      "plies": {
+        "title": "Layers (Plies)",
+        "addButton": "+ Add Layer",
+        "ply": "Ply",
+        "thickness": "Thickness",
+        "angle": "Angle",
+        "materialId": "Material ID"
+      },
+      "load": {
+        "title": "Load and Area",
+        "crossSectionArea": "Cross Section Area A",
+        "maxLoad": "Maximum Load F_max",
+        "stressMethod": "Allowable Stress Method",
+        "min": "Minimum (Safest)",
+        "avg": "Average",
+        "tsaiHill": "Tsai-Hill Criterion",
+        "tsaiWu": "Tsai-Wu Criterion"
+      }
+    },
+    "actions": {
+      "calculate": "Start Calculation",
+      "reset": "Reset Form",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page analyzes the mechanical properties and performance of composite materials. It calculates elasticity moduli, strength values, and safety factors of composite structures formed by combining different material layers. This analysis provides critical information for material selection and structural optimization in rocket design."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "Composite analysis uses material and layer properties to:",
+        "materials": "Material Properties: Considers elasticity moduli (Ex, Ey, Gxy), Poisson ratio (νxy), density and strength values for each material",
+        "layers": "Layer Structure: Analyzes thickness, angle and material type of each layer",
+        "load": "Load and Area: Includes applied load and cross-sectional area in calculations",
+        "stress": "Allowable Stress Methods: Calculates safety factors using minimum, average, Tsai-Hill and Tsai-Wu criteria",
+        "effective": "Effective Properties: Determines total elasticity moduli and density of composite structure",
+        "failure": "Failure Analysis: Calculates failure loads and safety factors under different load conditions"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the calculation is complete, you will obtain:",
+        "summary": "Composite Summary: Total thickness, mass per unit area and average density",
+        "moduli": "Effective Elasticity Moduli: Ex, Ey, Gxy and νxy values of composite structure",
+        "safety": "Safety Factors: Safety factors calculated according to selected method",
+        "failure": "Failure Analysis: Reference stress and failure load values",
+        "charts": "Visual Charts: Composite properties, load-safety factor relationship and layer distribution"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Define Materials: Specify material properties in the form fields on the left",
+        "step2": "Create Layers: Select thickness, angle and material type for each layer",
+        "step3": "Determine Load Conditions: Enter cross-sectional area and maximum load values",
+        "step4": "Start Calculation: Click the \"Start Calculation\" button",
+        "step5": "Review Results: Analyze composite properties and charts",
+        "step6": "Download PDF: Download the report in PDF format if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Get material properties from real composite material data sheets",
+        "tip2": "Optimize layer angles according to structural requirements (0°, ±45°, 90° combinations)",
+        "tip3": "Compare different allowable stress methods to select the safest result",
+        "tip4": "Ensure safety factor is greater than 1.5",
+        "tip5": "Download PDF report to save results"
+      },
+      "note": "<span class=\"accuracy-label\">Accuracy Note:</span> Calculations on this page yield approximately <span class=\"accuracy-percentage\">97.3%</span> accuracy based on validation tests."
+    },
+    "results": {
+      "title": "Composite Summary",
+      "totalThickness": "Total Thickness",
+      "massPerArea": "Mass per Area",
+      "avgDensity": "Average Density",
+      "effectiveEx": "Effective Ex",
+      "effectiveEy": "Effective Ey",
+      "effectiveGxy": "Effective Gxy",
+      "effectiveVxy": "Effective νxy",
+      "allowableStress": "Allowable Stress",
+      "safetyFactor": "Safety Factor",
+      "referenceStress": "Reference Stress",
+      "failureLoad": "Failure Load",
+      "tsaiHillSF": "Tsai-Hill SF",
+      "tsaiWuSF": "Tsai-Wu SF"
+    },
+    "charts": {
+      "generalProperties": "Composite General Properties",
+      "loadSafetyFactor": "Load vs Safety Factor",
+      "thicknessDistribution": "Layer Thickness Distribution",
+      "effectiveModuli": "Effective Elasticity Moduli"
+    },
+    "axis": {
+      "geometricProperties": "Geometric Properties",
+      "elasticModuli": "Elastic Moduli (GPa)",
+      "stress": "Stress (MPa)",
+      "safetyFactor": "Safety Factor",
+      "load": "Load (N)",
+      "poissonRatio": "Poisson Ratio",
+      "thickness": "Thickness",
+      "massPerArea": "Mass per Area",
+      "density": "Density",
+      "value": "Value"
+    },
+    "pdf": {
+      "title": "Composite Material Analysis Report",
+      "description": "This tool evaluates the mechanical properties of composite materials used in rocket construction. Results assist in material selection by balancing strength, weight, and manufacturability.",
+      "statsTitle": "Composite Properties Summary",
+      "chartsTitle": "Analysis Charts",
+      "generatedOn": "Report generated on:",
+      "totalThickness": "Total Thickness",
+      "massPerArea": "Mass per Area",
+      "avgDensity": "Avg Density",
+      "effectiveEx": "Effective Ex",
+      "effectiveEy": "Effective Ey",
+      "effectiveGxy": "Effective Gxy",
+      "effectiveVxy": "Effective νxy",
+      "safetyFactor": "Safety Factor",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "landing-parachute-analysis": {
+    "subtitle": "Calculation of the dimensions and volume required for landing. Optimum dimensions and volumes are provided based on the entered data.",
+    "form": {
+      "title": "Parachute Parameters",
+      "basic": {
+        "title": "Basic Parameters",
+        "mass": "Load/Rocket Mass",
+        "dragCoeff": "Drag Coefficient (-)",
+        "targetVelocity": "Target Landing Velocity",
+        "targetVelocityDesc": "Target velocity is at ground level (design altitude). It may be slightly higher at high altitude."
+      },
+      "altitude": {
+        "title": "Altitude Parameters",
+        "openAltitude": "Parachute Opening Altitude",
+        "openAltitudeDesc": "Maximum 11,000m (ISA model limit)",
+        "landingAltitude": "Landing Area Altitude",
+        "landingAltitudeDesc": "Design altitude - maximum 11,000m"
+      },
+      "rocket": {
+        "title": "Rocket Parameters",
+        "innerDiameter": "Rocket Inner Diameter"
+      },
+      "pack": {
+        "title": "Pack Volume Parameters",
+        "packCoeff": "Pack Volume Coefficient (k_emp)",
+        "packCoeffDesc": "Empirical relation: V ≈ k_emp × A^1.2"
+      }
+    },
+    "actions": {
+      "calculate": "Calculate",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page calculates the parachute dimensions and properties required for rocket landing. It determines the parachute's planform area, equivalent diameter, and folded dimensions using load mass, target landing velocity, and altitude parameters. This analysis enables appropriate parachute design for safe landing."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "Parachute analysis uses physical parameters to:",
+        "basic": "Basic Parameters: Considers load mass, drag coefficient and target landing velocity",
+        "altitude": "Altitude Parameters: Analyzes parachute opening altitude and landing area altitude",
+        "rocket": "Rocket Parameters: Uses rocket inner diameter in pack dimension calculations",
+        "pack": "Pack Volume Parameters: Calculates folded parachute volume with empirical coefficient",
+        "isa": "ISA Atmosphere Model: Calculates air density at different altitudes",
+        "velocity": "Velocity Calculations: Determines landing velocities the parachute will provide at different altitudes"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the calculation is complete, you will obtain:",
+        "properties": "Parachute Properties: Planform area, equivalent diameter and air density at design altitude",
+        "velocity": "Velocity by Altitude: Landing velocities at ground level and opening altitude",
+        "dimensions": "Folded Parachute Dimensions: Pack volume and X, Y, Z dimensions",
+        "density": "Air Densities: Atmospheric density values at different altitudes"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify rocket and parachute properties in the form fields on the left",
+        "step2": "Determine Altitude Values: Enter parachute opening altitude and landing area altitude",
+        "step3": "Start Calculation: Click the \"Calculate\" button",
+        "step4": "Review Results: Analyze parachute dimensions and landing velocities",
+        "step5": "Download PDF: Download the report in PDF format if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Select target landing velocity as a safe value (usually between 5-10 m/s)",
+        "tip2": "Adjust drag coefficient according to parachute type (between 0.6-1.2)",
+        "tip3": "Determine parachute opening altitude with sufficient safety margin",
+        "tip4": "Be careful not to exceed ISA model limits (maximum 11,000m)",
+        "tip5": "Download PDF report to save results"
+      }
+    },
+    "results": {
+      "title": "Calculation Results",
+      "properties": {
+        "title": "Parachute Properties",
+        "planformArea": "Planform Area:",
+        "equivalentDiameter": "Equivalent Diameter:",
+        "designDensity": "Air Density at Design Altitude:"
+      },
+      "velocity": {
+        "title": "Velocity by Altitude",
+        "groundVelocity": "Ground Level Velocity:",
+        "openVelocity": "Opening Altitude Velocity:",
+        "groundDensity": "Ground Level Air Density:",
+        "openDensity": "Opening Altitude Air Density:"
+      },
+      "dimensions": {
+        "title": "Folded Parachute Dimensions",
+        "packVolume": "Pack Volume:",
+        "xDimension": "X Dimension:",
+        "yDimension": "Y Dimension:",
+        "zDimension": "Z Dimension (Height):",
+        "zDimensionInfo": "Pack height, calculated according to rocket diameter"
+      }
+    },
+    "pdf": {
+      "title": "Landing Parachute Analysis Report",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "description": "This PDF report includes the programming and usage of the entered data. The dimensions, volumes, or probability results obtained from the calculations are presented in the report, allowing for clear visibility and sharing of the analysis process and results.",
+      "parachuteTitle": "Parachute Properties",
+      "velocityTitle": "Velocity by Altitude",
+      "packTitle": "Folded Parachute Dimensions",
+      "generatedOn": "Report generated on:",
+      "planformArea": "Planform Area",
+      "equivalentDiameter": "Equivalent Diameter",
+      "airDensity": "Air Density",
+      "groundVelocity": "Ground Velocity",
+      "openVelocity": "Opening Velocity",
+      "groundDensity": "Ground Density",
+      "openDensity": "Opening Density",
+      "packVolume": "Pack Volume",
+      "xDimension": "X Dimension",
+      "yDimension": "Y Dimension",
+      "zDimension": "Z Dimension",
+      "parameter": "Parameter",
+      "value": "Value",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    },
+    "error": {
+      "calculation": "An error occurred during calculation."
+    }
+  },
+  "six-dof-analysis": {
+    "subtitle": "Six degrees of freedom rocket simulation",
+    "form": {
+      "title": "6-DOF Analysis Parameters",
+      "rocket": {
+        "title": "Rocket Parameters",
+        "referenceArea": "Reference Area",
+        "referenceAreaHelp": "Reference area for aerodynamic calculations",
+        "referenceLength": "Reference Length",
+        "referenceLengthHelp": "Reference length for aerodynamic calculations",
+        "totalLength": "Total Length",
+        "totalLengthHelp": "Total length of the rocket",
+        "initialMass": "Initial Mass",
+        "initialMassHelp": "Initial mass of the rocket"
+      },
+      "initial": {
+        "title": "Initial Conditions",
+        "positionX": "Initial Position X",
+        "positionXHelp": "Initial X position",
+        "positionY": "Initial Position Y",
+        "positionYHelp": "Initial Y position",
+        "positionZ": "Initial Position Z",
+        "positionZHelp": "Initial Z position (altitude)",
+        "velocityX": "Initial Velocity X",
+        "velocityXHelp": "Initial X velocity",
+        "velocityY": "Initial Velocity Y",
+        "velocityYHelp": "Initial Y velocity",
+        "velocityZ": "Initial Velocity Z",
+        "velocityZHelp": "Initial Z velocity",
+        "quaternionW": "Initial Quaternion W",
+        "quaternionWHelp": "Initial quaternion W component",
+        "quaternionX": "Initial Quaternion X",
+        "quaternionXHelp": "Initial quaternion X component",
+        "quaternionY": "Initial Quaternion Y",
+        "quaternionYHelp": "Initial quaternion Y component",
+        "quaternionZ": "Initial Quaternion Z",
+        "quaternionZHelp": "Initial quaternion Z component",
+        "angularVelocityX": "Initial Angular Velocity X (rad/s)",
+        "angularVelocityXHelp": "Initial X angular velocity",
+        "angularVelocityY": "Initial Angular Velocity Y (rad/s)",
+        "angularVelocityYHelp": "Initial Y angular velocity",
+        "angularVelocityZ": "Initial Angular Velocity Z (rad/s)",
+        "angularVelocityZHelp": "Initial Z angular velocity"
+      },
+      "inertia": {
+        "title": "Inertia Matrix",
+        "ixx": "Ixx (kg·m²)",
+        "ixxHelp": "Moment of inertia about X axis",
+        "iyy": "Iyy (kg·m²)",
+        "iyyHelp": "Moment of inertia about Y axis",
+        "izz": "Izz (kg·m²)",
+        "izzHelp": "Moment of inertia about Z axis"
+      },
+      "aero": {
+        "title": "Aerodynamic Coefficients",
+        "clAlpha": "CL_alpha",
+        "clAlphaHelp": "Lift coefficient derivative with angle of attack",
+        "cd0": "CD0",
+        "cd0Help": "Zero-lift drag coefficient",
+        "k": "k",
+        "kHelp": "Induced drag factor",
+        "cmAlpha": "Cm_alpha",
+        "cmAlphaHelp": "Pitching moment coefficient derivative",
+        "cmQ": "Cm_q",
+        "cmQHelp": "Pitching moment coefficient derivative with pitch rate",
+        "cyBeta": "CY_beta",
+        "cyBetaHelp": "Side force coefficient derivative with sideslip",
+        "cnR": "Cn_r",
+        "cnRHelp": "Yawing moment coefficient derivative with yaw rate",
+        "cnBeta": "Cn_beta",
+        "cnBetaHelp": "Yawing moment coefficient derivative with sideslip",
+        "clP": "Cl_p",
+        "clPHelp": "Rolling moment coefficient derivative with roll rate",
+        "clDelta": "Cl_delta",
+        "clDeltaHelp": "Rolling moment coefficient derivative with control input"
+      },
+      "thrust": {
+        "title": "Thrust Parameters",
+        "thrustTime1": "Thrust Time 1 (s)",
+        "thrustTime1Help": "First thrust time point",
+        "thrustTime2": "Thrust Time 2 (s)",
+        "thrustTime2Help": "Second thrust time point",
+        "thrustTime3": "Thrust Time 3 (s)",
+        "thrustTime3Help": "Third thrust time point",
+        "thrustTime4": "Thrust Time 4 (s)",
+        "thrustTime4Help": "Fourth thrust time point",
+        "thrustTime5": "Thrust Time 5 (s)",
+        "thrustTime5Help": "Fifth thrust time point",
+        "thrustTime6": "Thrust Time 6 (s)",
+        "thrustTime6Help": "Sixth thrust time point",
+        "thrustForce1": "Thrust Force 1 (N)",
+        "thrustForce1Help": "First thrust force value",
+        "thrustForce2": "Thrust Force 2 (N)",
+        "thrustForce2Help": "Second thrust force value",
+        "thrustForce3": "Thrust Force 3 (N)",
+        "thrustForce3Help": "Third thrust force value",
+        "thrustForce4": "Thrust Force 4 (N)",
+        "thrustForce4Help": "Fourth thrust force value",
+        "thrustForce5": "Thrust Force 5 (N)",
+        "thrustForce5Help": "Fifth thrust force value",
+        "thrustForce6": "Thrust Force 6 (N)",
+        "thrustForce6Help": "Sixth thrust force value",
+        "specificImpulse": "Specific Impulse (s)",
+        "specificImpulseHelp": "Specific impulse of the engine"
+      },
+      "environment": {
+        "title": "Environment",
+        "airDensity": "Air Density (kg/m³)",
+        "airDensityHelp": "Air density at sea level"
+      },
+      "simulation": {
+        "title": "Simulation Options",
+        "startTime": "Start Time (s)",
+        "startTimeHelp": "Simulation start time",
+        "endTime": "End Time (s)",
+        "endTimeHelp": "Simulation end time",
+        "windX": "Wind X (m/s)",
+        "windXHelp": "Wind velocity in X direction",
+        "windY": "Wind Y (m/s)",
+        "windYHelp": "Wind velocity in Y direction",
+        "windZ": "Wind Z (m/s)",
+        "windZHelp": "Wind velocity in Z direction",
+        "useAtmosphere": "Use ISA Atmosphere Model",
+        "useAtmosphereHelp": "Use International Standard Atmosphere model"
+      },
+      "actions": {
+        "calculate": "Calculate 6-DOF",
+        "calculating": "Calculating...",
+        "downloadPdf": "Download PDF"
+      }
+    },
+    "results": {
+      "title": "6-DOF Analysis Results",
+      "maxAltitude": "Maximum Altitude",
+      "maxVelocity": "Maximum Velocity",
+      "maxAngularVelocity": "Maximum Angular Velocity",
+      "position": "Position",
+      "velocity": "Velocity",
+      "angularVelocity": "Angular Velocity",
+      "mass": "Mass",
+      "altitude": "Altitude",
+      "table": {
+        "time": "Time(s)",
+        "x": "X(m)",
+        "y": "Y(m)",
+        "z": "Z(m)",
+        "velocity": "V(m/s)",
+        "omegaX": "OmegaX(rad/s)",
+        "omegaY": "OmegaY(rad/s)",
+        "omegaZ": "OmegaZ(rad/s)",
+        "mass": "Mass(kg)"
+      }
+    },
+    "charts": {
+      "title": "6-DOF Charts",
+      "position": "Rocket Position",
+      "velocity": "Rocket Velocity Components",
+      "angularVelocity": "Rocket Angular Velocity",
+      "mass": "Rocket Mass",
+      "altitude": "Rocket Altitude"
+    },
+    "loading": {
+      "title": "6-DOF Analysis in Progress",
+      "message": "Running 6-DOF simulation with advanced physics models..."
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "Six degrees of freedom (6-DOF) rocket simulation performs comprehensive dynamic analysis of rocket motion in three-dimensional space, including translational (X, Y, Z) and rotational (roll, pitch, yaw) movements. This analysis simulates the rocket's real flight behavior using mathematical models."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The simulation calculates the rocket's motion in 6 degrees of freedom using Newton-Euler equations. The system includes the following components:",
+        "rocket": "Rocket geometry (reference area, length) and basic physical properties (initial mass)",
+        "initial": "Initial position (X, Y, Z), velocity components, quaternion orientation, and angular velocity (ωx, ωy, ωz)",
+        "inertia": "Inertia matrix components (Ixx, Iyy, Izz) - rocket's rotational resistance",
+        "aero": "Aerodynamic coefficients (CL_alpha, CD0, k, Cm_alpha, CY_beta, Cn_r, etc.)",
+        "thrust": "6-point thrust profile (time-force pairs) and specific impulse (Isp)",
+        "environment": "Air density, wind components, and ISA atmosphere model option"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "The simulation provides the following comprehensive data:",
+        "position": "Rocket's three-dimensional position (X, Y, Z coordinates) over time",
+        "velocity": "Translational velocity components (Vx, Vy, Vz) and total velocity magnitude",
+        "angularVelocity": "Angular velocity components (ωx, ωy, ωz) - roll, pitch, yaw rotations",
+        "mass": "Rocket mass variation over time due to fuel consumption",
+        "charts": "Position, velocity, angular velocity, mass, and altitude charts"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter rocket geometry (reference area, length, mass) and initial conditions (position, velocity, quaternion, angular velocity)",
+        "step2": "Set inertia matrix components (Ixx, Iyy, Izz) and aerodynamic coefficients (CL_alpha, CD0, k, etc.)",
+        "step3": "Define 6-point thrust profile (time-force pairs) and specific impulse (Isp)",
+        "step4": "Set environmental conditions (air density, wind) and start the simulation",
+        "step5": "Analyze rocket behavior by reviewing the results table and charts"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic rocket dimensions and mass values to obtain accurate results",
+        "tip2": "Check quaternion normalization (w²+x²+y²+z²=1)",
+        "tip3": "Use wind components and ISA atmosphere model for realistic simulation",
+        "tip4": "Check angular velocity limits and inertia moments for rocket stability"
+      },
+      "note": "This analysis provides theoretical calculations based on advanced physics models. For critical applications, detailed CFD analysis and experimental validation are recommended.",
+      "accuracy": {
+        "label": "Accuracy:",
+        "text": "Results are based on",
+        "percentage": "95%+",
+        "suffix": "accurate physics models and proven engineering calculations."
+      }
+    },
+    "units": {
+      "meters": "m",
+      "metersSquared": "m²",
+      "metersPerSecond": "m/s",
+      "radiansPerSecond": "rad/s",
+      "kilograms": "kg",
+      "seconds": "s",
+      "newtons": "N",
+      "kilogramsPerCubicMeter": "kg/m³",
+      "kilogramMetersSquared": "kg·m²"
+    },
+    "pdfReport": {
+      "title": "6-DOF Analysis Report",
+      "description": "Model Rocket Six Degrees of Freedom Analysis",
+      "statsTitle": "Analysis Statistics",
+      "chartsTitle": "Analysis Charts",
+      "generatedOn": "Report Generated On",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameters, Meanings and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Logic and Working Principle",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    },
+    "axis": {
+      "parameter": "Parameter",
+      "value": "Value"
+    },
+    "pdf": {
+      "title": "6-DOF Analysis Results",
+      "tableTitle": "Time Step Results",
+      "maxAltitude": "Maximum Altitude",
+      "maxVelocity": "Maximum Velocity",
+      "flightTime": "Flight Time",
+      "maxAngularVelocity": "Maximum Angular Velocity",
+      "position": "Position",
+      "velocity": "Velocity",
+      "angularVelocity": "Angular Velocity",
+      "mass": "Mass",
+      "altitude": "Altitude",
+      "table": {
+        "time": "Time(s)",
+        "x": "X(m)",
+        "y": "Y(m)",
+        "z": "Z(m)",
+        "velocity": "V(m/s)",
+        "omegaX": "OmegaX(rad/s)",
+        "omegaY": "OmegaY(rad/s)",
+        "omegaZ": "OmegaZ(rad/s)",
+        "mass": "Mass(kg)"
+      }
+    }
+  },
+  "monte": {
+    "title": "Monte Carlo Rocket Landing Area Analysis",
+    "subtitle": "Landing area distribution is calculated using simulations using different probabilities. The graphs show the possible landing areas where the rocket can land.",
+    "form": {
+      "title": "Monte Carlo Parameters",
+      "sim": {
+        "title": "Simulation Parameters",
+        "N": "Number of Simulations"
+      },
+      "rocket": {
+        "title": "Rocket Parameters",
+        "m": "Mass",
+        "g": "Gravity",
+        "rho": "Air Density",
+        "Cd": "Drag Coefficient",
+        "A": "Cross-sectional Area",
+        "burn_time": "Burn Time (s)"
+      },
+      "angle": {
+        "title": "Angle Parameters",
+        "theta_mean": "Theta Mean (°)",
+        "theta_std": "Theta Std Dev (°)",
+        "phi_mean": "Phi Mean (°)",
+        "phi_std": "Phi Std Dev (°)"
+      },
+      "velocity": {
+        "title": "Velocity Parameters",
+        "v0_mean": "Initial Velocity Mean",
+        "v0_std": "Initial Velocity Std Dev"
+      },
+      "wind": {
+        "title": "Wind Parameters",
+        "mean_x": "X Wind Mean",
+        "mean_y": "Y Wind Mean",
+        "std_x": "X Wind Std Dev",
+        "std_y": "Y Wind Std Dev"
+      },
+      "thrust": {
+        "title": "Thrust Parameters",
+        "mean": "Thrust Mean",
+        "std": "Thrust Std Dev"
+      },
+      "environmental": {
+        "title": "Environmental Parameters",
+        "altitude": "Altitude",
+        "altitudeDesc": "Launch altitude",
+        "temperature": "Temperature (°C)",
+        "temperatureDesc": "Ambient temperature",
+        "humidity": "Humidity (%)",
+        "humidityDesc": "Air humidity ratio",
+        "pressure": "Atmospheric Pressure",
+        "pressureDesc": "Atmospheric pressure"
+      },
+      "advanced": {
+        "title": "Advanced Calculation Options",
+        "calculationMode": "Calculation Mode",
+        "calculationModeDesc": "Determines calculation accuracy",
+        "mode": {
+          "standard": "Standard",
+          "advanced": "Advanced",
+          "experimental": "Experimental"
+        },
+        "turbulenceModeling": "Turbulence Modeling",
+        "turbulenceModelingDesc": "Level of turbulence effects modeling",
+        "turbulence": {
+          "simplified": "Simplified",
+          "enhanced": "Enhanced",
+          "experimental": "Experimental"
+        },
+        "atmosphericEffects": "Atmospheric Effects",
+        "atmosphericEffectsDesc": "Include atmospheric condition effects",
+        "viscousEffects": "Viscous Effects",
+        "viscousEffectsDesc": "Include viscous friction effects",
+        "compressibilityEffects": "Compressibility Effects",
+        "compressibilityEffectsDesc": "Include compressibility effects at high speeds"
+      },
+      "parachute": {
+        "title": "Parachute Parameters",
+        "useParachute": "Use Parachute",
+        "useParachuteDesc": "Enable parachute landing",
+        "deploymentAltitude": "Deployment Altitude",
+        "deploymentAltitudeDesc": "Altitude where parachute deploys",
+        "diameter": "Parachute Diameter",
+        "diameterDesc": "Diameter of the parachute",
+        "cd": "Parachute Drag Coefficient",
+        "cdDesc": "Parachute drag coefficient (typically 1.0-1.4)",
+        "deploymentDelay": "Deployment Delay (s)",
+        "deploymentDelayDesc": "Parachute deployment delay",
+        "failureRate": "Failure Rate",
+        "failureRateDesc": "Parachute failure probability (0-0.5)"
+      },
+      "safety": {
+        "title": "Safety Analysis",
+        "targetRadius": "Target Radius",
+        "targetRadiusDesc": "Safe landing area radius",
+        "safetyMargin": "Safety Margin (%)",
+        "safetyMarginDesc": "Additional safety margin",
+        "riskTolerance": "Risk Tolerance (%)",
+        "riskToleranceDesc": "Acceptable risk level"
+      }
+    },
+    "actions": {
+      "simulate": "Start Monte Carlo Simulation",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page analyzes your rocket's landing area using Monte Carlo simulation. By running thousands of simulations with different probability distributions, it predicts potential landing points and identifies safe landing zones."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "Monte Carlo simulation uses your rocket's physical properties and uncertainties to:",
+        "sim": "Set the number of simulations to run",
+        "rocket": "Mass, gravity, air density, and aerodynamic properties",
+        "angle": "Uncertainties in launch angles (theta and phi)",
+        "velocity": "Variations in initial velocity",
+        "wind": "Wind effects in X and Y directions",
+        "thrust": "Variability in motor performance"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the simulation is complete, you will obtain:",
+        "map": "Landing Points Map: Visual distribution of all simulated landing points",
+        "stats": "Statistical Analysis: Mean and standard deviation of X and Y coordinates",
+        "ranges": "Range Intervals: Minimum and maximum of landing points",
+        "heatmap": "Heatmap: Visual representation of landing density",
+        "safety": "Safety Analysis: Identification of safe landing zones"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Enter Parameters: Specify simulation parameters in the left form",
+        "step2": "Start Simulation: Click the \"Start Monte Carlo Simulation\" button",
+        "step3": "Review Results: Analyze the landing map and statistics",
+        "step4": "Download PDF: Download the report in PDF format if desired"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Keep the number of simulations between 1000–5000 for good accuracy",
+        "tip2": "Use realistic standard deviations — too high causes excessive spread",
+        "tip3": "Set wind parameters according to real conditions",
+        "tip4": "Use landing area analysis for safety planning",
+        "tip5": "Download the PDF report to save results"
+      },
+      "note": "<span class=\"accuracy-label\">Accuracy Note:</span> Calculations on this page yield approximately <span class=\"accuracy-percentage\">89.1%</span> accuracy based on validation tests."
+    },
+    "results": {
+      "title": "Simulation Statistics",
+      "tableTitle": "Landing Points Sample",
+      "total": "Total Simulations",
+      "xMean": "X Mean",
+      "yMean": "Y Mean",
+      "xStd": "X Std Dev",
+      "yStd": "Y Std Dev",
+      "xRange": "X Range",
+      "yRange": "Y Range",
+      "velocityMean": "Velocity Mean",
+      "angleMean": "Angle Mean",
+      "table": {
+        "x": "X (m)",
+        "y": "Y (m)",
+        "velocity": "Velocity (m/s)",
+        "angle": "Angle (°)"
+      }
+    },
+    "metrics": {
+      "title": "Analysis Metrics",
+      "accuracy": "Accuracy",
+      "precision": "Precision",
+      "reliability": "Reliability",
+      "successRate": "Success Rate",
+      "riskLevel": "Risk Level",
+      "calculationMode": "Calculation Mode"
+    },
+    "safety": {
+      "title": "Safety Analysis",
+      "description": "This analysis shows the areas where your rocket can land safely. You can view landing probabilities at different confidence levels.",
+      "confidence": "Confidence Level",
+      "radius": "Radius",
+      "area": "Area",
+      "probability": "Landing Probability",
+      "zone": {
+        "50": "Very Safe Zone (50%)",
+        "68": "Safe Zone (68%)",
+        "95": "Medium Risk Zone (95%)",
+        "99": "High Risk Zone (99%)"
+      },
+      "zoneDescription": {
+        "50": "Area where your rocket has 50% probability to land",
+        "68": "Area where your rocket has 68% probability to land",
+        "95": "Area where your rocket has 95% probability to land",
+        "99": "Area where your rocket has 99% probability to land"
+      }
+    },
+    "tooltip": {
+      "title": "Landing Point Details",
+      "position": "Position",
+      "velocity": "Landing Velocity",
+      "angle": "Landing Angle",
+      "confidence": "Confidence"
+    },
+    "chart": {
+      "title": "Monte Carlo Rocket Landing Points and Distribution Heatmap"
+    },
+    "axis": {
+      "x": "X (m)",
+      "y": "Y (m)"
+    },
+    "datasets": {
+      "landingPoints": "Landing Points",
+      "highConfidence": "High Confidence (≥90%)",
+      "mediumConfidence": "Medium Confidence (80-90%)",
+      "lowConfidence": "Low Confidence (<80%)"
+    },
+    "pdf": {
+      "title": "Monte Carlo Landing Analysis Report",
+      "description": "This analysis applies Monte Carlo simulations to estimate the rocket's landing dispersion area. Probabilistic results help define safe recovery zones and assess operational risks.",
+      "statsTitle": "Simulation Statistics",
+      "chartsTitle": "Analysis Charts",
+      "chartTitle": "Monte Carlo Landing Points Distribution",
+      "generatedOn": "Report generated on:",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    },
+    "stats": {
+      "total": "Total Simulations",
+      "xMean": "X Mean",
+      "yMean": "Y Mean",
+      "xStd": "X Std Dev",
+      "yStd": "Y Std Dev",
+      "xRange": "X Range",
+      "yRange": "Y Range",
+      "velocityMean": "Velocity Mean",
+      "angleMean": "Angle Mean"
+    }
+  },
+  "monte-carlo-landing": {
+    "pdf": {
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "safety": {
+    "pdf": {
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "safety-factor-analysis": {
+    "title": "Safety Factor Analysis",
+    "subtitle": "Rocket body safety factor analysis. Evaluate rocket safety using material properties, geometry and loading conditions.",
+    "form": {
+      "title": "Safety Factor Parameters",
+      "material": {
+        "title": "Material Selection",
+        "select": "Select Material",
+        "materialChoiceHelp": "Select material or enter custom properties",
+        "custom": "Custom Material",
+        "customTitle": "Custom Material Properties",
+        "youngModulus": "Young's Modulus (GPa)",
+        "poissonRatio": "Poisson Ratio",
+        "yieldStrength": "Yield Strength (MPa)",
+        "density": "Density (kg/m³)"
+      },
+      "geometry": {
+        "title": "Rocket Geometry",
+        "outerRadius": "Outer Radius",
+        "thickness": "Shell Thickness",
+        "length": "Body Length"
+      },
+      "loading": {
+        "title": "Loading Parameters",
+        "maxThrust": "Maximum Thrust",
+        "maxDrag": "Maximum Drag",
+        "maxDynamicPressure": "Maximum Dynamic Pressure",
+        "targetSafetyFactor": "Target Safety Factor"
+      }
+    },
+    "actions": {
+      "calculate": "Start Analysis",
+      "calculating": "Calculating",
+      "downloadPdf": "Download PDF"
+    },
+    "info": {
+      "purpose": {
+        "title": "Purpose of the Page",
+        "text": "This page analyzes the structural safety of the rocket body by calculating the safety factor. It determines whether the rocket is safe under the most challenging flight conditions using material properties, geometry and loading conditions."
+      },
+      "how": {
+        "title": "How Does It Work?",
+        "text": "The analysis uses your rocket's physical properties to:",
+        "material": "Evaluate material properties and yield strength",
+        "geometry": "Calculate rocket geometry and section properties",
+        "loading": "Analyze thrust, drag and dynamic pressure loads"
+      },
+      "outputs": {
+        "title": "Outputs",
+        "text": "When the analysis is complete, you will obtain:",
+        "axialForce": "Axial force calculation (Thrust - Drag)",
+        "bendingMoment": "Bending moment calculation (Dynamic pressure effect)",
+        "axialStress": "Axial stress analysis",
+        "bendingStress": "Bending stress calculation",
+        "combinedStress": "Combined stress evaluation",
+        "safetyFactor": "Safety factor result and safety status"
+      },
+      "howto": {
+        "title": "How to Use?",
+        "step1": "Select Material: Choose from predefined materials or enter custom material properties",
+        "step2": "Enter Geometry: Specify rocket body dimensions",
+        "step3": "Loading Parameters: Enter thrust, drag and dynamic pressure values",
+        "step4": "Start Analysis: Click \"Start Analysis\" button and review results"
+      },
+      "tips": {
+        "title": "Tips",
+        "tip1": "Use realistic values - very high loading values may yield non-physical results",
+        "tip2": "Keep target safety factor around 2.0 - suitable for typical engineering applications",
+        "tip3": "Try different materials to optimize your design",
+        "tip4": "If safety factor is below 1.0, review your design",
+        "tip5": "Download the PDF report to save results"
+      },
+      "note": "<span class=\"accuracy-label\">Accuracy Note:</span> Calculations on this page are performed according to engineering standards."
+    },
+    "results": {
+      "title": "Analysis Results",
+      "axialForce": "Axial Force",
+      "bendingMoment": "Bending Moment",
+      "axialStress": "Axial Stress",
+      "bendingStress": "Bending Stress",
+      "combinedStress": "Combined Stress",
+      "combinedStressDesc": "Sum of axial and bending stresses",
+      "safetyFactor": "Safety Factor",
+      "safetyFactorDesc": "Material yield strength / Maximum stress"
+    },
+    "status": {
+      "safe": "SAFE",
+      "unsafe": "RISKY",
+      "safeDescription": "The rocket meets the target safety factor under the most challenging flight conditions.",
+      "unsafeDescription": "The rocket is insufficient under the most challenging flight conditions. Design or material should be changed."
+    },
+    "summary": {
+      "material": {
+        "title": "Material Summary",
+        "name": "Material",
+        "yieldStrength": "Yield Strength"
+      },
+      "geometry": {
+        "title": "Geometry Summary",
+        "outerRadius": "Outer Radius",
+        "thickness": "Thickness",
+        "length": "Length",
+        "innerRadius": "Inner Radius",
+        "crossSectionArea": "Cross Section Area",
+        "momentOfInertia": "Moment of Inertia"
+      },
+      "loading": {
+        "title": "Loading Summary",
+        "maxThrust": "Maximum Thrust",
+        "maxDrag": "Maximum Drag",
+        "maxDynamicPressure": "Maximum Dynamic Pressure",
+        "targetSafetyFactor": "Target Safety Factor"
+      }
+    },
+    "pdf": {
+      "title": "Safety Factor Report",
+      "description": "This report contains data obtained from safety factor analysis and calculations performed for the rocket body. The report was prepared to visually and numerically present the structural safety and safety factor of the rocket.",
+      "resultsTitle": "Analysis Results",
+      "chartsTitle": "Analysis Charts",
+      "summaryTitle": "Parameter Summary",
+      "generatedOn": "Report generated on:",
+      "stressAnalysis": "Stress Analysis",
+      "safetyFactorComparison": "Safety Factor Comparison",
+      "stressValue": "Stress (MPa)",
+      "stressType": "Stress Type",
+      "documentation": {
+        "title": "Documentation",
+        "parameters": "Parameter Meaning and Usage",
+        "parametersDesc": "Detailed explanation of parameters and their usage in calculations",
+        "codeLogic": "Code Working Logic",
+        "codeLogicDesc": "Technical details of algorithm and code structure"
+      }
+    }
+  },
+  "navbar": {
+    "analysisMenu": "Analysis",
+    "menuSetup": "Setup",
+    "menuFlight": "Flight",
+    "menuAero": "Aerodynamics",
+    "menuStructure": "Structure",
+    "trajectoryAnalysis": "Trajectory Analysis",
+    "trajectory2dSimulation": "2D Simulation",
+    "partWeights": "Part Weights",
+    "cdAnalysis": "Cd Analysis",
+    "launchConditions": "Launch Conditions",
+    "stabilityAnalysis": "Stability Analysis",
+    "bucklingAnalysis": "Buckling Analysis",
+    "bucklingSimulation": "Buckling Simulation"
+  },
+  "designStudio": {
+    "rocketComponents": "Rocket Components",
+    "noseCone": "Nose Cone",
+    "bodyComponents": "Body Components",
+    "internalComponents": "Internal Components",
+    "fins": "Fins",
+    "engine": "Engine",
+    "configure": "Configure",
+    "configured": "Configured",
+    "reset": "Reset",
+    "import": "Import",
+    "export": "Export",
+    "designReport": "Design Report",
+    "analysisReport": "Analysis Report",
+    "userManual": "User Manual",
+    "scaleX": "X (cm)",
+    "scaleY": "Y (cm)",
+    "componentTree": "Component Tree",
+    "paste": "Paste",
+    "treeDragSort": "Drag to reorder",
+    "rename": "Rename",
+    "deleteComponent": "Delete component",
+    "menuCopyPasteEdit": "Copy / Paste / Edit",
+    "copy": "Copy",
+    "renameAction": "Rename",
+    "edit": "Edit",
+    "finSetNumbered": "Fin Set {{n}}",
+    "noseConeDefault": "Nose Cone",
+    "bodyTube": "Body Tube",
+    "transition": "Transition",
+    "engineDefault": "Engine",
+    "bodyTubeNumbered": "Body Tube #{{n}}",
+    "transitionNumbered": "Transition #{{n}}",
+    "motorCustomDefinition": "Custom motor (custom definition)",
+    "motorManualNone": "Manual / not selected",
+    "internal": {
+      "innerTube": "Inner Tube",
+      "bulkhead": "Bulkhead",
+      "engineBlock": "Engine Block",
+      "parachute": "Parachute",
+      "shockCord": "Shock Cord",
+      "massComponent": "Mass Component",
+      "avionicsPart": "Avionics Part",
+      "unknown": "Unknown component"
+    },
+    "noseShape": {
+      "conical": "Conical",
+      "ogive": "Ogive",
+      "parabolic": "Parabolic",
+      "haack": "Haack",
+      "elliptical": "Elliptical"
+    },
+    "canvasBodyGuide": "Rocket body",
+    "stability": {
+      "cp": "CP",
+      "cg": "CG",
+      "staticMargin": "Static margin",
+      "caliber": "Caliber"
+    },
+    "rocketTotalsTitle": "Total rocket properties",
+    "trajectory2d": "2-D Simulation",
+    "trajectorySummaryAria": "Trajectory summary",
+    "bucklingSimulationModal": {
+      "subtitle": "Buckling visualization for the axial design load computed from your rocket drawing (mass, motor, geometry, and launch conditions). Load cannot be changed manually.",
+      "missingBody": "Add at least one body tube and configure the motor to run the buckling simulation.",
+      "designLoad": "Design axial load",
+      "thickness": "Shell thickness",
+      "bucklingDeformation": "Buckling deformation",
+      "legendDescription": "The cylinder color reflects the ratio of design load to critical buckling load. Deformation follows the Euler buckling shape when the design load exceeds Pcr."
+    },
+    "bucklingModal": {
+      "summaryAria": "Buckling analysis summary",
+      "chartsSectionAria": "Buckling analysis charts",
+      "missingBody": "Add at least one body tube to run buckling analysis.",
+      "paramsSection": "Analysis parameters",
+      "sectionParams": "Parameters used",
+      "safetyFactor": "Safety factor (FS)",
+      "kdf": "Knockdown factor (KDF)",
+      "dlf": "Dynamic load factor (DLF)",
+      "sectionMaterial": "Material",
+      "sectionGeometry": "Geometry",
+      "sectionAero": "Aerodynamics",
+      "sectionLoads": "Loads",
+      "sectionBuckling": "Buckling results",
+      "sectionStress": "Stress results",
+      "sectionDeformation": "Deformation",
+      "sectionMass": "Mass",
+      "sectionEfficiency": "Structural efficiency",
+      "sectionStatus": "Structural status",
+      "material": "Selected material",
+      "youngModulus": "Young's modulus",
+      "yieldStrength": "Yield strength",
+      "density": "Density",
+      "radius": "Radius",
+      "length": "Length",
+      "thickness": "Shell thickness",
+      "trRatio": "t/r ratio",
+      "mach": "Mach number",
+      "velocity": "Velocity",
+      "dynamicPressure": "Dynamic pressure q",
+      "axialDesignLoad": "Axial design load",
+      "windForce": "Wind force",
+      "bendingMoment": "Bending moment",
+      "shellBucklingLoad": "Shell buckling load",
+      "eulerBucklingLoad": "Euler buckling load",
+      "shellMargin": "Shell margin",
+      "eulerMargin": "Euler margin",
+      "axialStress": "Axial stress",
+      "bendingStress": "Bending stress",
+      "combinedStress": "Combined stress",
+      "yieldMargin": "Yield margin",
+      "axialShortening": "Axial shortening",
+      "shellMass": "Estimated shell mass",
+      "efficiencyIndex": "Efficiency index",
+      "warnThinShell": "WARNING: Thin shell assumption may be invalid.",
+      "failShell": "FAIL: Shell buckling failure risk.",
+      "failEuler": "FAIL: Global Euler buckling failure risk.",
+      "failYield": "FAIL: Material yield failure risk.",
+      "success": "SUCCESS: Rocket structure passes preliminary sizing analysis.",
+      "notSafe": "STRUCTURE NOT SAFE. Redesign required.",
+      "chartBucklingLoads": "Critical load vs. shell thickness",
+      "chartMassThickness": "Shell mass vs. thickness",
+      "chartSafetyMap": "Structural safety map",
+      "axisThickness": "Shell thickness (mm)",
+      "axisCriticalLoad": "Critical load (N)",
+      "axisShellMass": "Shell mass (kg)",
+      "axisSafeRegion": "Safe region",
+      "legendShell": "Shell buckling",
+      "legendEuler": "Euler buckling",
+      "legendDesignLoad": "Design load",
+      "legendMass": "Shell mass",
+      "legendSafeRegion": "Safe region"
+    },
+    "trajectoryModal": {
+      "railExitVelocity": "Rail exit velocity",
+      "maxMach": "Maximum Mach",
+      "apogee": "Apogee",
+      "maxVelocity": "Maximum velocity",
+      "missingMotor": "Motor or rocket parameters are missing. Please configure the motor and rocket.",
+      "calcError": "An error occurred during calculation. Please check the motor and rocket parameters.",
+      "chartAltitudeTime": "Altitude vs. time",
+      "chartVelocityTime": "Velocity vs. time",
+      "chartsSectionAria": "Altitude and velocity vs. time charts",
+      "axisTime": "Time (s)",
+      "axisAltitude": "Altitude",
+      "axisVelocity": "Velocity"
+    },
+    "importMessages": {
+      "loadSuccess": "Rocket design loaded successfully.",
+      "loadError": "An error occurred while loading the file. Please select a valid JSON file.",
+      "readError": "An error occurred while reading the file.",
+      "invalidFormat": "Invalid file format. Please select an exported JSON file."
+    },
+    "appDialog": {
+      "alertTitleInfo": "Information",
+      "alertTitleSuccess": "Success",
+      "alertTitleError": "Error",
+      "alertTitleWarning": "Warning",
+      "confirmTitle": "Confirm",
+      "ok": "OK",
+      "cancel": "Cancel",
+      "deleteConfirmAction": "Yes, delete",
+      "closeAria": "Close",
+      "deleteComponentConfirm": "Are you sure you want to delete \"{{name}}\"?"
+    },
+    "weightSummary": {
+      "empty": "No parts added yet.",
+      "finsOneType": "Fins ({{count}} pcs)",
+      "finSetNumbered": "Fin set {{n}} ({{count}} pcs)"
+    },
+    "labels": {
+      "length": "Length",
+      "diameter": "Diameter",
+      "wallThickness": "Wall thickness",
+      "tipRadius": "Tip radius",
+      "shoulderLength": "Shoulder length",
+      "shoulderDiameter": "Shoulder diameter",
+      "shoulderThickness": "Shoulder thickness",
+      "fromDiameter": "Fore diameter",
+      "toDiameter": "Aft diameter",
+      "outerDiameter": "Outer diameter",
+      "shellThickness": "Wall thickness",
+      "horizontalPosition": "Lateral position",
+      "thickness": "Thickness",
+      "innerDiameter": "Inner diameter",
+      "rootChord": "Root chord",
+      "tipChord": "Tip chord",
+      "finHeight": "Height (semi-span)",
+      "sweepLength": "Sweep length",
+      "density": "Density",
+      "packedDiameter": "Packed diameter",
+      "packedLength": "Packed length",
+      "mass": "Mass",
+      "lengthOrThickness": "Length / thickness",
+      "width": "Width",
+      "height": "Height",
+      "positionFromRear": "Position (distance from rear)",
+      "motorCenterOffsetNose": "Motor center shift (toward nose)",
+      "totalWeight": "Total weight",
+      "launchAltitude": "Launch site altitude",
+      "avgWindSpeed": "Average wind speed",
+      "windStdDev": "Wind std. deviation",
+      "railLength": "Rail length",
+      "latitudeDeg": "Latitude (°N)",
+      "turbIntensityPct": "Turbulence intensity (%)",
+      "windDirectionMeteorological": "Wind direction (°, meteorological)",
+      "railAngleFromVertical": "Rail angle from vertical (°)",
+      "sweepAngle": "Sweep angle (°)",
+      "canopyDeployedDiameter": "Canopy diameter (deployed)",
+      "numberOfShroudLines": "Number of lines",
+      "shroudLineLength": "Line length",
+      "dragCoefficient": "Drag coefficient"
+    },
+    "parachuteCanopyMaterials": {
+      "cellophane": "Cellophane",
+      "mylar": "Mylar",
+      "ripstopNylon": "Ripstop nylon",
+      "silk": "Silk",
+      "paper": "Paper"
+    },
+    "parachuteShroudMaterials": {
+      "braidedNylon": "Braided nylon",
+      "elasticCord": "Elastic cord",
+      "elasticRubberBand": "Elastic rubber band",
+      "kevlar12Strand": "Kevlar 12-strand",
+      "kevlar138": "Kevlar thread 138",
+      "kevlar207": "Kevlar thread 207",
+      "kevlar346": "Kevlar thread 346",
+      "kevlar415": "Kevlar thread 415"
+    },
+    "launchConditionsModal": {
+      "environmentSection": "Launch environment",
+      "save": "Save"
+    },
+    "modalCommon": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "close": "Close",
+      "select": "Select",
+      "dimensions": "Dimensions",
+      "material": "Material",
+      "materialAndSurface": "Material and surface",
+      "properties": "Properties",
+      "propertiesAndNotes": "Properties and notes",
+      "position": "Position",
+      "notes": "Notes",
+      "visualization": "Visualization",
+      "color": "Color",
+      "shapeAndType": "Shape and type",
+      "shape": "Shape",
+      "finish": "Surface finish",
+      "weight": "Weight",
+      "volume": "Volume",
+      "density": "Density",
+      "attachedBody": "Attached body",
+      "horizontalPositionCm": "Lateral position (cm)",
+      "shoulderSection": "Shoulder",
+      "shoulderAdd": "Add shoulder",
+      "shoulderLength": "Shoulder length (cm)",
+      "shoulderDiameter": "Shoulder diameter (cm)",
+      "shoulderThickness": "Shoulder thickness (mm)",
+      "advanced": "Advanced",
+      "advancedOptions": "Advanced options",
+      "aerodynamicOptimization": "Aerodynamic optimization",
+      "internalStructure": "Internal structure",
+      "internalHollow": "Hollow",
+      "internalSolid": "Solid",
+      "dragEstimate": "Estimated drag coefficient (CD multiplier)",
+      "colorHelp": "Enter a hex code or use the color picker.",
+      "useDefault": "Use Default",
+      "placeholderProduction": "E.g. manufacturing or assembly notes",
+      "notesDetailedPlaceholder": "E.g. items to watch during manufacturing or assembly",
+      "lengthStepGroupAria": "Length step",
+      "lengthIncTitle": "Increase one step",
+      "lengthIncAria": "Increase one step",
+      "lengthDecTitle": "Decrease one step",
+      "lengthDecAria": "Decrease one step",
+      "noseConeTitle": "Nose cone configuration",
+      "tabDimensionsShape": "Dimensions – shape",
+      "tabMaterialSurface": "Material and surface",
+      "tabShoulder": "Shoulder",
+      "tabPropertiesNotes": "Properties and notes",
+      "noseNotesLabel": "Nose cone notes:",
+      "bodyAddTitle": "Add body component",
+      "bodyAddSection": "Add component",
+      "addBodyTube": "Add body tube",
+      "addTransition": "Add transition",
+      "bodyTubeTitle": "Body tube configuration",
+      "bodyTubeNotesLabel": "Body tube notes:",
+      "transitionTitle": "Transition configuration",
+      "transitionNotesLabel": "Transition notes:",
+      "internalAddTitle": "Add internal component",
+      "internalAddSection": "Add internal component",
+      "addInnerTube": "Add inner tube",
+      "addBulkhead": "Add bulkhead",
+      "addEngineBlock": "Add engine block",
+      "addParachute": "Add parachute",
+      "addShockCord": "Add shock cord",
+      "addMassComponent": "Add mass component",
+      "addAvionicsPart": "Add avionics part",
+      "innerTubeTitle": "Inner tube configuration",
+      "innerTubeNotesLabel": "Inner tube notes:",
+      "bulkheadTitle": "Bulkhead configuration",
+      "engineBlockTitle": "Engine block configuration",
+      "engineBlockNotesLabel": "Engine block notes:",
+      "thicknessMm": "Thickness (mm)",
+      "screwHoles": "Number of screw holes:",
+      "bulkheadNotesLabel": "Bulkhead notes:",
+      "parachuteTitle": "Parachute configuration",
+      "canopyTab": "Canopy",
+      "shroudLinesTab": "Shroud lines",
+      "shockCordTitle": "Shock cord configuration",
+      "massComponentTitle": "Mass component configuration",
+      "avionicsTitle": "Avionics part configuration",
+      "finParameterTitle": "Fin configuration",
+      "finsAddTitle": "Add fins",
+      "addFin": "Add fin set",
+      "parentBodyTitle": "Parent body selection",
+      "parentBodyPrompt": "Which body tube do you want to select to add an internal component?",
+      "customMaterialTitle": "Add custom material",
+      "customMaterialStrengthSection": "Strength properties (optional)",
+      "yieldStrength": "Yield strength (MPa):",
+      "tensileStrength": "Tensile strength (MPa):",
+      "compressiveStrength": "Compressive strength (MPa):",
+      "youngModulus": "Young's modulus (GPa):",
+      "shearModulus": "Shear modulus (GPa):",
+      "poissonRatio": "Poisson's ratio:",
+      "materialName": "Material name:",
+      "materialNamePh": "E.g. carbon–Kevlar mix",
+      "placeholderEg": "E.g.",
+      "customFinTitle": "Custom fin drawing",
+      "axisY": "Y axis (cm)",
+      "axisX": "X axis (cm)",
+      "pointCoordinates": "Point coordinates",
+      "resetShape": "Reset shape",
+      "saveShape": "Save shape",
+      "parachuteNotesLabel": "Parachute notes:",
+      "parachuteNotesPlaceholder": "E.g. folding or deployment notes",
+      "shockCordNotesLabel": "Shock cord notes:",
+      "shockCordNotesPlaceholder": "E.g. connection or assembly notes",
+      "shockCordLengthHint": "Line length between the two triangles",
+      "verticalPositionCm": "Vertical position (cm)",
+      "massComponentNotesLabel": "Mass component notes:",
+      "massNotesPlaceholder": "E.g. ballast or balance notes",
+      "avionicsNotesLabel": "Avionics part notes:",
+      "avionicsNotesPlaceholder": "E.g. connection or programming notes",
+      "tabGeneral": "General",
+      "nameLabel": "Name:",
+      "previewLabel": "Preview:",
+      "previewShapeHint": "The shape preview updates live",
+      "avionicsNamePlaceholder": "Avionics part",
+      "shapeOptionRectangle": "Square / rectangle",
+      "shapeOptionCircle": "Circle",
+      "shapeOptionTriangle": "Triangle",
+      "shapeOptionPentagon": "Pentagon",
+      "shapeOptionHexagon": "Hexagon",
+      "finGeneralSettings": "General settings",
+      "finCount": "Number of fins:",
+      "finParentBodySelect": "Body selection:",
+      "finNoBodyOption": "No body available",
+      "finType": "Fin type:",
+      "finTabGeneral": "General",
+      "finTabShapePosition": "Shape and position",
+      "finTabMaterial": "Material",
+      "finTabProperties": "Properties and notes",
+      "finShapePositionHeading": "Shape and position",
+      "finsModalSection": "Add a fin",
+      "finOpenDrawer": "Open drawing tool",
+      "finCustomShapeHeading": "Custom fin shape",
+      "finStructuralProps": "Structural properties",
+      "finCrossSection": "Fin cross-section:",
+      "finCrossSquare": "Square",
+      "finCrossRounded": "Rounded",
+      "finCrossAirfoil": "Airfoil",
+      "finCalculatedProps": "Calculated properties",
+      "finTotalWeight": "Total weight:",
+      "finSurfaceArea": "Surface area (single fin):",
+      "finNotesLabel": "Notes for this fin set:",
+      "finNotesPlaceholder": "E.g. reinforcement or assembly instructions",
+      "finTypeCustom": "Custom shape",
+      "engineModalTitle": "Engine configuration",
+      "engineTabSearch": "Motor selection",
+      "engineTabDimensions": "Physical dimensions",
+      "engineTabPerformance": "Performance",
+      "engineTabProperties": "Properties and notes",
+      "engineSearchHeading": "Motor search",
+      "engineNameSearch": "Motor name:",
+      "engineNameSearchPh": "E.g. E11J, AT E11J, F20",
+      "engineManufacturer": "Manufacturer:",
+      "engineManufacturerAll": "All manufacturers",
+      "engineSearchBtn": "Search motors",
+      "engineFoundMotors": "Found motors:",
+      "engineSelectCustom": "Custom motor / make a selection…",
+      "enginePhysicalHeading": "Physical dimensions",
+      "enginePerformanceHeading": "Performance data",
+      "enginePropellantWeightLabel": "Propellant weight (g):",
+      "engineAvgThrustLabel": "Average thrust (N):",
+      "engineMaxThrustLabel": "Maximum thrust (N):",
+      "engineTotalImpulseInputLabel": "Total impulse (Ns):",
+      "engineBurnTimeLabel": "Burn time (s):",
+      "engineDelayLabel": "Delay time (s):",
+      "engineMotorOffsetHelp": "0 = half the motor length from the tail edge (default). Positive values shift the motor toward the nose (similar to axial position in OpenRocket).",
+      "engineCalculatedHeading": "Calculated properties",
+      "engineDisplayTotalImpulse": "Total impulse (Ns):",
+      "engineThrustToWeightLabel": "Thrust-to-weight ratio:",
+      "engineNotesLabel": "Motor notes:",
+      "engineNotesPlaceholder": "E.g. test results, installation, or safety notes"
+    },
+    "materialOptions": {
+      "plasticAbs": "Plastic (ABS)",
+      "aluminum": "Aluminum",
+      "carbonFiber": "Carbon fiber",
+      "fiberglass": "Fiberglass",
+      "foam": "Foam",
+      "cardboard": "Cardboard",
+      "custom": "Add custom material…"
+    },
+    "finishOptions": {
+      "smooth": "Smooth",
+      "sanded": "Sanded",
+      "rough": "Rough / unfinished"
+    },
+    "pdf": {
+      "downloading": "Downloading...",
+      "reportTitle": "LaunchRPA Design Report",
+      "totalProperties": "Rocket Summary",
+      "parameter": "Parameter",
+      "value": "Value",
+      "totalWeight": "Total weight",
+      "overallCd": "Overall CD multiplier",
+      "maxVelocity": "Maximum velocity",
+      "maxAltitude": "Maximum altitude",
+      "noseParams": "Nose Cone Parameters",
+      "label": "Label",
+      "type": "Type",
+      "length": "Length",
+      "diameter": "Diameter",
+      "wallThickness": "Wall thickness",
+      "material": "Material",
+      "finish": "Finish",
+      "noseNotes": "Nose cone notes",
+      "bodyComponents": "Body components",
+      "component": "Component",
+      "bodyLength": "Length",
+      "bodyDiameter": "Diameter",
+      "wallThicknessShort": "Wall thickness",
+      "surface": "Surface",
+      "notesTitle": "{{name}} notes",
+      "fins": "Fins",
+      "finSet": "Fin set",
+      "finType": "Type",
+      "count": "Count",
+      "rootChord": "Root chord",
+      "tipChord": "Tip chord",
+      "finHeight": "Height",
+      "thickness": "Thickness",
+      "engineParams": "Engine parameters",
+      "totalWeightEngine": "Total weight",
+      "propellantWeight": "Propellant weight",
+      "thrust": "Thrust",
+      "burnTime": "Burn time",
+      "delay": "Delay",
+      "engineNotes": "Engine notes",
+      "internalComponents": "Internal components",
+      "weight": "Weight",
+      "pageOf": "Page {{current}} of {{total}}",
+      "analysisTitle": "LaunchRPA Analysis Report",
+      "trajectoryChartsTitle": "Trajectory analysis charts",
+      "launchConditionsTableTitle": "Launch conditions",
+      "weightTableTitle": "Part weights",
+      "partNameCol": "Part name",
+      "weightCol": "Weight",
+      "totalWeightRow": "Total weight",
+      "cdTableTitle": "CD analysis results",
+      "cdNoseType": "Selected nose type",
+      "cdAvgSubsonic": "Average CD (subsonic)",
+      "cdMaxTransonic": "Maximum CD (transonic)",
+      "axisValue": "Value",
+      "axisTime": "Time (s)"
+    }
+  }
+}

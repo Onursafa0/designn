@@ -1,0 +1,190 @@
+.pdf-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.8);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  z-index: 1000;
+  backdrop-filter: blur(4px);
+  padding: 20px 20px 40px 20px;
+}
+
+.pdf-modal-container {
+  background: var(--bg-card);
+  backdrop-filter: blur(10px);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  width: 95%;
+  max-width: 1600px;
+  height: 90%;
+  max-height: 90vh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-lg);
+  overflow: hidden;
+}
+
+.pdf-modal-header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--border-color);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+}
+
+.pdf-modal-title {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  text-align: center;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 0 3rem;
+}
+
+.pdf-modal-header .pdf-modal-close {
+  position: absolute;
+  right: 24px;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+
+.pdf-modal-close {
+  background: none;
+  border: none;
+  color: var(--text-primary);
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 8px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
+}
+
+.pdf-modal-close:hover {
+  background-color: var(--primary-rgba-01);
+}
+
+.pdf-modal-content {
+  flex: 1;
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  overflow: hidden;
+  min-height: 0;
+}
+
+.pdf-viewer-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 0;
+}
+
+.pdf-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  padding: 8px 12px;
+  background: var(--bg-secondary);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.pdf-viewer {
+  flex: 1;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--bg-primary);
+  min-height: 0;
+}
+
+.pdf-iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: white;
+}
+
+/* Responsive design */
+@media (max-width: 1200px) {
+  .pdf-modal-container {
+    width: 98%;
+    max-width: none;
+  }
+  
+  .pdf-modal-content {
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .pdf-modal-overlay {
+    padding: 10px;
+  }
+  
+  .pdf-modal-container {
+    width: 100%;
+    height: 95%;
+    max-height: 95vh;
+    min-height: 500px;
+  }
+  
+  .pdf-modal-content {
+    padding: 12px;
+  }
+  
+  .pdf-modal-title {
+    font-size: 1.2rem;
+  }
+  
+  .pdf-title {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .pdf-modal-overlay {
+    padding: 0.5rem;
+  }
+  
+  .pdf-modal-container {
+    height: 98%;
+    max-height: 98vh;
+    min-height: min(40rem, 85vh);
+  }
+  
+  .pdf-modal-header {
+    padding: 1.2rem 1.6rem;
+  }
+
+  .pdf-modal-header .pdf-modal-close {
+    right: 1.6rem;
+  }
+  
+  .pdf-modal-content {
+    padding: 0.8rem;
+  }
+  
+  .pdf-modal-title {
+    font-size: 1.1rem;
+  }
+  
+  .pdf-title {
+    font-size: 0.9rem;
+    padding: 0.6rem 0.8rem;
+  }
+}

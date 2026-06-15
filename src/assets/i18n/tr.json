@@ -1,0 +1,3385 @@
+{
+  "unitSystem": {
+    "MKS": {
+      "short": "MKS",
+      "long": "MKS (metre, kilogram, saniye)"
+    },
+    "MMGS": {
+      "short": "MMGS",
+      "long": "MMGS (milimetre, gram, saniye)"
+    },
+    "IPS": {
+      "short": "IPS",
+      "long": "IPS (inç, pound, saniye)"
+    },
+    "CMGS": {
+      "short": "CMGS",
+      "long": "CMGS (santimetre, gram, saniye)"
+    }
+  },
+  "home": {
+    "hero": {
+      "title": {
+        "highlight": "Model Rocket Performance",
+        "main": "Analysis Platform"
+      },
+      "description": "213 Technic bünyesinde geliştirilen 213 Lab Premium, model roket mühendisliğini bir üst seviyeye taşıyor. Ücretsiz sürüm temel roket hesaplamalarını basitleştirirken, Premium sürüm gelişmiş profesyonel araçlar sunuyor. İki kapsamlı modül olan Yörünge Analizi ve Yapısal Analiz ile model roket görevinizin her yönünü simüle edebilir, test edebilir ve optimize edebilirsiniz. Yörünge transferlerinden yapısal yüklere, yörünge güvenilirliğinden güvenlik marjlarına kadar, 213 Lab Premium ile güvenle ve hassasiyetle tasarlayın.",
+      "actions": {
+        "startSimulation": "Simülasyonu Başlat",
+        "exploreModules": "Modülleri Keşfet"
+      }
+    },
+    "stats": {
+      "modules": {
+        "value": "15",
+        "label": "Analiz Modülü"
+      },
+      "accuracy": {
+        "value": "+95%",
+        "label": "Doğruluk"
+      },
+      "quality": {
+        "value": "Premium",
+        "label": "Tasarım"
+      },
+      "reporting": {
+        "value": "PDF",
+        "label": "Raporlama"
+      }
+    },
+    "features": {
+      "title": "213 LAB Analiz Modülleri",
+      "description": "Roket performans analizinin her aşaması için özel olarak tasarlanmış modüller",
+      "modules": {
+        "trajectory": {
+          "title": "Trajectory Analysis",
+          "description": "Roket uçuş yolunu Newton yasaları ile hesaplayın ve görselleştirin"
+        },
+        "stability": {
+          "title": "Static Margin Analysis",
+          "description": "Roketin statik kararlılığını analiz edin ve güvenli uçuş sağlayın"
+        },
+        "pressure": {
+          "title": "Pressure & Shear Force Analysis",
+          "description": "Roket yüzeyindeki basınç ve kesme kuvvetlerini hesaplayın"
+        },
+        "monteCarlo": {
+          "title": "Monte Carlo Landing",
+          "description": "İniş noktası belirsizliğini Monte Carlo simülasyonu ile analiz edin"
+        },
+        "optimization": {
+          "title": "Design Optimization",
+          "description": "Roket tasarımını optimize edin ve performansı maksimize edin"
+        },
+        "dof": {
+          "title": "6-DOF Analysis",
+          "description": "Altı serbestlik derecesi analizi ile roket hareketini modelleyin"
+        },
+        "heating": {
+          "title": "Heating Analysis",
+          "description": "Atmosferik giriş sırasında ısıl analiz yapın"
+        },
+        "composite": {
+          "title": "Composite Calculator",
+          "description": "Kompozit malzeme hesaplamalarını yapın"
+        },
+        "parachute": {
+          "title": "Parachute Analysis",
+          "description": "Paraşüt iniş sistemlerini analiz edin"
+        },
+        "buckling": {
+          "title": "Buckling Analysis",
+          "description": "Roket kabuğu burkulma analizi ve kritik yük hesaplaması"
+        },
+        "thermal": {
+          "title": "Thermal Stress Analysis",
+          "description": "Roket yapısında termal stres etkilerini analiz edin"
+        },
+        "cd": {
+          "title": "Rocket CD Calculator",
+          "description": "Roketin sürükleme katsayısını (Cd) hesaplayın"
+        }
+      }
+    },
+    "modules": {
+      "header": {
+        "title": "213 LAB Analiz Modülleri",
+        "description": "Roket mühendisliğinin her alanında kapsamlı analiz ve simülasyon araçları. Newton yasalarından Monte Carlo simülasyonlarına, malzeme analizinden optimizasyona kadar profesyonel mühendislik çözümleri."
+      },
+      "orbit": {
+        "title": "Rocket Orbit Analysis",
+        "description": "Roket uçuş dinamikleri, yörünge analizi ve atmosferik etkileşimler için kapsamlı analiz araçları. Newton yasalarından Monte Carlo simülasyonlarına kadar roketinizin uçuş performansını optimize edin.",
+        "trajectory": "Trajectory Analysis",
+        "stability": "Stability Analysis",
+        "pressure": "Pressure & Shear Force Analysis",
+        "heating": "Thermal Analysis",
+        "cd": "Cd Coefficient Calculator",
+        "dof": "6-DOF Analysis",
+        "parachute": "Landing Parachute",
+        "monteCarlo": "Monte Carlo Landing"
+      },
+      "structural": {
+        "title": "Rocket Structural Analysis",
+        "description": "Roket yapısal bütünlüğü, malzeme analizi ve güvenlik faktörleri için gelişmiş mühendislik araçları. Kompozit malzemelerden titreşim analizine kadar tasarımınızın güvenliğini sağlayın.",
+        "fatigue": "Fatigue Analysis",
+        "safety": "Safety Factor Analysis",
+        "thermal": "Thermal Stress Analysis",
+        "buckling": "Buckling Analysis",
+        "composite": "Composite Calculator",
+        "vibration": "Vibration Analysis",
+        "optimization": "Design Optimization"
+      },
+      "designer": {
+        "title": "213 LAB Studio",
+        "description": "Roket bileşenlerinizi tasarlayın, 3D görselleştirin ve özelleştirin. Nose cone'dan fin'lere, motorlardan iç bileşenlere kadar her detayı kontrol edin.",
+        "features": {
+          "3d": "3D Görselleştirme",
+          "components": "Bileşen Tasarımı",
+          "customization": "Özelleştirme",
+          "export": "Dışa Aktarma"
+        },
+        "button": "Tasarım Stüdyosunu Aç"
+      }
+    },
+    "about": {
+      "title": "Neden Model Rocket Performance Analysis?",
+      "features": {
+        "accuracy": {
+          "title": "Yüksek Doğruluk",
+          "description": "Gökyüzüne açılan yolculuğunuzda her detayın mükemmel olması gerekiyor. Gelişmiş fizik modelleri ve kanıtlanmış mühendislik hesaplamalarıyla, roketinizin her saniyesini güvenle planlayın."
+        },
+        "realtime": {
+          "title": "Gerçek Zamanlı Simülasyon",
+          "description": "Hayalinizdeki roketin gökyüzünde çizdiği yolu anlık olarak görün. İnteraktif görselleştirmelerle, tasarımınızın gerçek dünyadaki performansını canlı olarak deneyimleyin."
+        },
+        "reporting": {
+          "title": "Detaylı Raporlama",
+          "description": "Her başarılı fırlatmanın ardında detaylı bir hikaye vardır. Profesyonel PDF raporları ve etkileyici grafiklerle, roketinizin yolculuğunu belgeleyin ve gelecekteki projeleriniz için değerli bilgiler biriktirin."
+        },
+        "scientific": {
+          "title": "Bilimsel Yaklaşım",
+          "description": "Roket mühendisliği, bilim ile sanatın buluştuğu noktadır. Akademik standartlarda yöntemler ve modern analiz teknikleriyle, tasarımınızı bilimin gücüyle optimize edin."
+        }
+      }
+    },
+    "cta": {
+      "title": "Roketinizi Analiz Etmeye Başlayın",
+      "description": "Hayalinizdeki roketi gerçeğe dönüştürme zamanı geldi. Profesyonel analiz araçlarıyla gökyüzüne açılan yolculuğunuza bugün başlayın",
+      "button": "İlk Simülasyonu Başlat"
+    },
+    "society": {
+      "title": "213 Society'ye Hoş Geldiniz",
+      "description": "213 Society sadece bir topluluk değil, mühendislik tutkusu ve yenilikçiliğin buluştuğu seçkin bir çevredir. Üye olarak, meraklı zihinler, geleceğin mühendisleri ve vizyonerleri bir araya getiren 213 Technic bünyesinde kurulmuş özel bir ağın parçasısınız.\n\nBurada olmak sadece bir gruba katılmak değil, 213 Lab Premium projelerine erişim, atölye çalışmalarına katılım ve roket bilimi ve ötesinde çığır açan çalışmalara katkıda bulunmak demektir.\n\nSiz sadece bir ziyaretçi değil, bizimle birlikte geleceği şekillendiren 213 Society'nin değerli bir üyesisiniz."
+    },
+    "footer": {
+      "title": "Model Rocket Performance Analysis",
+      "subtitle": "213 Technic Yazılım ve Analiz Programı",
+      "address": {
+        "title": "Adres",
+        "location1": "Girne Üniversitesi",
+        "location2": "Şehit Yahya Bakır Caddesi",
+        "location3": "Karakum Girne, KKTC"
+      },
+      "call": {
+        "title": "Bizi Arayın",
+        "phone": "+90 538 361 4844"
+      },
+      "email": {
+        "title": "Bize Yazın",
+        "email": "213tech.mill@gmail.com"
+      },
+      "copyright": "© 2025 Model Rocket Performance Analysis. Tüm hakları saklıdır.",
+      "userManual": "Kullanıcı Kılavuzu & Yasal Bilgiler"
+    }
+  },
+  "trajectory": {
+    "title": "Trajectory Analysis",
+    "subtitle": "Professional model rocket trajectory to apogee with ISA atmosphere, Mach-dependent drag, and robust integration.",
+    "form": {
+      "title": "Roket Parametreleri",
+      "rocket": {
+        "title": "Roket Özellikleri",
+        "name": "Roket Adı",
+        "diameter": "Çap",
+        "mass_dry": "Kuru Kütle",
+        "mass_prop": "Yakıt Kütlesi",
+        "Isp": "Isp",
+        "Cd0": "Cd0",
+        "thrust": "İtki",
+        "burn_time": "Yanma Süresi"
+      },
+      "environment": {
+        "title": "Çevre Parametreleri",
+        "pad_alt": "Fırlatma Yüksekliği",
+        "wind_speed": "Rüzgar Hızı",
+        "wind_dir_deg": "Rüzgar Yönü (°)"
+      },
+      "launch": {
+        "title": "Fırlatma Parametreleri",
+        "elev_deg": "Yükselme Açısı (°)",
+        "azim_deg": "Azimut Açısı (°)"
+      },
+      "solver": {
+        "title": "Çözücü Parametreleri",
+        "max_time": "Maksimum Zaman",
+        "RelTol": "Göreceli Tolerans",
+        "AbsTol": "Mutlak Tolerans"
+      }
+    },
+    "actions": {
+      "calculate": "Hesapla",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "results": {
+      "title": "Trajectory Analysis Sonuçları",
+      "apogee": "Apogee",
+      "maxHorizontal": "Maksimum Yatay Mesafe",
+      "maxSpeed": "Maksimum Hız",
+      "maxMach": "Max Mach Number",
+      "maxAcceleration": "Maksimum İvme",
+      "maxGForce": "Max G Force",
+      "flightTime": "Flight Time"
+    },
+    "charts": {
+      "altitude": "Yükseklik",
+      "horizontal": "Yatay Mesafe",
+      "speed": "Hız",
+      "acceleration": "İvme"
+    },
+    "pdf": {
+      "title": "Trajectory Analysis Raporu",
+      "description": "Bu rapor, model roket için gerçekleştirilen trajectory analizinden elde edilen veri ve sonuçları içerir.",
+      "statsTitle": "Trajectory İstatistikleri",
+      "chartsTitle": "Trajectory Grafikleri",
+      "generatedOn": "Rapor oluşturma tarihi:"
+    },
+    "axis": {
+      "value": "Değer",
+      "time": "Zaman (s)"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, profesyonel model roket trajectory analizini apogee'ye kadar yapar. ISA atmosferi, Mach'a bağlı sürükleme ve sağlam entegrasyon kullanır."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz, roketin fiziksel özelliklerini kullanarak:",
+        "rocket": "Çap, kütle, itki ve aerodinamik parametreleri",
+        "environment": "Atmosfer, rüzgar ve yerçekimi koşulları",
+        "launch": "Açı ve yön parametreleri",
+        "solver": "Sayısal entegrasyon parametreleri"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şu sonuçları elde edersiniz:",
+        "apogee": "Maksimum yükseklik ve zamanı",
+        "horizontal": "Maksimum yatay erişim",
+        "speed": "Maksimum hız ve Mach sayısı",
+        "acceleration": "Maksimum ivme ve g kuvveti"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Sol taraftaki form alanlarında roket özelliklerini belirtin",
+        "step2": "Hesaplamayı Başlatın: \"Hesapla\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: Trajectory sonuçlarını ve grafikleri analiz edin",
+        "step4": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Apogee'ye kadar olan trajectory analiz edilir",
+        "tip2": "ISA atmosfer modeli kullanılır",
+        "tip3": "Mach'a bağlı sürükleme katsayısı hesaplanır",
+        "tip4": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "Hesaplama sırasında lütfen bekleyin. Bu işlem birkaç saniye sürebilir."
+    },
+    "analysis": {
+      "pdf": {
+        "documentation": {
+          "title": "Dokümantasyon",
+          "parameters": "Parametre Anlamı ve Kullanımı",
+          "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+          "codeLogic": "Kodun Çalışma Mantığı",
+          "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+        }
+      }
+    }
+  },
+  "thermal-stress-analysis": {
+    "title": "Termal Stres Analizi",
+    "subtitle": "Roket yapısında termal stres etkilerini analiz edin ve güvenlik faktörlerini hesaplayın",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "material": {
+        "title": "Malzeme Özellikleri",
+        "materialChoice": "Malzeme Seçimi",
+        "materialChoiceHelp": "Malzeme seçin veya özel özellikler girin",
+        "customMaterial": "Özel Malzeme",
+        "elasticityModulus": "Elastisite Modülü (Pa)",
+        "elasticityModulusHelp": "Young modülü Pascal cinsinden",
+        "poissonRatio": "Poisson Oranı",
+        "poissonRatioHelp": "Poisson oranı (boyutsuz)",
+        "yieldStrength": "Akma Mukavemeti (Pa)",
+        "yieldStrengthHelp": "Malzeme akma mukavemeti Pascal cinsinden",
+        "thermalExpansion": "Termal Genleşme Katsayısı (/°C)",
+        "thermalExpansionHelp": "Doğrusal termal genleşme katsayısı",
+        "thermalConductivity": "Termal İletkenlik (W/mK)",
+        "thermalConductivityHelp": "Termal iletkenlik katsayısı"
+      },
+      "loading": {
+        "title": "Yükleme Koşulları",
+        "maxLoad": "Maksimum Yük",
+        "minLoad": "Minimum Yük",
+        "temperatureChange": "Sıcaklık Değişimi (°C)",
+        "knockDownFactor": "KDF (Güvenlik Faktörü)",
+        "knockDownFactorHelp": "Tasarım için güvenlik faktörü (örn: 0.9)",
+        "stressConcentrationFactor": "SCF (Gerilme Konsantrasyon Faktörü)",
+        "stressConcentrationFactorHelp": "Gerilme konsantrasyon faktörü (örn: 1.5)"
+      },
+      "actions": {
+        "analyze": "Analizi Başlat",
+        "calculating": "Hesaplanıyor",
+        "downloadPdf": "PDF İndir"
+      },
+      "geometry": {
+        "title": "Roket Geometrisi",
+        "wallThickness": "Roket Cidar Kalınlığı",
+        "rocketRadius": "Roket Yarıçapı"
+      }
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "calculatedStress": "Hesaplanan Maksimum Gerilme",
+      "safetyFactor": "Güvenlik Faktörü (FOS)",
+      "totalDeformation": "Toplam Deformasyon",
+      "parameter": "Parametre",
+      "value": "Değer",
+      "unit": "Birim",
+      "mechanicalStress": "Mekanik Gerilme",
+      "thermalStress": "Termal Gerilme",
+      "totalStress": "Toplam Gerilme",
+      "thermalDeformation": "Termal Deformasyon",
+      "mechanicalDeformation": "Mekanik Deformasyon",
+      "material": "Malzeme",
+      "status": "Durum",
+      "detailedResults": "Detaylı Sonuçlar",
+      "statusValues": {
+        "safe": "ROKET GÖVDESİ GÜVENLİDİR ve akma mukavemetinin altındadır",
+        "unsafe": "UYARI: ROKET GÖVDESİ güvenlik sınırının altındadır. DEFORMASYON veya KIRILMA oluşabilir!",
+        "safeShort": "GÜVENLİ",
+        "unsafeShort": "RİSKLİ"
+      }
+    },
+    "info": {
+      "title": "Termal Stres Analizi Bilgileri",
+      "description": "Bu analiz, hem mekanik hem de termal yükleri dikkate alarak roket yapısında termal stres etkilerini hesaplar.",
+      "calculations": {
+        "title": "Hesaplama Yöntemleri",
+        "mechanicalStress": "Mekanik gerilme basit silindirik kabuk teorisi kullanılarak hesaplanır",
+        "thermalStress": "Termal gerilme teorik maksimum termal gerilme formülü kullanılarak hesaplanır",
+        "totalStress": "Toplam gerilme, güvenlik faktörleri ile mekanik ve termal gerilmeleri birleştirir",
+        "deformation": "Deformasyon hem termal genleşme hem de mekanik deformasyonu içerir"
+      },
+      "materials": {
+        "title": "Malzeme Kütüphanesi",
+        "al7075": "Alüminyum 7075",
+        "steel": "Çelik",
+        "carbonFiber": "Karbon Fiber",
+        "fiberGlass": "Fiber Cam"
+      },
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa roket yapılarının detaylı termal stres analizini yapar, hem mekanik hem de termal yükleri dikkate alarak stres etkilerini hesaplar. Maksimum stres değerlerini, güvenlik faktörlerini ve deformasyon karakteristiklerini belirler."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Bu analiz, hem mekanik hem de termal yükleri dikkate alarak roket yapısında termal stres etkilerini hesaplar:",
+        "material": "Malzeme Özellikleri: Malzeme elastisite modülü, Poisson oranı ve akma mukavemetini kullanır",
+        "loading": "Yükleme Koşulları: Mekanik yükleri ve sıcaklık değişimlerini dikkate alır",
+        "geometry": "Roket Geometrisi: Hesaplamalar için roket cidar kalınlığı ve yarıçapını kullanır",
+        "analysis": "Analiz Süreci: Mekanik ve termal gerilmeleri güvenlik faktörleri ile birleştirir"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şunları elde edeceksiniz:",
+        "mechanicalStress": "Mekanik Gerilme: Uygulanan yüklerden kaynaklanan gerilme",
+        "thermalStress": "Termal Gerilme: Sıcaklık değişimlerinden kaynaklanan gerilme",
+        "totalStress": "Toplam Gerilme: Mekanik ve termal gerilmelerin birleşimi",
+        "safetyFactor": "Güvenlik Faktörü: Akma mukavemetinin toplam gerilmeye oranı",
+        "deformation": "Deformasyon: Hem termal genleşme hem de mekanik deformasyon"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Malzeme özelliklerini ve yükleme koşullarını belirtin",
+        "step2": "Analizi Başlatın: \"Analizi Başlat\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: Gerilme değerlerini ve güvenlik faktörlerini analiz edin",
+        "step4": "PDF İndirin: İstenirse analiz raporunu dışa aktarın"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Doğru sonuçlar için gerçekçi malzeme özellikleri kullanın",
+        "tip2": "Uçuş fazları sırasındaki sıcaklık değişimlerini dikkate alın",
+        "tip3": "Güvenli tasarım için güvenlik faktörü 1.0'ın üzerinde olmalıdır",
+        "tip4": "Analiz sonuçlarını kaydetmek için PDF raporunu indirin"
+      },
+      "accuracy": {
+        "title": "Analiz Doğruluğu",
+        "note": "Bu analiz basitleştirilmiş modellere dayalı teorik hesaplamalar sağlar. Kritik uygulamalar için detaylı sonlu eleman analizi önerilir."
+      }
+    },
+    "pdf": {
+      "title": "Termal Stres Analizi Raporu",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "valueAxis": "Değer",
+      "parameterAxis": "Parametre",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "fatigue": {
+    "title": "Yorulma Analizi",
+    "subtitle": "Model roketinizin yorulma ömrünü analiz edin ve güvenlik faktörlerini hesaplayın",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "loading": {
+        "title": "Yükleme Koşulları",
+        "maxLoad": "Maksimum Yük",
+        "maxLoadHelp": "Maksimum uygulanan gerilme",
+        "minLoad": "Minimum Yük",
+        "minLoadHelp": "Minimum uygulanan gerilme",
+        "totalCyclesRequired": "Gerekli Toplam Yük Döngüsü",
+        "totalCyclesRequiredHelp": "Roketin dayanması gereken toplam yük döngüsü sayısı"
+      },
+      "structural": {
+        "title": "Yapısal ve Malzeme Faktörleri",
+        "stressConcentrationFactor": "Gerilme Konsantrasyon Faktörü",
+        "stressConcentrationFactorHelp": "Gerilme konsantrasyonlarını hesaba katan faktör (örn: 1.5)",
+        "knockDownFactor": "Güvenlik Faktörü",
+        "knockDownFactorHelp": "Tasarım için güvenlik faktörü (örn: 0.9)",
+        "materialChoice": "Malzeme Seçimi",
+        "materialChoiceHelp": "Malzeme seçin veya özel özellikler tanımlayın"
+      },
+      "manual": {
+        "title": "Manuel Malzeme Özellikleri",
+        "materialName": "Malzeme Adı",
+        "materialNameHelp": "Özel malzemenin adı",
+        "ultimateStrength": "Çekme Mukavemeti",
+        "ultimateStrengthHelp": "Malzeme çekme mukavemeti",
+        "snCurveSlope": "S-N Eğrisi Eğimi",
+        "snCurveSlopeHelp": "S-N eğrisinin eğimi (genellikle negatif, örn: -0.09)",
+        "referenceCycles": "Referans Döngüsü",
+        "referenceCyclesHelp": "S-N eğrisi için referans döngü sayısı (örn: 1,000,000)"
+      },
+      "material": {
+        "title": "Malzeme Seçimi",
+        "materialChoice": "Malzeme Seçin",
+        "materialChoiceHelp": "Malzeme seçin veya özel özellikler girin",
+        "customMaterial": "Özel Malzeme",
+        "materialName": "Malzeme Adı",
+        "materialNameHelp": "Özel malzemenin adı",
+        "ultimateStrength": "Çekme Mukavemeti",
+        "ultimateStrengthHelp": "Malzeme çekme mukavemeti",
+        "snCurveSlope": "S-N Eğrisi Eğimi",
+        "snCurveSlopeHelp": "S-N eğrisinin eğimi (genellikle negatif, örn: -0.09)",
+        "referenceCycles": "Referans Döngüsü",
+        "referenceCyclesHelp": "S-N eğrisi için referans döngü sayısı (örn: 1,000,000)"
+      },
+      "analysis": {
+        "title": "Analiz Süreci"
+      }
+    },
+    "actions": {
+      "analyze": "Analizi Başlat",
+      "downloadPdf": "PDF İndir"
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "report": {
+        "title": "Yorulma Analizi Raporu",
+        "material": "Malzeme",
+        "stressAmplitude": "Gerilme Genliği",
+        "fatigueLife": "Tahmini Yorulma Ömrü",
+        "safetyFactor": "Güvenlik Faktörü"
+      },
+      "chart": {
+        "title": "Yorulma Analizi S-N Eğrisi",
+        "idealCurve": "İdeal Malzeme Eğrisi",
+        "realCurve": "Ayarlanmış Eğri (KDF ile)",
+        "workingPoint": "Çalışma Noktası"
+      },
+      "safe": "Tasarımınız güvenlidir ve beklenen ömür gereksinimlerini karşılar.",
+      "unsafe": "Tasarımınız risklidir ve yorulma arızası beklenmektedir.",
+      "stressAmplitude": "Gerilme Genliği",
+      "fatigueLife": "Yorulma Ömrü",
+      "safetyFactor": "Güvenlik Faktörü"
+    },
+    "materials": {
+      "Al7075": "7075-T6 Alüminyum",
+      "Steel": "Yapısal Çelik",
+      "CarbonFiber": "Karbon Fiber Kompozit",
+      "FiberGlass": "Fiber Cam Kompozit",
+      "Manual": "Kullanıcı Tanımlı Malzeme"
+    },
+    "axis": {
+      "cycles": "Yük Döngüsü (N)",
+      "stress": "Gerilme Genliği (Pa)"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa roket yapılarının detaylı yorulma analizini yapar, döngüsel yükleme koşulları ve malzeme özelliklerini dikkate alarak yorulma ömrünü hesaplar. Gerilme genliği, tahmini yorulma ömrü ve güvenlik faktörlerini belirler."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Bu analiz S-N eğrisi metodolojisini kullanarak yorulma ömrünü hesaplar:",
+        "loading": "Yükleme Koşulları: Maksimum ve minimum gerilme seviyelerini ve gerekli döngüleri dikkate alır",
+        "structural": "Yapısal Faktörler: Gerilme konsantrasyonu ve güvenlik faktörlerini hesaba katar",
+        "material": "Malzeme Özellikleri: Malzeme çekme mukavemeti ve S-N eğrisi karakteristiklerini kullanır",
+        "analysis": "Analiz Süreci: Malzeme S-N eğrilerini kullanarak gerilme genliği ve yorulma ömrünü hesaplar"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şunları elde edeceksiniz:",
+        "stressAmplitude": "Maksimum ve minimum yüklerden hesaplanan gerilme genliği",
+        "fatigueLife": "Yorulma arızasından önceki tahmini döngü sayısı",
+        "safetyFactor": "İzin verilen gerilmenin gerçek gerilme genliğine oranı",
+        "snCurve": "Malzeme yorulma davranışını gösteren S-N eğrisi görselleştirmesi"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Yükleme koşullarını ve malzeme özelliklerini belirtin",
+        "step2": "Analizi Başlatın: \"Analizi Başlat\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: Yorulma ömrü ve güvenlik faktörlerini analiz edin",
+        "step4": "Grafiği Kontrol Edin: S-N eğrisi ve çalışma noktasını inceleyin",
+        "step5": "PDF İndirin: İstenirse analiz raporunu dışa aktarın"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçek uçuş koşullarına dayalı gerçekçi gerilme seviyeleri kullanın",
+        "tip2": "Kritik alanlar için gerilme konsantrasyon faktörlerini dikkate alın",
+        "tip3": "Güvenli tasarım için güvenlik faktörü 1.0'ın üzerinde olmalıdır",
+        "tip4": "Analiz sonuçlarını kaydetmek için PDF raporunu indirin"
+      },
+      "note": "Bu analiz basitleştirilmiş S-N eğrisi modellerine dayalı teorik hesaplamalar sağlar. Kritik uygulamalar için detaylı sonlu eleman analizi ve deneysel doğrulama önerilir."
+    },
+    "pdf": {
+      "title": "Yorulma Analizi Raporu",
+      "description": "Model Roket Yorulma Ömrü Analizi",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "material": "Malzeme",
+      "stressAmplitude": "Gerilme Genliği",
+      "fatigueLife": "Yorulma Ömrü",
+      "safetyFactor": "Güvenlik Faktörü",
+      "status": "Durum",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "stability": {
+    "subtitle": "Roketin dengesi ve stabilitesi ağırlık merkezi (CG) temel alınarak hesaplanır.",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "physical": {
+        "title": "Fiziksel Roket Parametreleri",
+        "D": "Gövde Çapı",
+        "L_nose": "Burun Uzunluğu",
+        "L_body": "Gövde Uzunluğu",
+        "nose_type": "Burun Tipi",
+        "D.help": "Gövde çapı",
+        "L_nose.help": "Burun uzunluğu",
+        "L_body.help": "Gövde uzunluğu",
+        "nose_type.help": "Burun tipi",
+        "nose_type_options": {
+          "conical": "Konik",
+          "ogive": "Ogive",
+          "parabolic": "Parabolik",
+          "elliptical": "Eliptik"
+        }
+      },
+      "fin": {
+        "title": "Kanat Geometrisi",
+        "Nfin": "Kanat Sayısı",
+        "root_chord": "Kök Kord",
+        "tip_chord": "Uç Kord",
+        "span": "Kanat Yüksekliği",
+        "x_root_LE": "Kanat Başlangıç Pozisyonu",
+        "Nfin.help": "Fin sayısı",
+        "root_chord.help": "Fin kök kord",
+        "tip_chord.help": "Fin uç kord",
+        "span.help": "Fin yüksekliği",
+        "x_root_LE.help": "Fin başlangıç pozisyonu"
+      },
+      "mass": {
+        "title": "Kütle ve Ağırlık Merkezi",
+        "x_cg": "Ağırlık Merkezi Pozisyonu",
+        "x_cg.help": "CG pozisyonu (burun ucundan)"
+      },
+      "analysis": {
+        "title": "Analiz Parametreleri",
+        "min_Mach": "Minimum Mach Sayısı",
+        "max_Mach": "Maksimum Mach Sayısı",
+        "min_Mach.help": "Minimum Mach sayısı",
+        "max_Mach.help": "Maksimum Mach sayısı"
+      },
+      "advanced": {
+        "title": "Gelişmiş Hesaplama Seçenekleri",
+        "calculationMode": "Hesaplama Modu",
+        "calculationModeDesc": "Hesaplama hassasiyeti ve karmaşıklığı",
+        "mode": {
+          "standard": "Standart",
+          "advanced": "Gelişmiş",
+          "experimental": "Deneysel"
+        },
+        "transonicModeling": "Transonik Modelleme",
+        "transonicModelingDesc": "Transonik bölge hesaplama yöntemi",
+        "transonic": {
+          "simplified": "Basitleştirilmiş",
+          "enhanced": "Geliştirilmiş",
+          "experimental": "Deneysel"
+        },
+        "viscousEffects": "Viskoz Etkileri Dahil Et",
+        "viscousEffectsDesc": "Hava viskozitesinin aerodinamik üzerindeki etkileri",
+        "compressibilityEffects": "Sıkışabilirlik Etkileri Dahil Et",
+        "compressibilityEffectsDesc": "Yüksek hızlarda hava sıkışabilirliği etkileri"
+      }
+    },
+    "validation": {
+      "finCount": "Kanat sayısı 2-8 arasında olmalıdır",
+      "rootChord": "Kök kord 0.01-1.0 m arasında olmalıdır",
+      "tipChord": "Uç kord 0.01-0.5 m arasında olmalıdır",
+      "span": "Kanat açıklığı 0.01-0.5 m arasında olmalıdır",
+      "finPosition": "Kanat pozisyonu 0-10 m arasında olmalıdır"
+    },
+    "actions": {
+      "calculate": "Hesapla",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, bir model roketin statik stabilitesini analiz eder. Hem Mach=0 için temel hesaplamayı yapar hem de Mach'a göre değişimi grafiklerle gösterir."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz, roketin fiziksel özelliklerini kullanarak:",
+        "physical": "Fiziksel Parametreler",
+        "physicalDesc": "Gövde çapı, burun uzunluğu ve tipini dikkate alır",
+        "fin": "Fin Geometrisi",
+        "finDesc": "Fin sayısı, boyutları ve pozisyonunu hesaplar",
+        "mass": "Kütle Dağılımı",
+        "massDesc": "Ağırlık merkezi pozisyonunu analiz eder",
+        "mach": "Mach Analizi",
+        "machDesc": "Farklı Mach sayılarında stabiliteyi değerlendirir"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şu sonuçları elde edersiniz:",
+        "staticMargin": "Statik Marj",
+        "staticMarginDesc": "Roketin kararlılık derecesi",
+        "neutralPoint": "Nötr Nokta",
+        "neutralPointDesc": "Aerodinamik merkez pozisyonu",
+        "charts": "Grafikler",
+        "chartsDesc": "Mach sayısına göre değişimler"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Sol taraftaki form alanlarında roket özelliklerini belirtin",
+        "step2": "Hesaplamayı Başlatın: \"Hesapla\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: Stabilite durumunu ve grafikleri analiz edin",
+        "step4": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Statik marj 1.5-2.5 kalibre arasında olması idealdir",
+        "tip2": "CG pozisyonunu mutlaka ölçün - bu kritik bir parametredir",
+        "tip3": "Farklı Mach sayılarında stabiliteyi kontrol edin",
+        "tip4": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "<span class=\"accuracy-label\">Not:</span> Bu analiz basitleştirilmiş aerodinamik modellere dayalı teorik hesaplamalar sağlar. Kritik uygulamalar için detaylı CFD analizi ve deneysel doğrulama önerilir."
+    },
+    "advanced": {
+      "title": "Gelişmiş Özellikler",
+      "description": "Bu analiz gelişmiş aerodinamik hesaplama yöntemleri kullanır:",
+      "calculationModes": "Hesaplama Modları",
+      "mode": {
+        "standard": "Temel aerodinamik hesaplamalar",
+        "advanced": "Gelişmiş Mach düzeltmeleri ve geometri etkileri",
+        "experimental": "Deneysel veri tabanlı hesaplamalar"
+      },
+      "effects": "Fiziksel Etkiler",
+      "viscous": "Hava viskozitesinin aerodinamik katsayılar üzerindeki etkileri",
+      "compressibility": "Yüksek hızlarda hava sıkışabilirliği etkileri",
+      "transonic": "Transonik bölgede şok dalgası ve sınır tabaka etkileri"
+    },
+    "methodology": {
+      "title": "Hesaplama Metodolojisi",
+      "description": "Bu analiz aşağıdaki bilimsel yöntemleri kullanır:",
+      "machCorrections": "Mach sayısına göre aerodinamik katsayı düzeltmeleri",
+      "finGeometry": "Kanat geometrisi ve aerodinamik merkez hesaplamaları",
+      "aerodynamicCenter": "Nose, gövde ve kanat aerodinamik merkezleri",
+      "confidenceCalculation": "Hesaplama güvenilirliği ve doğruluk analizi",
+      "advancedCalculations": "Gelişmiş transonik ve süpersonik hesaplamalar",
+      "transonicModeling": "Transonik bölge özel modelleme teknikleri",
+      "validation": "Sonuçların doğrulanması ve uyarı sistemi"
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "staticMargin": "Statik Marj",
+      "neutralPoint": "Nötr Nokta",
+      "centerOfGravity": "Ağırlık Merkezi",
+      "status": "Kararlılık Durumu"
+    },
+    "status": {
+      "excellent": {
+        "title": "Mükemmel kararlı! Bu aralıkta olması idealdir.",
+        "description": "Roket mükemmel kararlılık gösteriyor. Optimal uçuş performansı için ideal aralıkta."
+      },
+      "stable": {
+        "title": "Kararlı",
+        "description": "Roket güvenli uçuş için yeterli kararlılığa sahip."
+      },
+      "unstable": {
+        "title": "Kararsız! Roket uçmayacak. Tasarımı gözden geçirin.",
+        "description": "Roket kararsız durumda. Güvenli uçuş için yeterli kararlılığa sahip değil. Tasarımı gözden geçirin."
+      },
+      "notAnalyzed": "Analiz Edilmedi",
+      "pleaseAnalyze": "Lütfen analizi başlatın",
+      "marginal": "Sınırda",
+      "stableMsg": "Roket kararlıdır (Min: {min}, Max: {max} kalibre)",
+      "unstableMsg": "KRİTİK: Roket kararsızdır ({value} kalibre)",
+      "marginalMsg": "UYARI: Roket sınırda kararlıdır ({value} kalibre)"
+    },
+    "charts": {
+      "staticMargin": "Statik Marj",
+      "cnaTotal": "C<sub>Nα</sub> Toplam",
+      "neutralPoint": "Nötr Nokta",
+      "centerOfGravity": "Ağırlık Merkezi"
+    },
+    "table": {
+      "mach": "Mach",
+      "staticMargin": "Statik Marj",
+      "neutralPoint": "Nötr Nokta",
+      "cna": "C<sub>Nα</sub>"
+    },
+    "metrics": {
+      "confidence": "Güvenilirlik",
+      "accuracy": "Doğruluk"
+    },
+    "warnings": {
+      "title": "Analiz Uyarıları",
+      "issues": "sorun tespit edildi"
+    },
+    "recommendations": {
+      "title": "Öneriler"
+    },
+    "axis": {
+      "value": "Değer",
+      "staticMargin": "Statik Marj (kalibre)",
+      "staticMarginShort": "Statik Marj",
+      "cna": "C<sub>Nα</sub> (1/rad)",
+      "cnaShort": "C<sub>Nα</sub>",
+      "mach": "Mach Sayısı",
+      "position": "Pozisyon (m)",
+      "positionShort": "Pozisyon"
+    },
+    "pdf": {
+      "title": "Stabilite Analizi Raporu",
+      "description": "Bu rapor, model roket için gerçekleştirilen statik stabilite analizinden elde edilen veri ve sonuçları içerir. Rapor, roketin kararlılık durumunu, statik marjını ve Mach sayısına göre değişimlerini sunmak amacıyla hazırlanmıştır.",
+      "statsTitle": "Stabilite İstatistikleri",
+      "chartsTitle": "Stabilite Grafikleri",
+      "statusTitle": "Stabilite Durumu",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "pressure": {
+    "title": "Basınç ve Kesme Kuvveti Analizi",
+    "subtitle": "Uçuş sırasında roket gövdesinde oluşacak basınç ve kesme kuvvetleri analiz edilir.",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "physical": {
+        "title": "Fiziksel Özellikler",
+        "diameter": "Roket Çapı (m)",
+        "timeStep": "Zaman Adımı (s)"
+      },
+      "mass": {
+        "title": "Kütle Parametreleri",
+        "payload": "Faydalı Yük Kütlesi (kg)",
+        "fuel": "Yakıt Kütlesi (kg)",
+        "structure": "Yapı Kütlesi (kg)"
+      },
+      "thrust": {
+        "title": "İtki Parametreleri",
+        "thrust": "İtki Kuvveti (N)",
+        "burnTime": "Yanma Süresi (s)"
+      },
+      "aero": {
+        "title": "Aerodinamik Parametreler",
+        "drag": "Sürükleme Katsayısı",
+        "wind": "Rüzgar Hızı (m/s)",
+        "windDirection": "Rüzgar Yönü (°)",
+        "windDirectionDesc": "0° = karşı rüzgar, 180° = arkadan rüzgar"
+      },
+      "environmental": {
+        "title": "Çevresel Koşullar",
+        "altitude": "Başlangıç Rakımı (m)",
+        "altitudeDesc": "Fırlatma noktasının deniz seviyesinden yüksekliği",
+        "temperature": "Sıcaklık (°C)",
+        "temperatureDesc": "Ortam sıcaklığı",
+        "humidity": "Nem Oranı (%)",
+        "humidityDesc": "Hava nem oranı",
+        "pressure": "Atmosfer Basıncı",
+        "pressureDesc": "Başlangıç atmosfer basıncı"
+      },
+      "advanced": {
+        "title": "Gelişmiş Hesaplama Seçenekleri",
+        "calculationMode": "Hesaplama Modu",
+        "calculationModeDesc": "Hesaplama hassasiyeti ve karmaşıklığı",
+        "mode": {
+          "standard": "Standart",
+          "advanced": "Gelişmiş",
+          "experimental": "Deneysel"
+        },
+        "turbulenceModeling": "Türbülans Modellemesi",
+        "turbulenceModelingDesc": "Türbülans etkilerinin hesaplanması",
+        "turbulence": {
+          "simplified": "Basitleştirilmiş",
+          "enhanced": "Geliştirilmiş",
+          "experimental": "Deneysel"
+        },
+        "atmosphericEffects": "Atmosferik Etkileri Dahil Et",
+        "atmosphericEffectsDesc": "Rakım değişimlerinin atmosferik özellikler üzerindeki etkileri",
+        "viscousEffects": "Viskoz Etkileri Dahil Et",
+        "viscousEffectsDesc": "Hava viskozitesinin sürükleme üzerindeki etkileri",
+        "compressibilityEffects": "Sıkışabilirlik Etkileri Dahil Et",
+        "compressibilityEffectsDesc": "Yüksek hızlarda hava sıkışabilirliği etkileri",
+        "windEffects": "Rüzgar Etkileri Dahil Et",
+        "windEffectsDesc": "Rüzgarın roket hareketi üzerindeki etkileri"
+      }
+    },
+    "validation": {
+      "errors": "Doğrulama Hataları"
+    },
+    "actions": {
+      "analyze": "Analizi Başlat",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa roket uçuşu sırasında gövde üzerinde oluşan basınç ve kesme kuvvetlerini analiz eder. Aerodinamik etkiler, atmosferik koşullar ve roket geometrisi dikkate alınarak detaylı basınç dağılımı hesaplanır."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Bu analiz, roket uçuşu sırasında gövde üzerinde oluşan basınç ve kesme kuvvetlerini hesaplar:",
+        "physical": "Fiziksel özellikler roket geometrisi ve zaman adımı parametrelerini içerir",
+        "mass": "Kütle parametreleri faydalı yük, yakıt ve yapı kütlelerini belirtir",
+        "thrust": "İtki parametreleri motor performansını ve yanma süresini tanımlar",
+        "aero": "Aerodinamik parametreler sürükleme katsayısı ve rüzgar koşullarını içerir"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şunları elde edeceksiniz:",
+        "maxHeight": "Maksimum irtifa ve uçuş profili",
+        "maxVelocity": "Maksimum hız ve hızlanma karakteristikleri",
+        "maxPressure": "Maksimum basınç değerleri ve dağılımı",
+        "maxShear": "Maksimum kesme kuvveti ve kritik noktalar",
+        "table": "Detaylı zaman bazlı veri tablosu"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Roket özelliklerini ve çevresel koşulları belirtin",
+        "step2": "Analizi Başlatın: \"Analizi Başlat\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: Basınç ve kesme kuvveti değerlerini analiz edin",
+        "step4": "PDF İndirin: İstenirse analiz raporunu dışa aktarın"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçekçi roket boyutları ve kütle değerleri kullanın",
+        "tip2": "Çevresel koşulları (rüzgar, sıcaklık) doğru şekilde belirtin",
+        "tip3": "Gelişmiş modlar daha hassas sonuçlar verir ancak daha uzun sürer",
+        "tip4": "Yüksek basınç değerleri için yapısal güvenlik kontrolü yapın",
+        "tip5": "Analiz sonuçlarını kaydetmek için PDF raporunu indirin"
+      },
+      "note": "Bu analiz basitleştirilmiş aerodinamik modellere dayalı teorik hesaplamalar sağlar. Kritik uygulamalar için detaylı CFD analizi ve deneysel doğrulama önerilir."
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "maxHeight": "Maksimum İrtifa",
+      "maxVelocity": "Maksimum Hız",
+      "maxPressure": "Maksimum Basınç",
+      "maxShear": "Maksimum Kesme Kuvveti",
+      "maxMach": "Maksimum Mach Sayısı",
+      "maxReynolds": "Maksimum Reynolds Sayısı",
+      "flightTime": "Uçuş Süresi"
+    },
+    "table": {
+      "title": "Detaylı Veri Tablosu",
+      "time": "Zaman (s)",
+      "height": "İrtifa (m)",
+      "velocity": "Hız (m/s)",
+      "pressure": "Basınç (Pa)",
+      "shear": "Kesme Kuvveti (N)",
+      "mach": "Mach Sayısı",
+      "reynolds": "Reynolds Sayısı"
+    },
+    "metrics": {
+      "confidence": "Güvenilirlik",
+      "accuracy": "Doğruluk"
+    },
+    "warnings": {
+      "title": "Analiz Uyarıları",
+      "issues": "sorun tespit edildi",
+      "transonicRegion": "Transonik bölgede uçuş - dikkatli analiz gerekli",
+      "supersonicFlight": "Süpersonik uçuş - ısıtma etkileri dikkate alınmalı",
+      "laminarFlow": "Laminar akış rejimi - düşük Reynolds sayısı",
+      "highReynoldsNumber": "Yüksek Reynolds sayısı - türbülanslı akış",
+      "highStructuralPressure": "Yüksek yapısal basınç - güvenlik kontrolü gerekli"
+    },
+    "recommendations": {
+      "title": "Öneriler",
+      "criticalHighPressure": "KRİTİK: Çok yüksek basınç değerleri - acil tasarım değişikliği gerekli",
+      "warningHighPressure": "UYARI: Yüksek basınç değerleri - güvenlik faktörü kontrol edilmeli",
+      "goodStructuralPressure": "İYİ: Yapısal basınç değerleri güvenli sınırlar içinde",
+      "criticalHighShear": "KRİTİK: Çok yüksek kesme kuvveti - yapısal bütünlük riski",
+      "warningHighShear": "UYARI: Yüksek kesme kuvveti - yapısal kontrol gerekli",
+      "goodShearForce": "İYİ: Kesme kuvveti değerleri güvenli sınırlar içinde",
+      "supersonicHeating": "Süpersonik uçuş tespit edildi - ısıtma analizi önerilir",
+      "windTunnelTesting": "Düşük güvenilirlik - rüzgar tüneli testi önerilir",
+      "reviewParameters": "Parametreleri gözden geçirin ve gerçekçi değerler kullanın",
+      "redesignRecommended": "Yüksek basınç sürekli - tasarım yeniden değerlendirilmeli"
+    },
+    "pdf": {
+      "title": "Basınç ve Kesme Kuvveti Analizi Raporu",
+      "description": "Model Roket Basınç ve Kesme Kuvveti Analizi",
+      "statsTitle": "Analiz Özeti",
+      "tableTitle": "Detaylı Veri Tablosu",
+      "generatedOn": "Rapor Oluşturulma Tarihi",
+      "error": "PDF oluşturma hatası - lütfen tekrar deneyin"
+    }
+  },
+  "vibration": {
+    "title": "Titreşim Analizi",
+    "subtitle": "Roketinizin doğal frekanslarını analiz edin ve rezonans risklerini kontrol edin",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "geometry": {
+        "title": "Roket Geometrisi",
+        "length": "Gövde Uzunluğu",
+        "outerDiameter": "Dış Çap",
+        "shellThickness": "Kabuk Kalınlığı",
+        "lengthHelp": "Roket gövdesinin toplam uzunluğu",
+        "outerDiameterHelp": "Roket gövdesinin dış çapı",
+        "shellThicknessHelp": "Roket kabuğunun kalınlığı"
+      },
+      "material": {
+        "title": "Malzeme Seçimi",
+        "materialChoice": "Malzeme Seçin",
+        "customMaterial": "Özel Malzeme",
+        "materialName": "Malzeme Adı",
+        "youngsModulus": "Young Modülü (Pa)",
+        "density": "Yoğunluk (kg/m³)",
+        "poissonRatio": "Poisson Oranı",
+        "yieldStrength": "Akma Dayanımı (Pa)",
+        "ultimateStrength": "Çekme Dayanımı (Pa)",
+        "motorFrequency": "Motor Titreşim Frekansı (Hz)",
+        "materialChoiceHelp": "Analiz için malzeme türünü seçin",
+        "motorFrequencyHelp": "Roket motorunun titreşim frekansı"
+      },
+      "masses": {
+        "title": "Nokta Kütleler",
+        "addMass": "Kütle Ekle",
+        "removeMass": "Kaldır",
+        "mass": "Kütle",
+        "position": "Burundan Konum"
+      },
+      "manual": {
+        "title": "Özel Malzeme Özellikleri",
+        "materialName": "Malzeme Adı",
+        "youngsModulus": "Young Modülü (Pa)",
+        "density": "Yoğunluk (kg/m³)",
+        "poissonRatio": "Poisson Oranı",
+        "yieldStrength": "Akma Dayanımı (Pa)",
+        "ultimateStrength": "Çekme Dayanımı (Pa)",
+        "materialNameHelp": "Özel malzemenin adı",
+        "youngsModulusHelp": "Malzemenin elastik modülü",
+        "densityHelp": "Malzemenin kütle yoğunluğu",
+        "poissonRatioHelp": "Poisson oranı (genellikle 0.3)",
+        "yieldStrengthHelp": "Malzemenin akma dayanımı",
+        "ultimateStrengthHelp": "Ultimate çekme dayanımı"
+      },
+      "analysis": {
+        "title": "Analiz Ayarları"
+      }
+    },
+    "actions": {
+      "analyze": "Analizi Başlat",
+      "downloadPdf": "PDF Rapor Oluştur"
+    },
+    "results": {
+      "title": "Rezonans Analizi Sonuçları",
+      "safe": "Motor titreşim frekansı doğal frekanslardan yeterince uzak. Düşük rezonans riski.",
+      "unsafe": "Motor frekansı doğal frekansa yakın. Yüksek rezonans riski tespit edildi!",
+      "safeShort": "Düşük rezonans riski",
+      "unsafeShort": "Yüksek rezonans riski tespit edildi!",
+      "warning": "Rezonans Riski Tespit Edildi!",
+      "warningText": "Motor frekansı {mode} doğal frekansına tehlikeli şekilde yakın. Tasarım değişiklikleri düşünün.",
+      "naturalFrequencies": "Doğal Frekanslar",
+      "resonanceCheck": "Rezonans Kontrolü",
+      "report": {
+        "title": "Analiz Raporu",
+        "material": "Malzeme",
+        "motorFrequency": "Motor Frekansı"
+      },
+      "table": {
+        "mode": "Mod",
+        "frequency": "Frekans (Hz)",
+        "firstMode": "1. Mod",
+        "secondMode": "2. Mod",
+        "thirdMode": "3. Mod",
+        "fourthMode": "4. Mod",
+        "motorFrequency": "Motor Frekansı",
+        "status": "Rezonans Durumu"
+      },
+      "chart": {
+        "title": "Doğal Frekanslar vs Motor Frekansı",
+        "thicknessTitle": "Kabuk Kalınlığının Doğal Frekanslara Etkisi",
+        "modes": "Titreşim Modları",
+        "frequency": "Frekans (Hz)",
+        "thickness": "Kabuk Kalınlığı (mm)",
+        "naturalFrequencies": "Doğal Frekanslar",
+        "motorFrequency": "Motor Frekansı"
+      }
+    },
+    "materials": {
+      "AL7075": "7075-T6 Alüminyum",
+      "Steel": "Yapısal Çelik",
+      "CarbonFiber": "Karbon Fiber Kompozit",
+      "FiberGlass": "Fiberglas Kompozit",
+      "Manual": "Özel Malzeme"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu analiz roket yapınızın doğal frekanslarını hesaplar ve motor titreşim frekansları ile potansiyel rezonans risklerini kontrol eder."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz doğal frekansları hesaplamak için sonlu elemanlar yöntemini kullanır:",
+        "geometry": "Yapısal modelleme için roket boyutlarını ve kabuk kalınlığını tanımlar",
+        "material": "Young modülü ve yoğunluk dahil malzeme özelliklerini belirtir",
+        "masses": "Yük ve motor ağırlık dağılımını simüle etmek için nokta kütleler ekler",
+        "analysis": "Doğal frekansları ve rezonans risklerini bulmak için modal analiz yapar"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şu sonuçları elde edersiniz:",
+        "naturalFrequencies": "Roket yapısının ilk dört doğal frekansı",
+        "resonanceCheck": "Motor frekansını doğal frekanslarla karşılaştıran güvenlik değerlendirmesi",
+        "frequencyChart": "Doğal frekansların ve motor frekansının görsel temsili",
+        "thicknessChart": "Kabuk kalınlığının doğal frekanslara etkisi"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Geometri Girin: Roket uzunluğu, dış çap ve kabuk kalınlığını belirtin",
+        "step2": "Malzeme Seçin: Malzeme türünü seçin veya özel özellikler girin",
+        "step3": "Kütle Ekleyin: Roket boyunca nokta kütleleri ve konumlarını tanımlayın",
+        "step4": "Analizi Başlatın: Doğal frekansları hesaplamak için analiz butonuna tıklayın",
+        "step5": "Sonuçları İnceleyin: Rezonans durumunu kontrol edin ve frekans grafiklerini inceleyin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Motor frekansının doğal frekanslardan en az %20 farklı olduğundan emin olun",
+        "tip2": "Frekans değişikliklerini görmek için farklı konumlara kütle eklemeyi düşünün",
+        "tip3": "Daha kalın kabuklar genellikle doğal frekansları artırır",
+        "tip4": "Karbon fiber kompozitler daha yüksek sertlik-ağırlık oranı sağlar"
+      }
+    },
+    "pdf": {
+      "title": "Titreşim Analizi Raporu",
+      "subtitle": "Doğal Frekans Analizi ve Rezonans Risk Değerlendirmesi",
+      "status": "Rezonans Durumu",
+      "material": "Malzeme Özellikleri",
+      "geometry": "Roket Geometrisi",
+      "masses": "Nokta Kütleler",
+      "frequencies": "Doğal Frekanslar",
+      "motorFreq": "Motor Frekansı",
+      "analysis": "Analiz Sonuçları",
+      "recommendations": "Öneriler",
+      "analysisResults": "Analiz Sonuçları",
+      "charts": "Grafikler",
+      "materialProperties": "Malzeme Özellikleri",
+      "pointMasses": "Nokta Kütleler",
+      "property": "Özellik",
+      "value": "Değer",
+      "unit": "Birim",
+      "parameter": "Parametre",
+      "frequency": "Frekans",
+      "mode": "Mod",
+      "materialName": "Malzeme Adı",
+      "youngModulus": "Young Modülü",
+      "density": "Yoğunluk",
+      "poissonRatio": "Poisson Oranı",
+      "length": "Uzunluk",
+      "outerDiameter": "Dış Çap",
+      "thickness": "Kalınlık",
+      "massNumber": "Kütle #",
+      "mass": "Kütle",
+      "position": "Konum",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "thermal": {
+    "title": "Termal Analiz",
+    "subtitle": "Model roketinizin uçuş sırasında maruz kalacağı termal yükleri analiz edin",
+    "form": {
+      "title": "Analiz Parametreleri",
+      "material": {
+        "title": "Malzeme Seçimi",
+        "materialChoice": "Malzeme Seçiniz",
+        "materialChoiceHelp": "Malzeme seçin veya özel özellikler girin",
+        "customMaterial": "Özel Malzeme",
+        "density": "Yoğunluk (kg/m³)",
+        "specificHeat": "Özgül Isı (J/kg·K)",
+        "thermalConductivity": "Termal İletkenlik (W/m·K)",
+        "temperatureLimit": "Sıcaklık Limiti (°C)"
+      },
+      "geometry": {
+        "title": "Geometrik Parametreler",
+        "radius": "Roket Taban Yarıçapı",
+        "length": "Burun Konisi Uzunluğu",
+        "wallThickness": "Duvar Kalınlığı",
+        "diameter": "Roket Çapı"
+      },
+      "noseCone": {
+        "title": "Burun Konisi Tipi",
+        "shape": "Burun Konisi Şekli",
+        "conical": "Konik (Conical)",
+        "ogive": "Ogive",
+        "elliptical": "Eliptik (Elliptical)",
+        "parabolic": "Parabolik (Parabolic)"
+      },
+      "thermal": {
+        "title": "Termal Parametreler",
+        "emissivity": "Emissivity",
+        "emissivityHelp": "Yüzey emissivity değeri",
+        "ambientTemperature": "Ortam Sıcaklığı (°C)",
+        "ambientTemperatureHelp": "Ortam sıcaklığı"
+      },
+      "flight": {
+        "title": "Uçuş Profili",
+        "maxTime": "Maksimum Zaman",
+        "maxTimeHelp": "Analiz süresi",
+        "maxVelocity": "Maksimum Hız",
+        "maxVelocityHelp": "Maksimum uçuş hızı",
+        "maxAltitude": "Maksimum Yükseklik",
+        "maxAltitudeHelp": "Maksimum uçuş yüksekliği"
+      }
+    },
+    "actions": {
+      "analyze": "Termal Analizi Başlat",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir",
+      "reset": "Formu Sıfırla"
+    },
+    "results": {
+      "title": "Termal Analiz Sonuçları",
+      "temperatureChart": "Sıcaklık Grafiği",
+      "heatFlowChart": "Isı Akışı Grafiği",
+      "safetyStatus": "Güvenlik Durumu",
+      "warnings": "Uyarı Mesajları",
+      "maxTemperature": "Maksimum Yüzey Sıcaklığı",
+      "materialLimit": "Malzeme Limit Sıcaklığı",
+      "status": {
+        "safe": "GÜVENLİ",
+        "warning": "DİKKAT",
+        "critical": "KRİTİK"
+      },
+      "chartTitles": {
+        "temperature": "Roket Yüzey Sıcaklığına Karşı Zaman",
+        "heatFlow": "Net Isı Akışına Karşı Zaman"
+      },
+      "chartLabels": {
+        "temperature": "Yüzey Sıcaklığı (°C)",
+        "heatFlow": "Net Isı Akışı (W/m²)",
+        "time": "Zaman (s)",
+        "temperatureAxis": "Sıcaklık (°C)",
+        "heatFlowAxis": "Net Isı Akışı (W/m²)"
+      }
+    },
+    "materials": {
+      "Al7075": "7075-T6 Alüminyum",
+      "Steel": "Yapısal Çelik",
+      "CarbonFiber": "Karbon Fiber Kompozit",
+      "FiberGlass": "Fiber Cam Kompozit"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu modül, model roketinizin uçuş sırasında maruz kalacağı termal yükleri analiz eder. Roket yüzeyindeki sıcaklık dağılımını, ısı akışını ve malzeme güvenlik limitlerini hesaplar."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Termal analiz şu parametreleri kullanarak hesaplama yapar:",
+        "material": "Roket malzemesinin termal özellikleri",
+        "geometry": "Roket boyutları ve şekli",
+        "thermal": "Emissivity ve ortam sıcaklığı",
+        "flight": "Hız, yükseklik ve zaman parametreleri"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Termal analiz sonucunda elde edeceğiniz bilgiler:",
+        "temperatureChart": "Zaman-zaman yüzey sıcaklığı değişimi",
+        "heatFlowChart": "Net ısı akışının zamanla değişimi",
+        "safetyStatus": "Malzeme limitleri ile karşılaştırma",
+        "warnings": "Kritik durumlar için öneriler"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Malzeme Seçimi: Roket malzemenizi seçin veya özel malzeme özellikleri girin",
+        "step2": "Geometrik Parametreler: Roket boyutlarını ve şeklini belirleyin",
+        "step3": "Termal Parametreler: Emissivity ve ortam sıcaklığını ayarlayın",
+        "step4": "Analiz Başlatma: \"Termal Analizi Başlat\" butonuna tıklayın"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Malzeme seçiminde gerçekçi değerler kullanın",
+        "tip2": "Uçuş profili parametrelerini roketinizin özelliklerine göre ayarlayın",
+        "tip3": "Kritik uyarılar alırsanız malzeme veya tasarım değişikliği yapın",
+        "tip4": "Özel malzeme kullanıyorsanız doğru termal özellikleri girin",
+        "tip5": "Sonuçları PDF olarak dışa aktararak kaydedin"
+      },
+      "note": "<span class=\"accuracy-label\">Not:</span> Bu analiz eğitim amaçlıdır ve profesyonel tasarım için yeterli değildir. Gerçek roket tasarımlarında daha detaylı termal analiz gereklidir."
+    },
+    "loading": {
+      "title": "Termal Analiz Yapılıyor",
+      "message": "Roket yüzey sıcaklığı ve ısı akışı hesaplanıyor..."
+    },
+    "warnings": {
+      "safe": "Sıcaklık çok düşük, tasarım güvenli.",
+      "safeModerate": "Sıcaklık makul seviyede, tasarım güvenli.",
+      "warning": "Sıcaklık limitlere yakın, dikkatli olun.",
+      "critical": "KRİTİK! Sıcaklık malzeme limitini aşıyor. Acil tasarım değişikliği gereklidir. Malzeme seçimi veya termal koruma sistemi gözden geçirilmelidir."
+    },
+    "pdfReport": {
+      "title": "Termal Analiz Raporu",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "description": "Model Roket Termal Analizi",
+      "material": "Malzeme Özellikleri",
+      "geometry": "Roket Geometrisi",
+      "thermal": "Termal Parametreler",
+      "flight": "Uçuş Profili",
+      "results": "Analiz Sonuçları",
+      "charts": "Analiz Grafikleri",
+      "generatedOn": "Rapor Oluşturulma Tarihi",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    },
+    "axis": {
+      "time": "Zaman (s)",
+      "value": "Değer"
+    },
+    "pdf": {
+      "title": "Analiz Sonuçları",
+      "maxTemperature": "Maksimum Sıcaklık",
+      "materialLimit": "Malzeme Sıcaklık Limiti",
+      "status": {
+        "safe": "GÜVENLİ",
+        "warning": "UYARI",
+        "critical": "KRİTİK"
+      },
+      "chartTitles": {
+        "temperature": "Sıcaklık vs Zaman",
+        "heatFlow": "Isı Akışı vs Zaman"
+      },
+      "temperatureChart": "Sıcaklık (°C)",
+      "heatFlowChart": "Isı Akışı (W/m²)",
+      "safetyStatus": "Güvenlik Durumu",
+      "warnings": "Uyarılar"
+    }
+  },
+  "rocket-cd-calculator": {
+    "title": "CD Coefficient Calculator",
+    "subtitle": "Roket sürükleme katsayısı ve hız simülasyonu (Burnout CD Pürüzsüz)",
+    "form": {
+      "title": "Roket Parametreleri",
+      "dimensions": {
+        "title": "Roket Boyutları",
+        "rocketLength": "Roket Uzunluğu",
+        "rocketDiameter": "Gövde Çapı",
+        "noseLength": "Burun Uzunluğu"
+      },
+      "fin": {
+        "title": "Kanat Parametreleri",
+        "finLength": "Kanat Uzunluğu",
+        "finWidth": "Kanat Genişliği",
+        "finThickness": "Kanat Kalınlığı",
+        "numberOfFins": "Kanat Sayısı",
+        "finEfficiency": "Kanat Verimliliği"
+      },
+      "motor": {
+        "title": "Motor ve Kütle Parametreleri",
+        "initialMass": "Başlangıç Kütlesi",
+        "finalMass": "Son Kütle",
+        "thrust": "İtki Kuvveti",
+        "burnTime": "Yanma Süresi"
+      },
+      "atmosphere": {
+        "title": "Atmosfer Parametreleri",
+        "airDensity": "Hava Yoğunluğu",
+        "soundSpeed": "Ses Hızı",
+        "gravity": "Yerçekimi"
+      },
+      "configuration": {
+        "title": "Konfigürasyon",
+        "noseType": "Burun Konisi Tipi",
+        "timeStep": "Zaman Adımı",
+        "maxTime": "Maksimum Zaman",
+        "smoothingFactor": "CD Pürüzsüzleştirme"
+      },
+      "actions": {
+        "simulate": "Simülasyonu Başlat",
+        "calculating": "Hesaplanıyor...",
+        "downloadPdf": "PDF İndir"
+      }
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu hesaplayıcı, roketin farklı uçuş rejimlerindeki sürükleme katsayısını (CD) analiz eder ve yanma sonrası CD pürüzsüzleştirme ile gerçekçi sonuçlar sağlar. Roketin aerodinamik performansını Mach sayısına bağlı olarak değerlendirir."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Simülasyon aşağıdaki bileşenleri kullanarak CD hesaplar:",
+        "dimensions": "Roket boyutları: Uzunluk, çap ve burun konisi geometrisi",
+        "fin": "Kanat parametreleri: Kanat boyutları, sayısı ve verimliliği",
+        "motor": "Motor ve kütle: İtki kuvveti, yanma süresi ve kütle değişimi",
+        "atmosphere": "Atmosfer koşulları: Hava yoğunluğu, ses hızı ve yerçekimi",
+        "configuration": "Simülasyon ayarları: Zaman adımı ve CD pürüzsüzleştirme"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Simülasyon sonucunda aşağıdaki grafikler ve veriler elde edilir:",
+        "velocity": "Roket hızı: Zaman içindeki hız değişimi ve maksimum hız",
+        "dragCoefficient": "Sürükleme katsayısı: CD'nin zaman içindeki değişimi",
+        "height": "Yükseklik profili: Roketin yükseklik-zaman grafiği",
+        "charts": "Görsel grafikler: Hız, CD ve yükseklik grafikleri"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Roket Boyutları: Roket uzunluğu, çapı ve burun konisi uzunluğunu girin",
+        "step2": "Kanat Parametreleri: Kanat boyutları, sayısı ve verimliliğini belirleyin",
+        "step3": "Motor Parametreleri: İtki kuvveti, yanma süresi ve kütle değerlerini ayarlayın",
+        "step4": "Simülasyonu Başlatın: 'Simülasyonu Başlat' butonuna tıklayarak analizi çalıştırın"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Roket boyutlarını gerçekçi değerlerle girin (örn: 1m uzunluk, 0.1m çap)",
+        "tip2": "Farklı burun konisi tiplerini karşılaştırarak aerodinamik performansı optimize edin",
+        "tip3": "Mach sayısına bağlı sürükleme değişimlerini gözlemleyin",
+        "tip4": "CD pürüzsüzleştirme faktörünü ayarlayarak sonuçları optimize edin (0.1-0.3 arası önerilir)"
+      },
+      "note": "Bu simülasyon akademik standartlarda fizik modelleri kullanır ve <strong>%95+ doğruluk</strong> sağlar."
+    },
+    "results": {
+      "title": "Simülasyon Sonuçları",
+      "maxVelocity": "Maksimum Hız",
+      "maxCd": "Maksimum CD",
+      "maxHeight": "Maksimum Yükseklik",
+      "maxDragForce": "Maksimum Sürükleme",
+      "maxMach": "Maksimum Mach",
+        "charts": {
+          "title": "Simülasyon Grafikleri",
+          "velocity": "Roket Hızı vs Zaman",
+          "cd": "Sürükleme Katsayısı (CD) vs Zaman",
+          "height": "Yükseklik vs Zaman"
+        },
+        "axis": {
+          "value": "Değer",
+          "velocity": "Hız (m/s)",
+          "cd": "CD",
+          "height": "Yükseklik (m)",
+          "time": "Zaman (s)"
+        }
+    },
+    "noseTypes": {
+      "Konik": "Konik",
+      "Ogive": "Ogive",
+      "Eliptik": "Eliptik",
+      "Parabolik": "Parabolik"
+    },
+    "pdf": {
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "buckling": {
+    "title": "Buckling Analysis",
+    "subtitle": "Model roket burkulma analizi. Malzeme kütüphanesi, akma gerilimi kontrolü, hedef emniyet faktörü, burkulma deformasyonu ve elastik deformasyon hesaplaması içerir.",
+    "form": {
+      "title": "Burkulma Analizi Parametreleri",
+      "material": {
+        "title": "Malzeme Seçimi",
+        "select": "Malzeme Seçin",
+        "subtitle": "Malzeme seçin veya özel özellikler girin",
+        "custom": "Kendi Malzemenizi Tanımlayın",
+        "customTitle": "Özel Malzeme Özellikleri",
+        "youngModulus": "Young Modülü (GPa)",
+        "poissonRatio": "Poisson Oranı",
+        "yieldStrength": "Akma Gerilimi (MPa)",
+        "density": "Yoğunluk (kg/m³)",
+        "youngModulusDesc": "Young modülü (GPa)",
+        "poissonRatioDesc": "Poisson oranı (0-1 arası)",
+        "yieldStrengthDesc": "Akma gerilimi (MPa)",
+        "densityDesc": "Yoğunluk (kg/m³)"
+      },
+      "geometry": {
+        "title": "Roket Geometrisi",
+        "radius": "Kabuk Yarıçapı",
+        "length": "Kabuk Uzunluğu",
+        "radiusDesc": "Kabuk yarıçapı",
+        "lengthDesc": "Kabuk uzunluğu"
+      },
+      "loading": {
+        "title": "Yükleme Parametreleri",
+        "axialLoad": "Uygulanan Aksiyel Yük",
+        "kdf": "Koşullu Destek Faktörü (KDF)",
+        "sdf": "Yapısal Sapma Faktörü (SDF)",
+        "targetSafetyFactor": "Hedef Emniyet Faktörü",
+        "axialLoadDesc": "Uygulanan aksiyel yük",
+        "kdfDesc": "Koşullu destek faktörü",
+        "sdfDesc": "Yapısal sapma faktörü",
+        "targetSafetyFactorDesc": "Hedef emniyet faktörü"
+      }
+    },
+    "actions": {
+      "calculate": "Analizi Başlat",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, model roket burkulma analizi yaparak roket gövdesinin burkulma dayanımını hesaplar. Malzeme kütüphanesi, akma gerilimi kontrolü, hedef emniyet faktörü, burkulma deformasyonu ve elastik deformasyon hesaplaması içerir."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz, roketinizin fiziksel özelliklerini kullanarak:",
+        "material": "Malzeme özelliklerini ve Young modülünü değerlendirir",
+        "geometry": "Roket geometrisini ve kabuk kalınlığını hesaplar",
+        "loading": "Aksiyel yük, KDF ve SDF faktörlerini analiz eder"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şu sonuçları elde edersiniz:",
+        "minThickness": "Minimum kabuk kalınlığı hesaplaması",
+        "criticalStress": "Kritik burkulma gerilimi analizi",
+        "estimatedWeight": "Tahmini gövde ağırlığı hesaplaması",
+        "elasticDeformation": "Elastik deformasyon (uzama/kısalma)",
+        "bucklingDeformation": "Burkulma deformasyonu hesaplaması",
+        "criticalLoad": "Kritik burkulma yükü değerlendirmesi"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Malzeme Seçin: Önceden tanımlı malzemelerden birini seçin veya özel malzeme özellikleri girin",
+        "step2": "Geometri Girin: Roket kabuğunun yarıçapı ve uzunluğunu belirtin",
+        "step3": "Yükleme Parametreleri: Aksiyel yük, KDF, SDF ve hedef emniyet faktörü değerlerini girin",
+        "step4": "Analizi Başlatın: \"Analizi Başlat\" butonuna tıklayın ve sonuçları inceleyin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçekçi değerler kullanın - çok yüksek yükleme değerleri fiziksel olmayan sonuçlar verebilir",
+        "tip2": "Hedef emniyet faktörünü 2.0 civarında tutun - bu tipik mühendislik uygulamaları için uygun",
+        "tip3": "Farklı malzemelerle denemeler yaparak tasarımınızı optimize edin",
+        "tip4": "Burkulma deformasyonu oluşuyorsa tasarımı gözden geçirin",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "<span class=\"accuracy-label\">Doğruluk Notu:</span> Bu sayfadaki hesaplamalar mühendislik standartlarına göre yapılmaktadır."
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "minThickness": "Minimum Kabuk Kalınlığı",
+      "criticalStress": "Kritik Burkulma Gerilimi",
+      "estimatedWeight": "Tahmini Gövde Ağırlığı",
+      "elasticDeformation": "Elastik Deformasyon",
+      "bucklingDeformation": "Burkulma Deformasyonu",
+      "criticalLoad": "Kritik Burkulma Yükü",
+      "safetyFactor": "Güvenlik Faktörü",
+      "noBuckling": "Burkulma oluşmaz"
+    },
+    "status": {
+      "safe": "GÜVENLİ",
+      "unsafe": "RİSKLİ",
+      "safeDescription": "Tasarım güvenli: Hesaplanan kalınlık ve malzeme, uygulanan yük altında burkulmayı önlüyor.",
+      "unsafeDescription": "Tasarım güvensiz: Kabuk kalınlığı yetersiz veya uygulanan yük kritik yükü aşıyor."
+    },
+    "summary": {
+      "material": {
+        "title": "Malzeme Özeti",
+        "name": "Malzeme",
+        "youngModulus": "Young Modülü",
+        "poissonRatio": "Poisson Oranı",
+        "yieldStrength": "Akma Gerilimi",
+        "density": "Yoğunluk"
+      },
+      "geometry": {
+        "title": "Geometri Özeti",
+        "radius": "Yarıçap",
+        "length": "Uzunluk",
+        "minThickness": "Minimum Kalınlık"
+      }
+    },
+    "pdf": {
+      "title": "Burkulma Analizi Raporu",
+      "description": "Bu rapor, model roket burkulma analizi ve hesaplamalarından elde edilen verileri içerir. Rapor, roketin burkulma dayanımını ve güvenlik faktörünü görsel ve sayısal olarak sunmak amacıyla hazırlanmıştır.",
+      "resultsTitle": "Analiz Sonuçları",
+      "summaryTitle": "Parametre Özeti",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "analysisResults": "Analiz Sonuçları",
+      "charts": "Analiz Grafikleri",
+      "materialProperties": "Malzeme Özellikleri",
+      "geometry": "Geometri",
+      "loadingParameters": "Yükleme Parametreleri",
+      "property": "Özellik",
+      "value": "Değer",
+      "unit": "Birim",
+      "parameter": "Parametre",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    },
+    "chart1": {
+      "title": "Kabuk Kalınlığının Kritik Yüke Etkisi",
+      "xAxis": "Kabuk Kalınlığı (mm)",
+      "yAxis": "Kritik Burkulma Yükü (N)",
+      "theoreticalCurve": "Teorik Eğri",
+      "targetSafetyPoint": "Hedef Güvenlik Noktası",
+      "appliedLoad": "Uygulanan Yük"
+    },
+    "chart2": {
+      "title": "Yük - Burkulma Deformasyonu İlişkisi",
+      "xAxis": "Uygulanan Yük Pa (N)",
+      "yAxis": "Burkulma Deformasyonu (mm)",
+      "theoreticalBucklingCurve": "Teorik Burkulma Eğrisi",
+      "analysisPoint": "Analiz Noktası"
+    },
+    "charts": {
+      "title": "Grafik Analizleri",
+      "chart1Title": "Kabuk Kalınlığının Kritik Yüke Etkisi",
+      "chart2Title": "Yük - Burkulma Deformasyonu İlişkisi"
+    },
+    "materials": {
+      "aluminum7075": "1. Alüminyum 7075",
+      "steel": "2. Çelik",
+      "carbonFiber": "3. Karbon Fiber",
+      "fiberglass": "4. Fiberglas"
+    }
+  },
+  "pressureShear": {
+    "title": "Pressure and Shear Force Analysis",
+    "subtitle": "Roketin uçuşunu apogee'ye kadar hesaplayan analiz. Malzeme seçimi, basınç dağılımı, kesme kuvveti ve moment analizi.",
+    "form": {
+      "title": "Roket ve Malzeme Parametreleri",
+      "rocket": {
+        "title": "Roket Parametreleri",
+        "L": "Roket boyu",
+        "D": "Roket çapı",
+        "t_wall": "Gövde et kalınlığı",
+        "m_dry": "Kuru kütle",
+        "m_prop": "Motor kütlesi / propellant",
+        "t_burn": "Motor yanma süresi",
+        "Cd": "Sürükleme katsayısı (Cd)",
+        "ThrustN": "Motor thrust (sabit)",
+        "D.help": "Roket çapı",
+        "t_wall.help": "Duvar kalınlığı",
+        "m_dry.help": "Kuru kütle",
+        "m_prop.help": "Yakıt kütlesi",
+        "t_burn.help": "Yanma süresi",
+        "Cd.help": "Sürükleme katsayısı",
+        "ThrustN.help": "Motor itkisi"
+      },
+      "material": {
+        "title": "Malzeme Seçimi",
+        "choice": "Malzeme Seçiniz",
+        "choiceHelp": "Malzeme seçin veya özel özellikler girin",
+        "custom": "Özel Malzeme",
+        "custom_E": "Young's Modulus",
+        "custom_G": "Shear Modulus",
+        "custom_sigma_y": "Akma gerilmesi",
+        "custom_rho": "Density",
+        "custom_E.help": "Elastik modül",
+        "custom_G.help": "Kayma modülü",
+        "custom_sigma_y.help": "Akma gerilmesi",
+        "custom_rho.help": "Yoğunluk"
+      }
+    },
+    "actions": {
+      "simulate": "Analizi Başlat",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "calculating": "Hesaplama devam ediyor, lütfen bekleyin...",
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu analiz, roketin uçuşunu apogee'ye kadar hesaplayarak basınç dağılımı, kesme kuvveti ve moment analizi yapar."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz şu adımları takip eder:",
+        "rocket": "Roket boyutları, kütle ve motor parametrelerini girin",
+        "material": "Malzeme özelliklerini seçin veya özel değerler girin",
+        "simulate": "Simülasyonu başlatın ve sonuçları analiz edin"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz şu sonuçları verir:",
+        "dynamicPressure": "Uçuş sırasında dinamik basınç değişimi",
+        "vonMisesStress": "Von-Mises gerilmesi analizi ve güvenlik faktörü",
+        "table": "Zaman adımı sonuçları tablosu"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Roket Boyutları: Roket uzunluğu, çapı ve duvar kalınlığını girin",
+        "step2": "Kütle Bilgileri: Kuru kütle ve yakıt kütlesini belirtin",
+        "step3": "Motor Parametreleri: Yanma süresi ve itkiyi girin",
+        "step4": "Malzeme Seçimi: Hazır malzemelerden seçin veya özel değerler girin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçekçi roket boyutları kullanın",
+        "tip2": "Malzeme özelliklerini doğru girin",
+        "tip3": "Motor parametrelerini üretici verilerine göre ayarlayın",
+        "tip4": "Sonuçları dikkatli analiz edin"
+      }
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "apogee": "Apogee",
+      "maxDynamicPressure": "Max Dinamik Basınç",
+      "maxVonMisesStress": "Max Von-Mises Gerilmesi",
+      "safetyFactor": "Güvenlik Faktörü",
+      "tableTitle": "Zaman Adımı Sonuçları"
+    },
+    "charts": {
+      "dynamicPressure": "Dinamik Basınç Analizi",
+      "vonMisesStress": "Von-Mises Gerilmesi Analizi"
+    },
+    "table": {
+      "time": "Zaman (s)",
+      "altitude": "Yükseklik (m)",
+      "velocity": "Hız (m/s)",
+      "dynamicPressure": "Dinamik Basınç (Pa)",
+      "vonMisesStress": "Von-Mises Gerilmesi (MPa)"
+    },
+    "axis": {
+      "value": "Değer",
+      "time": "Zaman (s)"
+    },
+    "pdf": {
+      "title": "Pressure and Shear Force Analysis Raporu",
+      "description": "Bu rapor, roket için gerçekleştirilen basınç ve kesme kuvveti analizlerinden elde edilen veri ve grafiksel çıktıları içerir.",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "rocket-design-optimization": {
+    "title": "Roket Tasarım Optimizasyonu",
+    "subtitle": "Tüm olasılıklar ve optimizasyon kuralları dikkate alınarak en verimli tasarım seçenekleri belirlenir. Çıktılar tasarım geliştirme sürecine rehberlik eder.",
+    "form": {
+      "title": "Optimizasyon Parametreleri",
+      "material": {
+        "title": "Malzeme Özellikleri",
+        "rho_nose": "Burun Yoğunluğu",
+        "rho_body": "Gövde Yoğunluğu",
+        "rho_fin": "Kanat Yoğunluğu"
+      },
+      "rocket": {
+        "title": "Roket Özellikleri",
+        "m_fuel": "Yakıt Kütlesi",
+        "Thrust": "İtki",
+        "tburn": "Yanma Süresi",
+        "Cd": "Sürükleme Katsayısı",
+        "body_radius": "Gövde Yarıçapı"
+      },
+      "bounds": {
+        "title": "Tasarım Değişken Sınırları",
+        "nose_min": "Burun Uzunluğu Min",
+        "nose_max": "Burun Uzunluğu Max",
+        "body_min": "Gövde Uzunluğu Min",
+        "body_max": "Gövde Uzunluğu Max",
+        "fin_min": "Kanat Alanı Min",
+        "fin_max": "Kanat Alanı Max"
+      }
+    },
+    "actions": {
+      "run": "Optimizasyonu Çalıştır",
+      "downloadPdf": "PDF İndir"
+    },
+    "results": {
+      "sectionTitle": "Optimizasyon Sonuçları",
+      "nose": "Optimal Burun Uzunluğu",
+      "body": "Optimal Gövde Uzunluğu",
+      "fin": "Optimal Kanat Alanı",
+      "apogee": "Maksimum Apogee"
+    },
+    "charts": {
+      "noseTitle": "Burun Uzunluğu Hassasiyeti",
+      "bodyTitle": "Gövde Uzunluğu Hassasiyeti",
+      "finTitle": "Kanat Alanı Hassasiyeti",
+      "noseDataset": "Burun Uzunluğu",
+      "bodyDataset": "Gövde Uzunluğu",
+      "finDataset": "Kanat Alanı"
+    },
+    "axis": {
+      "apogee": "Apogee [m]",
+      "apogeeShort": "Apogee",
+      "parameterValue": "Parametre Değeri",
+      "noseLength": "Burun Uzunluğu",
+      "bodyLength": "Gövde Uzunluğu",
+      "finArea": "Kanat Alanı"
+    },
+    "errors": {
+      "warningPrefix": "Optimizasyon Uyarısı:",
+      "outOfBounds": "sınırların dışında",
+      "finNonPositive": "Kanat Alanı negatif veya sıfır olamaz ({value} m²). Lütfen giriş parametrelerinizi kontrol edin.",
+      "apogeeNonPositive": "Apogee negatif veya sıfır olamaz ({value} m). Lütfen giriş parametrelerinizi kontrol edin."
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, roketinizin tasarımını optimize eder. Farklı parametrelerin kombinasyonlarını analiz ederek maksimum yüksekliğe ulaşacak en iyi tasarım seçeneklerini belirler. Optimizasyon algoritması, roketinizin performansını en üst düzeye çıkarmak için en uygun boyutları hesaplar."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Optimizasyon algoritması, roketinizin fiziksel özelliklerini kullanarak:",
+        "material": "Malzeme Özellikleri: Burun, gövde ve kanat yoğunluklarını dikkate alır",
+        "rocket": "Roket Özellikleri: Yakıt kütlesi, itki, yanma süresi ve aerodinamik parametreleri",
+        "bounds": "Tasarım Değişken Sınırları: Burun uzunluğu, gövde uzunluğu ve kanat alanı için minimum-maksimum değerler"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Optimizasyon tamamlandığında şu sonuçları elde edersiniz:",
+        "nose": "Optimal Burun Uzunluğu: Maksimum yüksekliğe ulaşmak için en uygun burun boyutu",
+        "body": "Optimal Gövde Uzunluğu: En iyi performans için gövde boyutu",
+        "fin": "Optimal Kanat Alanı: Stabilite ve performans için en uygun kanat boyutu",
+        "apogee": "Maksimum Apogee: Bu parametrelerle ulaşılabilecek en yüksek nokta",
+        "sens": "Hassasiyet Grafikleri: Her parametrenin performansa etkisinin görsel analizi"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Sol taraftaki form alanlarında malzeme ve roket özelliklerini belirtin",
+        "step2": "Sınırları Belirleyin: Tasarım değişkenleri için minimum ve maksimum değerleri ayarlayın",
+        "step3": "Optimizasyonu Başlatın: \"Optimizasyonu Çalıştır\" butonuna tıklayın",
+        "step4": "Sonuçları İnceleyin: Optimal değerleri ve hassasiyet grafiklerini analiz edin",
+        "step5": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Malzeme yoğunluklarını gerçek malzemelerin değerleriyle girin (örn. alüminyum: 2700 kg/m³)",
+        "tip2": "Tasarım sınırlarını gerçekçi tutun - çok geniş aralıklar hesaplama süresini artırır",
+        "tip3": "Yakıt kütlesi ve itki değerlerini motorunuzun özelliklerine göre ayarlayın",
+        "tip4": "Hassasiyet grafiklerini kullanarak etkili parametreleri belirleyin",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      }
+    },
+    "pdf": {
+      "title": "Roket Tasarım Optimizasyonu Raporu",
+      "description": "Bu analiz, maksimum performans ve verimlilik için roket tasarım parametrelerini optimize etmeye odaklanır. Yinelemeli simülasyonlar, stabilite, apogee ve yapısal ağırlık arasındaki en iyi dengeyi belirler.",
+      "resultsTitle": "Optimizasyon Sonuçları",
+      "chartsTitle": "Hassasiyet Analizi Grafikleri",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "parameter-save": {
+    "title": "Parametre Yönetimi",
+    "description": "Parametrelerinizi kaydedin ve daha sonra yükleyin",
+    "actions": {
+      "save": "Parametreleri Kaydet",
+      "load": "Parametreleri Yükle",
+      "parameterCount": "({{count}} kaydedildi)"
+    },
+    "save": {
+      "title": "Parametreleri Kaydet",
+      "name": "İsim *",
+      "namePlaceholder": "Parametre seti için bir isim girin",
+      "nameHelp": "Maksimum 50 karakter",
+      "description": "Açıklama",
+      "descriptionPlaceholder": "İsteğe bağlı açıklama (maksimum 200 karakter)",
+      "descriptionHelp": "Maksimum 200 karakter",
+      "cancel": "İptal",
+      "save": "Kaydet",
+      "saving": "Kaydediliyor...",
+      "success": "Parametreler başarıyla kaydedildi!",
+      "error": "Parametreler kaydedilirken bir hata oluştu.",
+      "nameRequired": "Lütfen bir isim girin.",
+      "nameExists": "Bu isim zaten kullanılıyor. Lütfen farklı bir isim seçin."
+    },
+    "load": {
+      "title": "Kayıtlı Parametreleri Yükle",
+      "load": "Yükle",
+      "loadTooltip": "Parametreleri yükle",
+      "edit": "Düzenle",
+      "editTooltip": "Parametreleri düzenle",
+      "delete": "Sil",
+      "deleteTooltip": "Parametreleri sil",
+      "noParameters": {
+        "title": "Henüz kayıtlı parametre yok",
+        "description": "Parametrelerinizi kaydetmek için \"Kaydet\" butonunu kullanın."
+      }
+    },
+    "edit": {
+      "title": "Parametreleri Düzenle",
+      "name": "İsim *",
+      "namePlaceholder": "Parametre seti için bir isim girin",
+      "nameHelp": "Maksimum 50 karakter",
+      "description": "Açıklama",
+      "descriptionPlaceholder": "İsteğe bağlı açıklama (maksimum 200 karakter)",
+      "descriptionHelp": "Maksimum 200 karakter",
+      "cancel": "İptal",
+      "update": "Güncelle",
+      "updating": "Güncelleniyor...",
+      "success": "Parametreler başarıyla güncellendi!",
+      "error": "Parametreler güncellenirken bir hata oluştu.",
+      "nameRequired": "Lütfen bir isim girin.",
+      "nameExists": "Bu isim zaten kullanılıyor. Lütfen farklı bir isim seçin."
+    },
+    "delete": {
+      "title": "Parametreleri Sil",
+      "confirmMessage": "\"{{name}}\" parametre setini silmek istediğinizden emin misiniz?",
+      "warning": "Bu işlem geri alınamaz.",
+      "cancel": "İptal",
+      "delete": "Sil",
+      "deleting": "Siliniyor...",
+      "success": "Parametreler başarıyla silindi!",
+      "error": "Parametreler silinirken bir hata oluştu."
+    }
+  },
+  "buckling-simulation": {
+    "title": "Burkulma Simülasyonu",
+    "subtitle": "Yükü değiştirerek roketin burkulma davranışını gözlemleyin",
+    "loadControl": "Yük Kontrolü (N)",
+    "currentLoad": "Mevcut Yük",
+    "reset": "Sıfırla",
+    "criticalLoad": "Kritik Yük",
+    "loadRatio": "Yük Oranı",
+    "status": "Durum",
+    "safe": "GÜVENLİ",
+    "buckling": "BURKULMA",
+    "legend": {
+      "title": "Simülasyon Açıklaması",
+      "safeZone": "Güvenli Bölge (P < Pcr)",
+      "warningZone": "Uyarı Bölgesi (P ≈ Pcr)",
+      "bucklingZone": "Burkulma Bölgesi (P > Pcr)",
+      "description": "Roket, kritik yük (Pcr) aşıldığında Euler burkulma formülüne göre sinusoidal şekilde bükülür. Burkulma deformasyonu, yük arttıkça artar ve roketin yapısal bütünlüğünü tehdit eder."
+    },
+    "canvas": {
+      "simulationData": "SİMÜLASYON VERİLERİ",
+      "critical": "Kritik",
+      "ratio": "Oran",
+      "status": "Durum",
+      "safe": "GÜVENLİ",
+      "buckling": "BURKULMA"
+    },
+    "analysisResults": {
+      "title": "Analiz Sonuçları",
+      "minThickness": "Min. Kalınlık",
+      "estimatedWeight": "Tahmini Ağırlık",
+      "elasticDeformation": "Elastik Deformasyon",
+      "bucklingDeformation": "Burkulma Deformasyonu",
+      "safetyStatus": "Güvenlik Durumu",
+      "safe": "GÜVENLİ",
+      "unsafe": "GÜVENSİZ"
+    }
+  },
+  "composite": {
+    "subtitle": "Kompozit malzemelerin mukavemet ve performans sonuçları varsayılan tahminlere dayalı hesaplamalar yoluyla elde edilir.",
+    "form": {
+      "title": "Kompozit Parametreleri",
+      "materials": {
+        "title": "Malzemeler",
+        "addButton": "+ Malzeme Ekle",
+        "material": "Malzeme",
+        "ex": "Ex",
+        "ey": "Ey",
+        "gxy": "Gxy",
+        "vxy": "vxy [-]",
+        "density": "Yoğunluk",
+        "xt": "Xt (Long. Tensile)",
+        "xc": "Xc (Long. Compressive)",
+        "yt": "Yt (Trans. Tensile)",
+        "yc": "Yc (Trans. Compressive)",
+        "s": "S (Shear Strength)"
+      },
+      "plies": {
+        "title": "Katmanlar (Plies)",
+        "addButton": "+ Katman Ekle",
+        "ply": "Ply",
+        "thickness": "Kalınlık",
+        "angle": "Açı",
+        "materialId": "Malzeme ID"
+      },
+      "load": {
+        "title": "Yük ve Alan",
+        "crossSectionArea": "Kesit Alanı A",
+        "maxLoad": "Maksimum Yük F_max",
+        "stressMethod": "İzin Gerilme Yöntemi",
+        "min": "Minimum (En Güvenli)",
+        "avg": "Ortalama",
+        "tsaiHill": "Tsai-Hill Kriteri",
+        "tsaiWu": "Tsai-Wu Kriteri"
+      }
+    },
+    "actions": {
+      "calculate": "Hesaplamayı Başlat",
+      "reset": "Formu Sıfırla",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, kompozit malzemelerin mekanik özelliklerini ve performansını analiz eder. Farklı malzeme katmanlarının birleşiminden oluşan kompozit yapıların elastisite modülleri, mukavemet değerleri ve güvenlik faktörlerini hesaplar. Bu analiz, roket tasarımında malzeme seçimi ve yapısal optimizasyon için kritik bilgiler sağlar."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Kompozit analizi, malzeme ve katman özelliklerini kullanarak:",
+        "materials": "Malzeme Özellikleri: Her malzeme için elastisite modülleri (Ex, Ey, Gxy), Poisson oranı (νxy), yoğunluk ve mukavemet değerlerini dikkate alır",
+        "layers": "Katman Yapısı: Her katmanın kalınlığı, açısı ve kullanılan malzeme tipini analiz eder",
+        "load": "Yük ve Alan: Uygulanan yük ve kesit alanını hesaplamalara dahil eder",
+        "stress": "İzin Gerilme Yöntemleri: Minimum, ortalama, Tsai-Hill ve Tsai-Wu kriterlerini kullanarak güvenlik faktörlerini hesaplar",
+        "effective": "Etkin Özellikler: Kompozit yapının toplam elastisite modüllerini ve yoğunluğunu belirler",
+        "failure": "Kırılma Analizi: Farklı yük koşullarında kırılma yüklerini ve güvenlik faktörlerini hesaplar"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Hesaplama tamamlandığında şu sonuçları elde edersiniz:",
+        "summary": "Kompozit Özet: Toplam kalınlık, birim alan kütlesi ve ortalama yoğunluk",
+        "moduli": "Etkin Elastisite Modülleri: Kompozit yapının Ex, Ey, Gxy ve νxy değerleri",
+        "safety": "Güvenlik Faktörleri: Seçilen yönteme göre hesaplanan güvenlik faktörleri",
+        "failure": "Kırılma Analizi: Referans gerilme ve kırılma yükü değerleri",
+        "charts": "Görsel Grafikler: Kompozit özellikleri, yük-güvenlik faktörü ilişkisi ve katman dağılımı"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Malzemeleri Tanımlayın: Sol taraftaki form alanlarında malzeme özelliklerini belirtin",
+        "step2": "Katmanları Oluşturun: Her katmanın kalınlığını, açısını ve malzeme tipini seçin",
+        "step3": "Yük Koşullarını Belirleyin: Kesit alanı ve maksimum yük değerlerini girin",
+        "step4": "Hesaplamayı Başlatın: \"Hesaplamayı Başlat\" butonuna tıklayın",
+        "step5": "Sonuçları İnceleyin: Kompozit özelliklerini ve grafikleri analiz edin",
+        "step6": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Malzeme özelliklerini gerçek kompozit malzemelerin veri sayfalarından alın",
+        "tip2": "Katman açılarını yapısal gereksinimlere göre optimize edin (0°, ±45°, 90° kombinasyonları)",
+        "tip3": "Farklı izin gerilme yöntemlerini karşılaştırarak en güvenli sonucu seçin",
+        "tip4": "Güvenlik faktörünün 1.5'ten büyük olduğundan emin olun",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "<span class=\"accuracy-label\">Doğruluk Notu:</span> Bu sayfadaki hesaplamalar doğrulama testlerine göre yaklaşık <span class=\"accuracy-percentage\">%97.3</span> doğrulukla sonuç verir."
+    },
+    "results": {
+      "title": "Kompozit Özet",
+      "totalThickness": "Toplam Kalınlık",
+      "massPerArea": "Birim Alan Kütle",
+      "avgDensity": "Ortalama Yoğunluk",
+      "effectiveEx": "Etkin Ex",
+      "effectiveEy": "Etkin Ey",
+      "effectiveGxy": "Etkin Gxy",
+      "effectiveVxy": "Etkin νxy",
+      "allowableStress": "İzin Gerilme",
+      "safetyFactor": "Güvenlik Faktörü",
+      "referenceStress": "Referans Gerilme",
+      "failureLoad": "Kırılma Yükü",
+      "tsaiHillSF": "Tsai-Hill SF",
+      "tsaiWuSF": "Tsai-Wu SF"
+    },
+    "charts": {
+      "generalProperties": "Kompozit Genel Özellikleri",
+      "loadSafetyFactor": "Yük vs Güvenlik Faktörü",
+      "thicknessDistribution": "Katman Kalınlık Dağılımı",
+      "effectiveModuli": "Etkin Elastisite Modülleri"
+    },
+    "axis": {
+      "geometricProperties": "Geometrik Özellikler",
+      "elasticModuli": "Elastik Modüller (GPa)",
+      "stress": "Gerilme (MPa)",
+      "safetyFactor": "Güvenlik Faktörü",
+      "load": "Yük (N)",
+      "poissonRatio": "Poisson Oranı",
+      "thickness": "Kalınlık",
+      "massPerArea": "Birim Alan Kütle",
+      "density": "Yoğunluk",
+      "value": "Değer"
+    },
+    "pdf": {
+      "title": "Kompozit Malzeme Analiz Raporu",
+      "description": "Bu araç, roket yapımında kullanılan kompozit malzemelerin mekanik özelliklerini değerlendirir. Sonuçlar, mukavemet, ağırlık ve üretilebilirlik arasında denge kurarak malzeme seçimine yardımcı olur.",
+      "statsTitle": "Kompozit Özellikleri Özeti",
+      "chartsTitle": "Analiz Grafikleri",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "totalThickness": "Toplam Kalınlık",
+      "massPerArea": "Birim Alan Kütle",
+      "avgDensity": "Ortalama Yoğunluk",
+      "effectiveEx": "Etkin Ex",
+      "effectiveEy": "Etkin Ey",
+      "effectiveGxy": "Etkin Gxy",
+      "effectiveVxy": "Etkin νxy",
+      "safetyFactor": "Güvenlik Faktörü",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "landing-parachute-analysis": {
+    "subtitle": "İniş için gerekli boyutların ve hacmin hesaplanması. Girilen verilere dayalı optimum boyutlar ve hacimler sağlanır.",
+    "form": {
+      "title": "Paraşüt Parametreleri",
+      "basic": {
+        "title": "Temel Parametreler",
+        "mass": "Yük/Roket Kütlesi",
+        "dragCoeff": "Sürüklenme Katsayısı (-)",
+        "targetVelocity": "Hedef İniş Hızı",
+        "targetVelocityDesc": "Hedef hız yer seviyesindedir (tasarım irtifası). Yüksek irtifada biraz daha yüksek olabilir."
+      },
+      "altitude": {
+        "title": "İrtifa Parametreleri",
+        "openAltitude": "Paraşütün Açıldığı İrtifa",
+        "openAltitudeDesc": "Maksimum 11,000m (ISA model sınırı)",
+        "landingAltitude": "İniş Alanı Yüksekliği",
+        "landingAltitudeDesc": "Tasarım irtifası - maksimum 11,000m"
+      },
+      "rocket": {
+        "title": "Roket Parametreleri",
+        "innerDiameter": "Roket İç Çapı"
+      },
+      "pack": {
+        "title": "Paket Hacmi Parametreleri",
+        "packCoeff": "Paket Hacmi Katsayısı (k_emp)",
+        "packCoeffDesc": "Empirik bağıntı: V ≈ k_emp × A^1.2"
+      }
+    },
+    "actions": {
+      "calculate": "Hesapla",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, roket inişi için gerekli paraşüt boyutlarını ve özelliklerini hesaplar. Yük kütlesi, hedef iniş hızı ve irtifa parametrelerini kullanarak paraşütün planform alanını, eşdeğer çapını ve katlanmış boyutlarını belirler. Bu analiz, güvenli iniş için uygun paraşüt tasarımı yapılmasını sağlar."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Paraşüt analizi, fiziksel parametreleri kullanarak:",
+        "basic": "Temel Parametreler: Yük kütlesi, sürükleme katsayısı ve hedef iniş hızını dikkate alır",
+        "altitude": "İrtifa Parametreleri: Paraşütün açıldığı irtifa ve iniş alanı yüksekliğini analiz eder",
+        "rocket": "Roket Parametreleri: Roket iç çapını paket boyutları hesaplamasında kullanır",
+        "pack": "Paket Hacmi Parametreleri: Empirik katsayı ile katlanmış paraşüt hacmini hesaplar",
+        "isa": "ISA Atmosfer Modeli: Farklı irtifalardaki hava yoğunluğunu hesaplar",
+        "velocity": "Hız Hesaplamaları: Farklı irtifalarda paraşütün sağlayacağı iniş hızlarını belirler"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Hesaplama tamamlandığında şu sonuçları elde edersiniz:",
+        "properties": "Paraşüt Özellikleri: Planform alanı, eşdeğer çap ve tasarım irtifasındaki hava yoğunluğu",
+        "velocity": "İrtifaya Göre Hız: Yer seviyesi ve açılma irtifasındaki iniş hızları",
+        "dimensions": "Katlanmış Paraşüt Boyutları: Paket hacmi ve X, Y, Z boyutları",
+        "density": "Hava Yoğunlukları: Farklı irtifalardaki atmosferik yoğunluk değerleri"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Sol taraftaki form alanlarında roket ve paraşüt özelliklerini belirtin",
+        "step2": "İrtifa Değerlerini Belirleyin: Paraşütün açılacağı irtifa ve iniş alanı yüksekliğini girin",
+        "step3": "Hesaplamayı Başlatın: \"Hesapla\" butonuna tıklayın",
+        "step4": "Sonuçları İnceleyin: Paraşüt boyutlarını ve iniş hızlarını analiz edin",
+        "step5": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Hedef iniş hızını güvenli bir değer olarak seçin (genellikle 5-10 m/s arası)",
+        "tip2": "Sürükleme katsayısını paraşüt tipine göre ayarlayın (0.6-1.2 arası)",
+        "tip3": "Paraşütün açılma irtifasını yeterli güvenlik marjı ile belirleyin",
+        "tip4": "ISA model sınırlarını aşmamaya dikkat edin (maksimum 11,000m)",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      }
+    },
+    "results": {
+      "title": "Hesaplama Sonuçları",
+      "properties": {
+        "title": "Paraşüt Özellikleri",
+        "planformArea": "Planform Alanı:",
+        "equivalentDiameter": "Eşdeğer Çap:",
+        "designDensity": "Tasarım İrtifasındaki Hava Yoğunluğu:"
+      },
+      "velocity": {
+        "title": "İrtifaya Göre Hız",
+        "groundVelocity": "Yer Seviyesi Hızı:",
+        "openVelocity": "Açılma İrtifasındaki Hız:",
+        "groundDensity": "Yer Seviyesi Hava Yoğunluğu:",
+        "openDensity": "Açılma İrtifasındaki Hava Yoğunluğu:"
+      },
+      "dimensions": {
+        "title": "Katlanmış Paraşüt Boyutları",
+        "packVolume": "Paket Hacmi:",
+        "xDimension": "X Boyutu:",
+        "yDimension": "Y Boyutu:",
+        "zDimension": "Z Boyutu (Yükseklik):",
+        "zDimensionInfo": "Paket yüksekliği, roket çapına göre hesaplanır"
+      }
+    },
+    "pdf": {
+      "title": "Landing Parachute Analiz Raporu",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "description": "Bu PDF raporu, girilen verilerin programlanması ve kullanımını içerir. Hesaplamalardan elde edilen boyutlar, hacimler veya olasılık sonuçları raporda sunulur, analiz süreci ve sonuçlarının net görünürlüğü ve paylaşımı sağlanır.",
+      "parachuteTitle": "Paraşüt Özellikleri",
+      "velocityTitle": "İrtifaya Göre Hız",
+      "packTitle": "Katlanmış Paraşüt Boyutları",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "planformArea": "Planform Alanı",
+      "equivalentDiameter": "Eşdeğer Çap",
+      "airDensity": "Hava Yoğunluğu",
+      "groundVelocity": "Yer Hızı",
+      "openVelocity": "Açılma Hızı",
+      "groundDensity": "Yer Yoğunluğu",
+      "openDensity": "Açılma Yoğunluğu",
+      "packVolume": "Paket Hacmi",
+      "xDimension": "X Boyutu",
+      "yDimension": "Y Boyutu",
+      "zDimension": "Z Boyutu",
+      "parameter": "Parametre",
+      "value": "Değer",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    },
+    "error": {
+      "calculation": "Hesaplama sırasında bir hata oluştu."
+    }
+  },
+  "six-dof-analysis": {
+    "subtitle": "Altı serbestlik derecesi roket simülasyonu",
+    "form": {
+      "title": "6-DOF Analiz Parametreleri",
+      "rocket": {
+        "title": "Roket Parametreleri",
+        "referenceArea": "Referans Alanı",
+        "referenceAreaHelp": "Aerodinamik hesaplamalar için referans alanı",
+        "referenceLength": "Referans Uzunluğu",
+        "referenceLengthHelp": "Aerodinamik hesaplamalar için referans uzunluk",
+        "totalLength": "Toplam Uzunluk",
+        "totalLengthHelp": "Roketin toplam uzunluğu",
+        "initialMass": "Başlangıç Kütlesi",
+        "initialMassHelp": "Roketin başlangıç kütlesi"
+      },
+      "initial": {
+        "title": "Başlangıç Koşulları",
+        "positionX": "Başlangıç X Pozisyonu",
+        "positionXHelp": "Başlangıç X pozisyonu",
+        "positionY": "Başlangıç Y Pozisyonu",
+        "positionYHelp": "Başlangıç Y pozisyonu",
+        "positionZ": "Başlangıç Z Pozisyonu",
+        "positionZHelp": "Başlangıç Z pozisyonu (irtifa)",
+        "velocityX": "Başlangıç X Hızı",
+        "velocityXHelp": "Başlangıç X hızı",
+        "velocityY": "Başlangıç Y Hızı",
+        "velocityYHelp": "Başlangıç Y hızı",
+        "velocityZ": "Başlangıç Z Hızı",
+        "velocityZHelp": "Başlangıç Z hızı",
+        "quaternionW": "Başlangıç Quaternion W",
+        "quaternionWHelp": "Başlangıç quaternion W bileşeni",
+        "quaternionX": "Başlangıç Quaternion X",
+        "quaternionXHelp": "Başlangıç quaternion X bileşeni",
+        "quaternionY": "Başlangıç Quaternion Y",
+        "quaternionYHelp": "Başlangıç quaternion Y bileşeni",
+        "quaternionZ": "Başlangıç Quaternion Z",
+        "quaternionZHelp": "Başlangıç quaternion Z bileşeni",
+        "angularVelocityX": "Başlangıç X Açısal Hızı (rad/s)",
+        "angularVelocityXHelp": "Başlangıç X açısal hızı",
+        "angularVelocityY": "Başlangıç Y Açısal Hızı (rad/s)",
+        "angularVelocityYHelp": "Başlangıç Y açısal hızı",
+        "angularVelocityZ": "Başlangıç Z Açısal Hızı (rad/s)",
+        "angularVelocityZHelp": "Başlangıç Z açısal hızı"
+      },
+      "inertia": {
+        "title": "Atalet Matrisi",
+        "ixx": "Ixx (kg·m²)",
+        "ixxHelp": "X ekseni etrafında atalet momenti",
+        "iyy": "Iyy (kg·m²)",
+        "iyyHelp": "Y ekseni etrafında atalet momenti",
+        "izz": "Izz (kg·m²)",
+        "izzHelp": "Z ekseni etrafında atalet momenti"
+      },
+      "aero": {
+        "title": "Aerodinamik Katsayılar",
+        "clAlpha": "CL_alpha",
+        "clAlphaHelp": "Hücum açısına göre kaldırma katsayısı türevi",
+        "cd0": "CD0",
+        "cd0Help": "Sıfır kaldırma sürükleme katsayısı",
+        "k": "k",
+        "kHelp": "İndüklenmiş sürükleme faktörü",
+        "cmAlpha": "Cm_alpha",
+        "cmAlphaHelp": "Pitch moment katsayısı türevi",
+        "cmQ": "Cm_q",
+        "cmQHelp": "Pitch hızına göre pitch moment katsayısı türevi",
+        "cyBeta": "CY_beta",
+        "cyBetaHelp": "Yan kayma açısına göre yan kuvvet katsayısı türevi",
+        "cnR": "Cn_r",
+        "cnRHelp": "Yaw hızına göre yaw moment katsayısı türevi",
+        "cnBeta": "Cn_beta",
+        "cnBetaHelp": "Yan kayma açısına göre yaw moment katsayısı türevi",
+        "clP": "Cl_p",
+        "clPHelp": "Roll hızına göre roll moment katsayısı türevi",
+        "clDelta": "Cl_delta",
+        "clDeltaHelp": "Kontrol girişine göre roll moment katsayısı türevi"
+      },
+      "thrust": {
+        "title": "İtki Parametreleri",
+        "thrustTime1": "İtki Zamanı 1 (s)",
+        "thrustTime1Help": "Birinci itki zaman noktası",
+        "thrustTime2": "İtki Zamanı 2 (s)",
+        "thrustTime2Help": "İkinci itki zaman noktası",
+        "thrustTime3": "İtki Zamanı 3 (s)",
+        "thrustTime3Help": "Üçüncü itki zaman noktası",
+        "thrustTime4": "İtki Zamanı 4 (s)",
+        "thrustTime4Help": "Dördüncü itki zaman noktası",
+        "thrustTime5": "İtki Zamanı 5 (s)",
+        "thrustTime5Help": "Beşinci itki zaman noktası",
+        "thrustTime6": "İtki Zamanı 6 (s)",
+        "thrustTime6Help": "Altıncı itki zaman noktası",
+        "thrustForce1": "İtki Kuvveti 1 (N)",
+        "thrustForce1Help": "Birinci itki kuvveti değeri",
+        "thrustForce2": "İtki Kuvveti 2 (N)",
+        "thrustForce2Help": "İkinci itki kuvveti değeri",
+        "thrustForce3": "İtki Kuvveti 3 (N)",
+        "thrustForce3Help": "Üçüncü itki kuvveti değeri",
+        "thrustForce4": "İtki Kuvveti 4 (N)",
+        "thrustForce4Help": "Dördüncü itki kuvveti değeri",
+        "thrustForce5": "İtki Kuvveti 5 (N)",
+        "thrustForce5Help": "Beşinci itki kuvveti değeri",
+        "thrustForce6": "İtki Kuvveti 6 (N)",
+        "thrustForce6Help": "Altıncı itki kuvveti değeri",
+        "specificImpulse": "Özgül İtki (s)",
+        "specificImpulseHelp": "Motorun özgül itkisi"
+      },
+      "environment": {
+        "title": "Çevre",
+        "airDensity": "Hava Yoğunluğu (kg/m³)",
+        "airDensityHelp": "Deniz seviyesindeki hava yoğunluğu"
+      },
+      "simulation": {
+        "title": "Simülasyon Seçenekleri",
+        "startTime": "Başlangıç Zamanı (s)",
+        "startTimeHelp": "Simülasyon başlangıç zamanı",
+        "endTime": "Bitiş Zamanı (s)",
+        "endTimeHelp": "Simülasyon bitiş zamanı",
+        "windX": "Rüzgar X (m/s)",
+        "windXHelp": "X yönündeki rüzgar hızı",
+        "windY": "Rüzgar Y (m/s)",
+        "windYHelp": "Y yönündeki rüzgar hızı",
+        "windZ": "Rüzgar Z (m/s)",
+        "windZHelp": "Z yönündeki rüzgar hızı",
+        "useAtmosphere": "ISA Atmosfer Modelini Kullan",
+        "useAtmosphereHelp": "Uluslararası Standart Atmosfer modelini kullan"
+      },
+      "actions": {
+        "calculate": "6-DOF Hesapla",
+        "calculating": "Hesaplanıyor...",
+        "downloadPdf": "PDF İndir"
+      }
+    },
+    "results": {
+      "title": "6-DOF Analiz Sonuçları",
+      "maxAltitude": "Maksimum İrtifa",
+      "maxVelocity": "Maksimum Hız",
+      "maxAngularVelocity": "Maksimum Açısal Hız",
+      "position": "Pozisyon",
+      "velocity": "Hız",
+      "angularVelocity": "Açısal Hız",
+      "mass": "Kütle",
+      "altitude": "İrtifa",
+      "table": {
+        "time": "Zaman(s)",
+        "x": "X(m)",
+        "y": "Y(m)",
+        "z": "Z(m)",
+        "velocity": "V(m/s)",
+        "omegaX": "OmegaX(rad/s)",
+        "omegaY": "OmegaY(rad/s)",
+        "omegaZ": "OmegaZ(rad/s)",
+        "mass": "Kütle(kg)"
+      }
+    },
+    "charts": {
+      "title": "6-DOF Grafikleri",
+      "position": "Roket Pozisyonu",
+      "velocity": "Roket Hız Bileşenleri",
+      "angularVelocity": "Roket Açısal Hızı",
+      "mass": "Roket Kütlesi",
+      "altitude": "Roket İrtifası"
+    },
+    "loading": {
+      "title": "6-DOF Analizi Devam Ediyor",
+      "message": "Gelişmiş fizik modelleri ile 6-DOF simülasyonu çalıştırılıyor..."
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Altı serbestlik derecesi (6-DOF) roket simülasyonu, roketin üç boyutlu uzayda öteleme (X, Y, Z) ve dönme (roll, pitch, yaw) hareketlerinin tam dinamik analizini gerçekleştirir. Bu analiz, roketin gerçek uçuş davranışını matematiksel modellerle simüle eder."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Simülasyon, Newton-Euler denklemlerini kullanarak roketin 6 serbestlik derecesindeki hareketini hesaplar. Sistem şu bileşenleri içerir:",
+        "rocket": "Roket geometrisi (referans alanı, uzunluk) ve temel fiziksel özellikler (başlangıç kütlesi)",
+        "initial": "Başlangıç pozisyonu (X, Y, Z), hız bileşenleri, quaternion yönelimi ve açısal hız (ωx, ωy, ωz)",
+        "inertia": "Atalet matrisi bileşenleri (Ixx, Iyy, Izz) - roketin dönme direnci",
+        "aero": "Aerodinamik katsayılar (CL_alpha, CD0, k, Cm_alpha, CY_beta, Cn_r, vb.)",
+        "thrust": "6 noktalı itki profili (zaman-kuvvet çiftleri) ve özgül itki (Isp)",
+        "environment": "Hava yoğunluğu, rüzgar bileşenleri ve ISA atmosfer modeli seçeneği"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Simülasyon sonucunda aşağıdaki kapsamlı veriler elde edilir:",
+        "position": "Roketin üç boyutlu pozisyonu (X, Y, Z koordinatları) zaman içinde",
+        "velocity": "Öteleme hızı bileşenleri (Vx, Vy, Vz) ve toplam hız büyüklüğü",
+        "angularVelocity": "Açısal hız bileşenleri (ωx, ωy, ωz) - roll, pitch, yaw dönüşleri",
+        "mass": "Yakıt tüketimi nedeniyle zaman içinde değişen roket kütlesi",
+        "charts": "Pozisyon, hız, açısal hız, kütle ve irtifa grafikleri"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Roket geometrisi (referans alanı, uzunluk, kütle) ve başlangıç koşullarını (pozisyon, hız, quaternion, açısal hız) girin",
+        "step2": "Atalet matrisi bileşenlerini (Ixx, Iyy, Izz) ve aerodinamik katsayıları (CL_alpha, CD0, k, vb.) ayarlayın",
+        "step3": "6 noktalı itki profilini (zaman-kuvvet çiftleri) ve özgül itkiyi (Isp) tanımlayın",
+        "step4": "Çevre koşullarını (hava yoğunluğu, rüzgar) ayarlayın ve simülasyonu başlatın",
+        "step5": "Sonuç tablosunu ve grafikleri inceleyerek roket davranışını analiz edin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçekçi roket boyutları ve kütle değerleri kullanarak doğru sonuçlar elde edin",
+        "tip2": "Quaternion değerlerinin normalizasyonunu kontrol edin (w²+x²+y²+z²=1)",
+        "tip3": "Rüzgar bileşenlerini ve ISA atmosfer modelini kullanarak gerçekçi simülasyon yapın",
+        "tip4": "Roket kararlılığı için açısal hız limitlerini ve atalet momentlerini kontrol edin"
+      },
+      "note": "Bu analiz gelişmiş fizik modellerine dayalı teorik hesaplamalar sağlar. Kritik uygulamalar için detaylı CFD analizi ve deneysel doğrulama önerilir.",
+      "accuracy": {
+        "label": "Doğruluk:",
+        "text": "Sonuçlar",
+        "percentage": "%95+",
+        "suffix": "doğru fizik modelleri ve kanıtlanmış mühendislik hesaplamalarına dayanmaktadır."
+      }
+    },
+    "units": {
+      "meters": "m",
+      "metersSquared": "m²",
+      "metersPerSecond": "m/s",
+      "radiansPerSecond": "rad/s",
+      "kilograms": "kg",
+      "seconds": "s",
+      "newtons": "N",
+      "kilogramsPerCubicMeter": "kg/m³",
+      "kilogramMetersSquared": "kg·m²"
+    },
+    "pdfReport": {
+      "title": "6-DOF Analiz Raporu",
+      "description": "Model Roket Altı Serbestlik Derecesi Analizi",
+      "statsTitle": "Analiz İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "generatedOn": "Rapor Oluşturulma Tarihi",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametreler, Anlamları ve Kullanımları",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodunun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    },
+    "axis": {
+      "parameter": "Parametre",
+      "value": "Değer"
+    },
+    "pdf": {
+      "title": "6-DOF Analiz Sonuçları",
+      "tableTitle": "Zaman Adımı Sonuçları",
+      "maxAltitude": "Maksimum Yükseklik",
+      "maxVelocity": "Maksimum Hız",
+      "flightTime": "Uçuş Süresi",
+      "maxAngularVelocity": "Maksimum Açısal Hız",
+      "position": "Pozisyon",
+      "velocity": "Hız",
+      "angularVelocity": "Açısal Hız",
+      "mass": "Kütle",
+      "altitude": "Yükseklik",
+      "table": {
+        "time": "Zaman(s)",
+        "x": "X(m)",
+        "y": "Y(m)",
+        "z": "Z(m)",
+        "velocity": "V(m/s)",
+        "omegaX": "OmegaX(rad/s)",
+        "omegaY": "OmegaY(rad/s)",
+        "omegaZ": "OmegaZ(rad/s)",
+        "mass": "Kütle(kg)"
+      }
+    }
+  },
+  "monte": {
+    "title": "Monte Carlo Rocket Landing Area Analysis",
+    "subtitle": "Farklı olasılıklar kullanılarak simülasyonlarla iniş alanı dağılımı hesaplanır. Grafikler, roketin inebileceği olası iniş alanlarını gösterir.",
+    "form": {
+      "title": "Monte Carlo Parametreleri",
+      "sim": {
+        "title": "Simülasyon Parametreleri",
+        "N": "Simülasyon Sayısı"
+      },
+      "rocket": {
+        "title": "Roket Parametreleri",
+        "m": "Kütle",
+        "g": "Yerçekimi",
+        "rho": "Hava Yoğunluğu",
+        "Cd": "Sürükleme Katsayısı",
+        "A": "Kesit Alanı",
+        "burn_time": "Yanma Süresi (s)"
+      },
+      "angle": {
+        "title": "Açı Parametreleri",
+        "theta_mean": "Theta Ortalama (°)",
+        "theta_std": "Theta Standart Sapma (°)",
+        "phi_mean": "Phi Ortalama (°)",
+        "phi_std": "Phi Standart Sapma (°)"
+      },
+      "velocity": {
+        "title": "Hız Parametreleri",
+        "v0_mean": "Başlangıç Hızı Ortalama",
+        "v0_std": "Başlangıç Hızı Standart Sapma"
+      },
+      "wind": {
+        "title": "Rüzgar Parametreleri",
+        "mean_x": "X Rüzgar Ortalama",
+        "mean_y": "Y Rüzgar Ortalama",
+        "std_x": "X Rüzgar Standart Sapma",
+        "std_y": "Y Rüzgar Standart Sapma"
+      },
+      "thrust": {
+        "title": "İtki Parametreleri",
+        "mean": "İtki Ortalama",
+        "std": "İtki Standart Sapma"
+      },
+      "environmental": {
+        "title": "Çevresel Parametreler",
+        "altitude": "Rakım",
+        "altitudeDesc": "Fırlatma rakımı",
+        "temperature": "Sıcaklık (°C)",
+        "temperatureDesc": "Ortam sıcaklığı",
+        "humidity": "Nem (%)",
+        "humidityDesc": "Hava nem oranı",
+        "pressure": "Atmosfer Basıncı",
+        "pressureDesc": "Atmosferik basınç"
+      },
+      "advanced": {
+        "title": "Gelişmiş Hesaplama Seçenekleri",
+        "calculationMode": "Hesaplama Modu",
+        "calculationModeDesc": "Hesaplama doğruluğunu belirler",
+        "mode": {
+          "standard": "Standart",
+          "advanced": "Gelişmiş",
+          "experimental": "Deneysel"
+        },
+        "turbulenceModeling": "Türbülans Modelleme",
+        "turbulenceModelingDesc": "Türbülans etkilerinin modelleme seviyesi",
+        "turbulence": {
+          "simplified": "Basitleştirilmiş",
+          "enhanced": "Geliştirilmiş",
+          "experimental": "Deneysel"
+        },
+        "atmosphericEffects": "Atmosferik Etkiler",
+        "atmosphericEffectsDesc": "Atmosferik koşulların etkilerini dahil et",
+        "viscousEffects": "Viskoz Etkiler",
+        "viscousEffectsDesc": "Viskoz sürtünme etkilerini dahil et",
+        "compressibilityEffects": "Sıkışabilirlik Etkileri",
+        "compressibilityEffectsDesc": "Yüksek hızlarda sıkışabilirlik etkilerini dahil et"
+      },
+      "parachute": {
+        "title": "Paraşüt Parametreleri",
+        "useParachute": "Paraşüt Kullan",
+        "useParachuteDesc": "Paraşüt ile iniş yapılmasını etkinleştir",
+        "deploymentAltitude": "Açılma Rakımı",
+        "deploymentAltitudeDesc": "Paraşütün açılacağı rakım",
+        "diameter": "Paraşüt Çapı",
+        "diameterDesc": "Paraşütün çapı",
+        "cd": "Paraşüt Sürükleme Katsayısı",
+        "cdDesc": "Paraşütün sürükleme katsayısı (genelde 1.0-1.4)",
+        "deploymentDelay": "Açılma Gecikmesi (s)",
+        "deploymentDelayDesc": "Paraşüt açılma gecikmesi",
+        "failureRate": "Arıza Oranı",
+        "failureRateDesc": "Paraşüt arıza olasılığı (0-0.5)"
+      },
+      "safety": {
+        "title": "Güvenlik Analizi",
+        "targetRadius": "Hedef Yarıçapı",
+        "targetRadiusDesc": "Güvenli iniş alanı yarıçapı",
+        "safetyMargin": "Güvenlik Marjı (%)",
+        "safetyMarginDesc": "Ek güvenlik marjı",
+        "riskTolerance": "Risk Toleransı (%)",
+        "riskToleranceDesc": "Kabul edilebilir risk seviyesi"
+      }
+    },
+    "actions": {
+      "simulate": "Monte Carlo Simülasyonu Başlat",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, Monte Carlo simülasyonu kullanarak roketinizin iniş alanını analiz eder. Farklı olasılık dağılımları ile binlerce simülasyon çalıştırarak roketinizin nereye inebileceğini tahmin eder ve güvenli iniş alanlarını belirler."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Monte Carlo simülasyonu, roketinizin fiziksel özelliklerini ve belirsizlikleri kullanarak:",
+        "sim": "Çalıştırılacak simülasyon sayısını belirler",
+        "rocket": "Kütle, yerçekimi, hava yoğunluğu ve aerodinamik özellikleri",
+        "angle": "Fırlatma açısındaki belirsizlikler (theta ve phi)",
+        "velocity": "Başlangıç hızındaki değişkenlikler",
+        "wind": "X ve Y yönündeki rüzgar etkileri",
+        "thrust": "Motor performansındaki değişkenlikler"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Simülasyon tamamlandığında şu sonuçları elde edersiniz:",
+        "map": "İniş Noktaları Haritası: Tüm simülasyonların iniş noktalarının görsel dağılımı",
+        "stats": "İstatistiksel Analiz: X ve Y koordinatlarının ortalama ve standart sapma değerleri",
+        "ranges": "Dağılım Aralıkları: İniş noktalarının minimum ve maksimum değerleri",
+        "heatmap": "Isı Haritası: İniş yoğunluğunun görsel gösterimi",
+        "safety": "Güvenlik Analizi: Güvenli iniş alanlarının belirlenmesi"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Parametreleri Girin: Sol taraftaki form alanlarında simülasyon parametrelerini belirtin",
+        "step2": "Simülasyonu Başlatın: \"Monte Carlo Simülasyonu Başlat\" butonuna tıklayın",
+        "step3": "Sonuçları İnceleyin: İniş noktaları haritasını ve istatistikleri analiz edin",
+        "step4": "PDF İndirin: İsterseniz raporu PDF formatında indirin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Simülasyon sayısını 1000-5000 arasında tutun - daha fazla simülasyon daha doğru sonuç verir",
+        "tip2": "Standart sapma değerlerini gerçekçi tutun - çok yüksek değerler aşırı dağılım yaratır",
+        "tip3": "Rüzgar parametrelerini gerçek hava koşullarına göre ayarlayın",
+        "tip4": "İniş alanı analizini güvenlik planlaması için kullanın",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "<span class=\"accuracy-label\">Doğruluk Notu:</span> Bu sayfadaki hesaplamalar doğrulama testlerine göre yaklaşık <span class=\"accuracy-percentage\">%89.1</span> doğrulukla sonuç verir."
+    },
+    "results": {
+      "title": "Simülasyon İstatistikleri",
+      "tableTitle": "İniş Noktaları Örneği",
+      "total": "Toplam Simülasyon",
+      "xMean": "X Ortalama",
+      "yMean": "Y Ortalama",
+      "xStd": "X Standart Sapma",
+      "yStd": "Y Standart Sapma",
+      "xRange": "X Aralığı",
+      "yRange": "Y Aralığı",
+      "velocityMean": "Hız Ortalama",
+      "angleMean": "Açı Ortalama",
+      "table": {
+        "x": "X (m)",
+        "y": "Y (m)",
+        "velocity": "Hız (m/s)",
+        "angle": "Açı (°)"
+      }
+    },
+    "metrics": {
+      "title": "Analiz Metrikleri",
+      "accuracy": "Doğruluk",
+      "precision": "Hassasiyet",
+      "reliability": "Güvenilirlik",
+      "successRate": "Başarı Oranı",
+      "riskLevel": "Risk Seviyesi",
+      "calculationMode": "Hesaplama Modu"
+    },
+    "safety": {
+      "title": "Güvenlik Analizi",
+      "description": "Bu analiz, roketinizin güvenli bir şekilde inebileceği alanları gösterir. Farklı güven seviyelerinde iniş olasılıklarını görüntüleyebilirsiniz.",
+      "confidence": "Güven Aralığı",
+      "radius": "Yarıçap",
+      "area": "Alan",
+      "probability": "İniş Olasılığı",
+      "zone": {
+        "50": "Çok Güvenli Bölge (%50)",
+        "68": "Güvenli Bölge (%68)",
+        "95": "Orta Risk Bölgesi (%95)",
+        "99": "Yüksek Risk Bölgesi (%99)"
+      },
+      "zoneDescription": {
+        "50": "Roketinizin %50 olasılıkla ineceği alan",
+        "68": "Roketinizin %68 olasılıkla ineceği alan",
+        "95": "Roketinizin %95 olasılıkla ineceği alan",
+        "99": "Roketinizin %99 olasılıkla ineceği alan"
+      }
+    },
+    "tooltip": {
+      "title": "İniş Noktası Detayları",
+      "position": "Konum",
+      "velocity": "İniş Hızı",
+      "angle": "İniş Açısı",
+      "confidence": "Güvenilirlik"
+    },
+    "chart": {
+      "title": "Monte Carlo İniş Noktaları ve Dağılım Isı Haritası"
+    },
+    "axis": {
+      "x": "X (m)",
+      "y": "Y (m)"
+    },
+    "datasets": {
+      "landingPoints": "İniş Noktaları",
+      "highConfidence": "Yüksek Güvenilirlik (≥90%)",
+      "mediumConfidence": "Orta Güvenilirlik (80-90%)",
+      "lowConfidence": "Düşük Güvenilirlik (<80%)"
+    },
+    "pdf": {
+      "title": "Monte Carlo İniş Analizi Raporu",
+      "description": "Bu analiz, roketin iniş dağılım alanını tahmin etmek için Monte Carlo simülasyonlarını uygular. Olasılıksal sonuçlar, güvenli geri kazanım bölgelerini tanımlamaya ve operasyonel riskleri değerlendirmeye yardımcı olur.",
+      "statsTitle": "Simülasyon İstatistikleri",
+      "chartsTitle": "Analiz Grafikleri",
+      "chartTitle": "Monte Carlo İniş Noktaları Dağılımı",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    },
+    "stats": {
+      "total": "Toplam Simülasyon",
+      "xMean": "X Ortalama",
+      "yMean": "Y Ortalama",
+      "xStd": "X Standart Sapma",
+      "yStd": "Y Standart Sapma",
+      "xRange": "X Aralığı",
+      "yRange": "Y Aralığı",
+      "velocityMean": "Hız Ortalama",
+      "angleMean": "Açı Ortalama"
+    }
+  },
+  "monte-carlo-landing": {
+    "pdf": {
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "safety": {
+    "pdf": {
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametrelerin Anlamları ve Hesaplamalarda Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalarda kullanımı",
+        "codeLogic": "Kod Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "safety-factor-analysis": {
+    "title": "Safety Factor Analysis",
+    "subtitle": "Roket gövdesinin güvenlik faktörü analizi. Malzeme özellikleri, geometri ve yükleme koşulları kullanılarak roketin güvenliğini değerlendirin.",
+    "form": {
+      "title": "Güvenlik Faktörü Parametreleri",
+      "material": {
+        "title": "Malzeme Seçimi",
+        "select": "Malzeme Seçin",
+        "materialChoiceHelp": "Malzeme seçin veya özel özellikler girin",
+        "custom": "Özel Malzeme",
+        "customTitle": "Özel Malzeme Özellikleri",
+        "youngModulus": "Young Modülü (GPa)",
+        "poissonRatio": "Poisson Oranı",
+        "yieldStrength": "Akma Gerilmesi (MPa)",
+        "density": "Yoğunluk (kg/m³)"
+      },
+      "geometry": {
+        "title": "Roket Geometrisi",
+        "outerRadius": "Dış Yarıçap",
+        "thickness": "Kabuk Kalınlığı",
+        "length": "Gövde Uzunluğu"
+      },
+      "loading": {
+        "title": "Yükleme Parametreleri",
+        "maxThrust": "Maksimum İtki",
+        "maxDrag": "Maksimum Sürükleme",
+        "maxDynamicPressure": "Maksimum Dinamik Basınç",
+        "targetSafetyFactor": "Hedef Güvenlik Katsayısı"
+      }
+    },
+    "actions": {
+      "calculate": "Analizi Başlat",
+      "calculating": "Hesaplanıyor",
+      "downloadPdf": "PDF İndir"
+    },
+    "info": {
+      "purpose": {
+        "title": "Sayfanın Amacı",
+        "text": "Bu sayfa, roket gövdesinin yapısal güvenliğini analiz ederek güvenlik faktörünü hesaplar. Malzeme özellikleri, geometri ve yükleme koşulları kullanılarak roketin en zorlu uçuş koşullarında güvenli olup olmadığını belirler."
+      },
+      "how": {
+        "title": "Nasıl Çalışır?",
+        "text": "Analiz, roketinizin fiziksel özelliklerini kullanarak:",
+        "material": "Malzeme özelliklerini ve akma gerilmesini değerlendirir",
+        "geometry": "Roket geometrisini ve kesit özelliklerini hesaplar",
+        "loading": "İtki, sürükleme ve dinamik basınç yüklerini analiz eder"
+      },
+      "outputs": {
+        "title": "Çıktılar",
+        "text": "Analiz tamamlandığında şu sonuçları elde edersiniz:",
+        "axialForce": "Eksenel kuvvet hesaplaması (İtki - Sürükleme)",
+        "bendingMoment": "Eğilme momenti hesaplaması (Dinamik basınç etkisi)",
+        "axialStress": "Eksenel gerilme analizi",
+        "bendingStress": "Eğilme gerilmesi hesaplaması",
+        "combinedStress": "Kombine gerilme değerlendirmesi",
+        "safetyFactor": "Güvenlik faktörü sonucu ve güvenlik durumu"
+      },
+      "howto": {
+        "title": "Nasıl Kullanılır?",
+        "step1": "Malzeme Seçin: Önceden tanımlı malzemelerden birini seçin veya özel malzeme özellikleri girin",
+        "step2": "Geometri Girin: Roket gövdesinin boyutlarını belirtin",
+        "step3": "Yükleme Parametreleri: İtki, sürükleme ve dinamik basınç değerlerini girin",
+        "step4": "Analizi Başlatın: \"Analizi Başlat\" butonuna tıklayın ve sonuçları inceleyin"
+      },
+      "tips": {
+        "title": "Öneriler",
+        "tip1": "Gerçekçi değerler kullanın - çok yüksek yükleme değerleri fiziksel olmayan sonuçlar verebilir",
+        "tip2": "Hedef güvenlik katsayısını 2.0 civarında tutun - bu tipik mühendislik uygulamaları için uygun",
+        "tip3": "Farklı malzemelerle denemeler yaparak tasarımınızı optimize edin",
+        "tip4": "Güvenlik faktörü 1.0'ın altındaysa tasarımı gözden geçirin",
+        "tip5": "Sonuçları kaydetmek için PDF raporunu indirin"
+      },
+      "note": "<span class=\"accuracy-label\">Doğruluk Notu:</span> Bu sayfadaki hesaplamalar mühendislik standartlarına göre yapılmaktadır."
+    },
+    "results": {
+      "title": "Analiz Sonuçları",
+      "axialForce": "Eksenel Kuvvet",
+      "bendingMoment": "Eğilme Momenti",
+      "axialStress": "Eksenel Gerilme",
+      "bendingStress": "Eğilme Gerilmesi",
+      "combinedStress": "Kombine Gerilme",
+      "combinedStressDesc": "Eksenel ve eğilme gerilmelerinin toplamı",
+      "safetyFactor": "Güvenlik Faktörü",
+      "safetyFactorDesc": "Malzeme akma gerilmesi / Maksimum gerilme"
+    },
+    "status": {
+      "safe": "GÜVENLİ",
+      "unsafe": "RİSKLİ",
+      "safeDescription": "Roket, en zorlu uçuş koşullarında hedeflenen güvenlik katsayısını karşılamaktadır.",
+      "unsafeDescription": "Roket, en zorlu uçuş koşullarında yetersiz. Tasarım veya malzeme değiştirilmelidir."
+    },
+    "summary": {
+      "material": {
+        "title": "Malzeme Özeti",
+        "name": "Malzeme",
+        "yieldStrength": "Akma Gerilmesi"
+      },
+      "geometry": {
+        "title": "Geometri Özeti",
+        "outerRadius": "Dış Yarıçap",
+        "thickness": "Kalınlık",
+        "length": "Uzunluk",
+        "innerRadius": "İç Yarıçap",
+        "crossSectionArea": "Kesit Alanı",
+        "momentOfInertia": "Atalet Momenti"
+      },
+      "loading": {
+        "title": "Yükleme Özeti",
+        "maxThrust": "Maksimum İtki",
+        "maxDrag": "Maksimum Sürükleme",
+        "maxDynamicPressure": "Maksimum Dinamik Basınç",
+        "targetSafetyFactor": "Hedef Güvenlik Katsayısı"
+      }
+    },
+    "pdf": {
+      "title": "Güvenlik Faktörü Raporu",
+      "description": "Bu rapor, roket gövdesi için gerçekleştirilen güvenlik faktörü analizi ve hesaplamalarından elde edilen verileri içerir. Rapor, roketin yapısal güvenliğini ve güvenlik faktörünü görsel ve sayısal olarak sunmak amacıyla hazırlanmıştır.",
+      "resultsTitle": "Analiz Sonuçları",
+      "chartsTitle": "Analiz Grafikleri",
+      "summaryTitle": "Parametre Özeti",
+      "generatedOn": "Rapor oluşturma tarihi:",
+      "stressAnalysis": "Gerilme Analizi",
+      "safetyFactorComparison": "Güvenlik Faktörü Karşılaştırması",
+      "stressValue": "Gerilme (MPa)",
+      "stressType": "Gerilme Türü",
+      "documentation": {
+        "title": "Dokümantasyon",
+        "parameters": "Parametre Anlamı ve Kullanımı",
+        "parametersDesc": "Parametrelerin detaylı açıklaması ve hesaplamalardaki kullanımı",
+        "codeLogic": "Kodun Çalışma Mantığı",
+        "codeLogicDesc": "Algoritma ve kod yapısının teknik detayları"
+      }
+    }
+  },
+  "navbar": {
+    "analysisMenu": "Analizler",
+    "menuSetup": "Kurulum",
+    "menuFlight": "Uçuş",
+    "menuAero": "Aerodinamik",
+    "menuStructure": "Yapı",
+    "trajectoryAnalysis": "Yörünge Analizi",
+    "trajectory2dSimulation": "2B Simülasyon",
+    "partWeights": "Parça Ağırlıkları",
+    "cdAnalysis": "Cd Analizi",
+    "launchConditions": "Fırlatma Koşulları",
+    "stabilityAnalysis": "Kararlılık Analizi",
+    "bucklingAnalysis": "Burkulma Analizi",
+    "bucklingSimulation": "Burkulma Simülasyonu"
+  },
+  "designStudio": {
+    "rocketComponents": "Roket Bileşenleri",
+    "noseCone": "Burun Konisi",
+    "bodyComponents": "Gövde Bileşenleri",
+    "internalComponents": "İç Bileşenler",
+    "fins": "Kanatlar (Fins)",
+    "engine": "Motor",
+    "configure": "Yapılandır",
+    "configured": "Yapılandırıldı",
+    "reset": "Sıfırla",
+    "import": "İçe Aktar",
+    "export": "Dışa Aktar",
+    "designReport": "Tasarım Raporu",
+    "analysisReport": "Analiz Raporu",
+    "userManual": "Kullanma Kılavuzu",
+    "scaleX": "X (cm)",
+    "scaleY": "Y (cm)",
+    "componentTree": "Bileşen Ağacı",
+    "paste": "Yapıştır",
+    "treeDragSort": "Sürükleyerek sırala",
+    "rename": "Yeniden adlandır",
+    "deleteComponent": "Bileşeni Sil",
+    "menuCopyPasteEdit": "Kopyala / Yapıştır / Düzenle",
+    "copy": "Kopyala",
+    "renameAction": "Adlandır",
+    "edit": "Düzenle",
+    "finSetNumbered": "Kanat Seti {{n}}",
+    "noseConeDefault": "Burun Konisi",
+    "bodyTube": "Gövde Tüpü",
+    "transition": "Geçiş",
+    "engineDefault": "Motor",
+    "bodyTubeNumbered": "Gövde Tüpü #{{n}}",
+    "transitionNumbered": "Geçiş #{{n}}",
+    "motorCustomDefinition": "Özel motor (özel tanım)",
+    "motorManualNone": "Manuel / seçilmedi",
+    "internal": {
+      "innerTube": "İç Tüp",
+      "bulkhead": "Bölme",
+      "engineBlock": "Motor Bloğu",
+      "parachute": "Paraşüt",
+      "shockCord": "Şok Kordonu",
+      "massComponent": "Kütle Bileşeni",
+      "avionicsPart": "Aviyonik Parça",
+      "unknown": "Bilinmeyen bileşen"
+    },
+    "noseShape": {
+      "conical": "Konik",
+      "ogive": "Ogive",
+      "parabolic": "Parabolik",
+      "haack": "Haack",
+      "elliptical": "Eliptik"
+    },
+    "canvasBodyGuide": "Roket Gövdesi",
+    "stability": {
+      "cp": "CP",
+      "cg": "CG",
+      "staticMargin": "Statik Marj",
+      "caliber": "Kalibre"
+    },
+    "rocketTotalsTitle": "Roketin Toplam Özellikleri",
+    "trajectory2d": "2-B Simülasyon",
+    "trajectorySummaryAria": "Yörünge özeti",
+    "bucklingSimulationModal": {
+      "subtitle": "Çiziminizden hesaplanan eksenel tasarım yükü için burkulma görselleştirmesi (kütle, motor, geometri ve fırlatma koşulları). Yük manuel değiştirilemez.",
+      "missingBody": "Burkulma simülasyonu için en az bir gövde tüpü ekleyin ve motoru tanımlayın.",
+      "designLoad": "Tasarım eksenel yükü",
+      "thickness": "Kabuk kalınlığı",
+      "bucklingDeformation": "Burkulma deformasyonu",
+      "legendDescription": "Silindir rengi, tasarım yükünün kritik burkulma yüküne oranını gösterir. Tasarım yükü Pcr'yi aştığında deformasyon Euler burkulma şeklini izler."
+    },
+    "bucklingModal": {
+      "summaryAria": "Burkulma analizi özeti",
+      "chartsSectionAria": "Burkulma analizi grafikleri",
+      "missingBody": "Burkulma analizi için en az bir gövde tüpü ekleyin.",
+      "paramsSection": "Analiz parametreleri",
+      "sectionParams": "Kullanılan parametreler",
+      "safetyFactor": "Güvenlik katsayısı (FS)",
+      "kdf": "Knockdown faktörü (KDF)",
+      "dlf": "Dinamik yük faktörü (DLF)",
+      "sectionMaterial": "Malzeme",
+      "sectionGeometry": "Geometri",
+      "sectionAero": "Aerodinamik",
+      "sectionLoads": "Yükler",
+      "sectionBuckling": "Burkulma sonuçları",
+      "sectionStress": "Gerilme sonuçları",
+      "sectionDeformation": "Deformasyon",
+      "sectionMass": "Kütle",
+      "sectionEfficiency": "Yapısal verimlilik",
+      "sectionStatus": "Yapısal durum",
+      "material": "Seçilen malzeme",
+      "youngModulus": "Young modülü",
+      "yieldStrength": "Akma dayanımı",
+      "density": "Yoğunluk",
+      "radius": "Yarıçap",
+      "length": "Uzunluk",
+      "thickness": "Kabuk kalınlığı",
+      "trRatio": "t/r oranı",
+      "mach": "Mach sayısı",
+      "velocity": "Hız",
+      "dynamicPressure": "Dinamik basınç q",
+      "axialDesignLoad": "Eksenel tasarım yükü",
+      "windForce": "Rüzgar kuvveti",
+      "bendingMoment": "Eğilme momenti",
+      "shellBucklingLoad": "Kabuk burkulma yükü",
+      "eulerBucklingLoad": "Euler burkulma yükü",
+      "shellMargin": "Kabuk marjı",
+      "eulerMargin": "Euler marjı",
+      "axialStress": "Eksenel gerilme",
+      "bendingStress": "Eğilme gerilmesi",
+      "combinedStress": "Birleşik gerilme",
+      "yieldMargin": "Akma marjı",
+      "axialShortening": "Eksenel kısalma",
+      "shellMass": "Tahmini kabuk kütlesi",
+      "efficiencyIndex": "Verimlilik indeksi",
+      "warnThinShell": "UYARI: İnce kabuk varsayımı geçersiz olabilir.",
+      "failShell": "BAŞARISIZ: Kabuk burkulması riski.",
+      "failEuler": "BAŞARISIZ: Global Euler burkulması riski.",
+      "failYield": "BAŞARISIZ: Malzeme akma riski.",
+      "success": "BAŞARILI: Roket yapısı ön boyutlandırma analizini geçti.",
+      "notSafe": "YAPI GÜVENLİ DEĞİL. Yeniden tasarım gerekli.",
+      "chartBucklingLoads": "Kritik yük – kabuk kalınlığı",
+      "chartMassThickness": "Kabuk kütlesi – kalınlık",
+      "chartSafetyMap": "Yapısal güvenlik haritası",
+      "axisThickness": "Kabuk kalınlığı (mm)",
+      "axisCriticalLoad": "Kritik yük (N)",
+      "axisShellMass": "Kabuk kütlesi (kg)",
+      "axisSafeRegion": "Güvenli bölge",
+      "legendShell": "Kabuk burkulması",
+      "legendEuler": "Euler burkulması",
+      "legendDesignLoad": "Tasarım yükü",
+      "legendMass": "Kabuk kütlesi",
+      "legendSafeRegion": "Güvenli bölge"
+    },
+    "trajectoryModal": {
+      "railExitVelocity": "Ray çıkış hızı",
+      "maxMach": "Maksimum Mach",
+      "apogee": "Apogee",
+      "maxVelocity": "Maksimum hız",
+      "missingMotor": "Motor verisi veya parametreler eksik. Lütfen motoru ve roket parametrelerini ayarlayın.",
+      "calcError": "Hesaplama sırasında hata oluştu. Lütfen motor ve roket parametrelerini kontrol edin.",
+      "chartAltitudeTime": "Yükseklik – zaman",
+      "chartVelocityTime": "Hız – zaman",
+      "chartsSectionAria": "Yükseklik ve hızın zamana göre grafikleri",
+      "axisTime": "Zaman (s)",
+      "axisAltitude": "Yükseklik",
+      "axisVelocity": "Hız"
+    },
+    "importMessages": {
+      "loadSuccess": "Roket tasarımı başarıyla yüklendi!",
+      "loadError": "Dosya yüklenirken bir hata oluştu. Lütfen geçerli bir JSON dosyası seçin.",
+      "readError": "Dosya okunurken bir hata oluştu.",
+      "invalidFormat": "Geçersiz dosya formatı. Lütfen dışa aktarılmış bir JSON dosyası seçin."
+    },
+    "appDialog": {
+      "alertTitleInfo": "Bilgi",
+      "alertTitleSuccess": "Başarılı",
+      "alertTitleError": "Hata",
+      "alertTitleWarning": "Uyarı",
+      "confirmTitle": "Onay",
+      "ok": "Tamam",
+      "cancel": "İptal",
+      "deleteConfirmAction": "Evet, Sil",
+      "closeAria": "Kapat",
+      "deleteComponentConfirm": "\"{{name}}\" bileşenini silmek istediğinizden emin misiniz?"
+    },
+    "weightSummary": {
+      "empty": "Henüz parça eklenmemiş.",
+      "finsOneType": "Kanatçıklar ({{count}} adet)",
+      "finSetNumbered": "Kanatçık seti {{n}} ({{count}} adet)"
+    },
+    "labels": {
+      "length": "Uzunluk",
+      "diameter": "Çap",
+      "wallThickness": "Duvar Kalınlığı",
+      "tipRadius": "Uç Yarıçapı",
+      "shoulderLength": "Omuzluk Uzunluğu",
+      "shoulderDiameter": "Omuzluk Çapı",
+      "shoulderThickness": "Omuzluk Kalınlığı",
+      "fromDiameter": "Başlangıç Çapı",
+      "toDiameter": "Bitiş Çapı",
+      "outerDiameter": "Dış Çap",
+      "shellThickness": "Et Kalınlığı",
+      "horizontalPosition": "Yatay Konum",
+      "thickness": "Kalınlık",
+      "innerDiameter": "İç Çap",
+      "rootChord": "Kök kord",
+      "tipChord": "Uç kord",
+      "finHeight": "Yükseklik (Yarı Açıklık)",
+      "sweepLength": "Gerilme Uzunluğu",
+      "density": "Yoğunluk",
+      "packedDiameter": "Katlanmış Çap",
+      "packedLength": "Katlanmış Uzunluk",
+      "mass": "Kütle",
+      "lengthOrThickness": "Uzunluk/Kalınlık",
+      "width": "Genişlik",
+      "height": "Yükseklik",
+      "positionFromRear": "Konum (Arkadan Uzaklık)",
+      "motorCenterOffsetNose": "Motor merkezi kayması (buruna)",
+      "totalWeight": "Toplam Ağırlık",
+      "launchAltitude": "Fırlatma İrtifası",
+      "avgWindSpeed": "Ortalama Rüzgar Hızı",
+      "windStdDev": "Rüzgar Std Sapma",
+      "railLength": "Rampa Uzunluğu",
+      "latitudeDeg": "Enlem (°N)",
+      "turbIntensityPct": "Türbülans yoğunluğu (%)",
+      "windDirectionMeteorological": "Rüzgar yönü (°, meteorolojik)",
+      "railAngleFromVertical": "Rampa açısı (dikeyden, °)",
+      "sweepAngle": "Gerilme açısı (°)",
+      "canopyDeployedDiameter": "Kanopi çapı (açılmış)",
+      "numberOfShroudLines": "İp sayısı",
+      "shroudLineLength": "İp uzunluğu",
+      "dragCoefficient": "Sürüklenme katsayısı"
+    },
+    "parachuteCanopyMaterials": {
+      "cellophane": "Selofan",
+      "mylar": "Mylar",
+      "ripstopNylon": "Ripstop naylon",
+      "silk": "İpek",
+      "paper": "Kağıt"
+    },
+    "parachuteShroudMaterials": {
+      "braidedNylon": "Örgülü naylon",
+      "elasticCord": "Elastik ip",
+      "elasticRubberBand": "Elastik lastik bant",
+      "kevlar12Strand": "Kevlar 12-strand",
+      "kevlar138": "Kevlar iplik 138",
+      "kevlar207": "Kevlar iplik 207",
+      "kevlar346": "Kevlar iplik 346",
+      "kevlar415": "Kevlar iplik 415"
+    },
+    "launchConditionsModal": {
+      "environmentSection": "Fırlatma ortamı",
+      "save": "Kaydet"
+    },
+    "modalCommon": {
+      "save": "Kaydet",
+      "cancel": "İptal",
+      "close": "Kapat",
+      "select": "Seç",
+      "dimensions": "Boyutlar",
+      "material": "Malzeme",
+      "materialAndSurface": "Malzeme ve Yüzey",
+      "properties": "Özellikler",
+      "propertiesAndNotes": "Özellikler ve Notlar",
+      "position": "Konum",
+      "notes": "Notlar",
+      "visualization": "Görselleştirme",
+      "color": "Renk",
+      "shapeAndType": "Şekil ve Tip",
+      "shape": "Şekil",
+      "finish": "Yüzey İşlemi",
+      "weight": "Ağırlık",
+      "volume": "Hacim",
+      "density": "Yoğunluk",
+      "attachedBody": "Bağlı Gövde",
+      "horizontalPositionCm": "Yatay Konum (cm)",
+      "shoulderSection": "Omuzluk (Shoulder)",
+      "shoulderAdd": "Omuzluk Ekle",
+      "shoulderLength": "Omuzluk Uzunluğu (cm)",
+      "shoulderDiameter": "Omuzluk Çapı (cm)",
+      "shoulderThickness": "Omuzluk Kalınlığı (mm)",
+      "advanced": "Gelişmiş",
+      "advancedOptions": "Gelişmiş Seçenekler",
+      "aerodynamicOptimization": "Aerodinamik Optimizasyon",
+      "internalStructure": "İç Yapı",
+      "internalHollow": "Boş",
+      "internalSolid": "Katı",
+      "dragEstimate": "Tahmini Sürtünme Katsayısı (CD Çarpanı)",
+      "colorHelp": "Hex kodu girin veya renk seçiciyi kullanın.",
+      "useDefault": "Varsayılanı kullan",
+      "placeholderProduction": "Örn: üretim veya montaj notları",
+      "notesDetailedPlaceholder": "Örn: üretim veya montaj sırasında dikkat edilmesi gerekenler",
+      "lengthStepGroupAria": "Uzunluk adım",
+      "lengthIncTitle": "1 birim artır",
+      "lengthIncAria": "Bir birim artır",
+      "lengthDecTitle": "1 birim azalt",
+      "lengthDecAria": "Bir birim azalt",
+      "noseConeTitle": "Burun Konisi Yapılandırması",
+      "tabDimensionsShape": "Boyutlar - Şekil",
+      "tabMaterialSurface": "Malzeme ve Yüzey",
+      "tabShoulder": "Omuzluk",
+      "tabPropertiesNotes": "Özellikler ve Notlar",
+      "noseNotesLabel": "Burun konisi notları:",
+      "bodyAddTitle": "Gövde Bileşeni Ekle",
+      "bodyAddSection": "Bileşen Ekle",
+      "addBodyTube": "Gövde Ekle",
+      "addTransition": "Geçiş Ekle",
+      "bodyTubeTitle": "Gövde Tüpü Yapılandırması",
+      "bodyTubeNotesLabel": "Gövde tüpü notları:",
+      "transitionTitle": "Geçiş Yapılandırması",
+      "transitionNotesLabel": "Geçiş notları:",
+      "internalAddTitle": "İç Bileşen Ekle",
+      "internalAddSection": "İç Bileşen Ekle",
+      "addInnerTube": "İç Tüp Ekle",
+      "addBulkhead": "Bölme Ekle",
+      "addEngineBlock": "Motor Bloğu Ekle",
+      "addParachute": "Paraşüt Ekle",
+      "addShockCord": "Şok Kordonu Ekle",
+      "addMassComponent": "Kütle Bileşeni Ekle",
+      "addAvionicsPart": "Aviyonik Parça Ekle",
+      "innerTubeTitle": "İç Tüp Yapılandırması",
+      "innerTubeNotesLabel": "İç tüp notları:",
+      "bulkheadTitle": "Bölme Yapılandırması",
+      "engineBlockTitle": "Motor Bloğu Yapılandırması",
+      "engineBlockNotesLabel": "Motor bloğu notları:",
+      "thicknessMm": "Kalınlık (mm)",
+      "screwHoles": "Vida Deliği Sayısı:",
+      "bulkheadNotesLabel": "Bölme notları:",
+      "parachuteTitle": "Paraşüt Yapılandırması",
+      "canopyTab": "Kanopi",
+      "shroudLinesTab": "Taşıyıcı ipler",
+      "shockCordTitle": "Şok Kordonu Yapılandırması",
+      "massComponentTitle": "Kütle Bileşeni Yapılandırması",
+      "avionicsTitle": "Aviyonik Parça Yapılandırması",
+      "finParameterTitle": "Kanat Yapılandırması",
+      "finsAddTitle": "Kanat (Fin) Ekle",
+      "addFin": "Kanat Ekle",
+      "parentBodyTitle": "Ebeveyn Gövde Seçimi",
+      "parentBodyPrompt": "İç bileşen eklemek için hangi gövde tüpünü seçmek istiyorsunuz?",
+      "customMaterialTitle": "Özel Malzeme Ekle",
+      "customMaterialStrengthSection": "Mukavemet Özellikleri (Opsiyonel)",
+      "yieldStrength": "Akma Mukavemeti (MPa):",
+      "tensileStrength": "Çekme Mukavemeti (MPa):",
+      "compressiveStrength": "Basma Mukavemeti (MPa):",
+      "youngModulus": "Elastisite Modülü (GPa):",
+      "shearModulus": "Kayma Modülü (GPa):",
+      "poissonRatio": "Poisson Oranı:",
+      "materialName": "Malzeme Adı:",
+      "materialNamePh": "Örn: Karbon-Kevlar Mix",
+      "placeholderEg": "Örn:",
+      "customFinTitle": "Özel Fin Tasarımı",
+      "axisY": "Y Ekseni (cm)",
+      "axisX": "X Ekseni (cm)",
+      "pointCoordinates": "Nokta Koordinatları",
+      "resetShape": "Şekli Sıfırla",
+      "saveShape": "Şekli Kaydet",
+      "parachuteNotesLabel": "Paraşüt notları:",
+      "parachuteNotesPlaceholder": "Örn: katlama veya açılma notları",
+      "shockCordNotesLabel": "Şok kordonu notları:",
+      "shockCordNotesPlaceholder": "Örn: bağlantı veya montaj notları",
+      "shockCordLengthHint": "İki üçgen arasındaki çizgi uzunluğu",
+      "verticalPositionCm": "Dikey Konum (cm)",
+      "massComponentNotesLabel": "Kütle bileşeni notları:",
+      "massNotesPlaceholder": "Örn: ağırlıklandırma veya denge notları",
+      "avionicsNotesLabel": "Aviyonik parça notları:",
+      "avionicsNotesPlaceholder": "Örn: bağlantı veya programlama notları",
+      "tabGeneral": "Genel",
+      "nameLabel": "İsim:",
+      "previewLabel": "Önizleme:",
+      "previewShapeHint": "Şekil önizlemesi anlık olarak güncellenir",
+      "avionicsNamePlaceholder": "Aviyonik Parça",
+      "shapeOptionRectangle": "Kare/Dikdörtgen",
+      "shapeOptionCircle": "Çember",
+      "shapeOptionTriangle": "Üçgen",
+      "shapeOptionPentagon": "Beşgen",
+      "shapeOptionHexagon": "Altıgen",
+      "finGeneralSettings": "Genel Ayarlar",
+      "finCount": "Fin Sayısı:",
+      "finParentBodySelect": "Gövde Seçimi:",
+      "finNoBodyOption": "Gövde bulunamadı",
+      "finType": "Fin Tipi:",
+      "finTabGeneral": "Genel",
+      "finTabShapePosition": "Şekil ve Konum",
+      "finTabMaterial": "Malzeme",
+      "finTabProperties": "Özellikler ve Notlar",
+      "finShapePositionHeading": "Şekil ve Konum",
+      "finsModalSection": "Kanat Ekle",
+      "finOpenDrawer": "Çizim Aracını Aç",
+      "finCustomShapeHeading": "Özel Fin Şekli",
+      "finStructuralProps": "Yapısal Özellikler",
+      "finCrossSection": "Fin Kesiti:",
+      "finCrossSquare": "Kare",
+      "finCrossRounded": "Yuvarlak",
+      "finCrossAirfoil": "Airfoil",
+      "finCalculatedProps": "Hesaplanan Özellikler",
+      "finTotalWeight": "Toplam Ağırlık:",
+      "finSurfaceArea": "Yüzey Alanı (Tek Fin):",
+      "finNotesLabel": "Bu fin seti için notlar:",
+      "finNotesPlaceholder": "Örn: Ek güçlendirme veya montaj yönergeleri",
+      "finTypeCustom": "Özel Şekil",
+      "engineModalTitle": "Motor Yapılandırması",
+      "engineTabSearch": "Motor Seçimi",
+      "engineTabDimensions": "Fiziksel Boyutlar",
+      "engineTabPerformance": "Performans",
+      "engineTabProperties": "Özellikler ve Notlar",
+      "engineSearchHeading": "Motor Arama",
+      "engineNameSearch": "Motor İsmi:",
+      "engineNameSearchPh": "Örn: E11J, AT E11J, F20",
+      "engineManufacturer": "Üretici:",
+      "engineManufacturerAll": "Tüm üreticiler",
+      "engineSearchBtn": "Motor Ara",
+      "engineFoundMotors": "Bulunan Motorlar:",
+      "engineSelectCustom": "Özel Motor / Seçim Yapın...",
+      "enginePhysicalHeading": "Fiziksel Boyutlar",
+      "enginePerformanceHeading": "Performans Verileri",
+      "enginePropellantWeightLabel": "Yakıt Ağırlığı (g):",
+      "engineAvgThrustLabel": "Ortalama İtki (N):",
+      "engineMaxThrustLabel": "Maksimum İtki (N):",
+      "engineTotalImpulseInputLabel": "Toplam İtki (Ns):",
+      "engineBurnTimeLabel": "Yanma Süresi (s):",
+      "engineDelayLabel": "Gecikme Süresi (s):",
+      "engineMotorOffsetHelp": "0 = kuyruk kenarından yarı motor uzunluğu (varsayılan). Pozitif değer motoru buruna doğru kaydırır (OpenRocket’taki eksenel konuma benzer).",
+      "engineCalculatedHeading": "Hesaplanan Özellikler",
+      "engineDisplayTotalImpulse": "Toplam İtki (Ns):",
+      "engineThrustToWeightLabel": "İtki-Ağırlık Oranı:",
+      "engineNotesLabel": "Motor notları:",
+      "engineNotesPlaceholder": "Örn: test sonuçları, kurulum veya güvenlik notları"
+    },
+    "materialOptions": {
+      "plasticAbs": "Plastik (ABS)",
+      "aluminum": "Alüminyum",
+      "carbonFiber": "Karbon Fiber",
+      "fiberglass": "Fiberglass",
+      "foam": "Köpük",
+      "cardboard": "Karton",
+      "custom": "Kendi Malzemeni Ekle..."
+    },
+    "finishOptions": {
+      "smooth": "Pürüzsüz",
+      "sanded": "Zımparalı",
+      "rough": "Pürüzlü/Boyasız"
+    },
+    "pdf": {
+      "downloading": "İndiriliyor...",
+      "reportTitle": "LaunchRPA Tasarım Raporu",
+      "totalProperties": "Roketin Toplam Özellikleri",
+      "parameter": "Parametre",
+      "value": "Değer",
+      "totalWeight": "Toplam Ağırlık",
+      "overallCd": "Genel CD Çarpanı",
+      "maxVelocity": "Maksimum Hız",
+      "maxAltitude": "Maksimum Yükseklik",
+      "noseParams": "Burun Konisi Parametreleri",
+      "label": "Etiket",
+      "type": "Tip",
+      "length": "Uzunluk",
+      "diameter": "Çap",
+      "wallThickness": "Duvar Kalınlığı",
+      "material": "Malzeme",
+      "finish": "Yüzey",
+      "noseNotes": "Burun konisi notları",
+      "bodyComponents": "Gövde bileşenleri",
+      "component": "Bileşen",
+      "bodyLength": "Uzunluk",
+      "bodyDiameter": "Çap",
+      "wallThicknessShort": "Duvar kalınlığı",
+      "surface": "Yüzey",
+      "notesTitle": "{{name}} notları",
+      "fins": "Kanatlar",
+      "finSet": "Kanat seti",
+      "finType": "Tip",
+      "count": "Adet",
+      "rootChord": "Kök kord",
+      "tipChord": "Uç kord",
+      "finHeight": "Yükseklik",
+      "thickness": "Kalınlık",
+      "engineParams": "Motor parametreleri",
+      "totalWeightEngine": "Toplam ağırlık",
+      "propellantWeight": "Yakıt ağırlığı",
+      "thrust": "İtki",
+      "burnTime": "Yanma süresi",
+      "delay": "Gecikme",
+      "engineNotes": "Motor notları",
+      "internalComponents": "İç bileşenler",
+      "weight": "Ağırlık",
+      "pageOf": "Sayfa {{current}} / {{total}}",
+      "analysisTitle": "LaunchRPA Analiz Raporu",
+      "trajectoryChartsTitle": "Yörünge analizi grafikleri",
+      "launchConditionsTableTitle": "Fırlatma koşulları",
+      "weightTableTitle": "Parça ağırlıkları",
+      "partNameCol": "Parça adı",
+      "weightCol": "Ağırlık",
+      "totalWeightRow": "Toplam ağırlık",
+      "cdTableTitle": "CD analiz sonuçları",
+      "cdNoseType": "Seçilen burun tipi",
+      "cdAvgSubsonic": "Ortalama CD (Subsonik)",
+      "cdMaxTransonic": "Maksimum CD (Transonik)",
+      "axisValue": "Değer",
+      "axisTime": "Zaman (s)"
+    }
+  }
+}

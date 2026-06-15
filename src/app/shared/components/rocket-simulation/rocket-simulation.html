@@ -1,0 +1,68 @@
+<div class="simulation-container" [class.simulation-container--embedded]="!showHeader">
+  <div class="simulation-header" *ngIf="showHeader">
+    <h3>2D Rocket Simulation</h3>
+    <p>Real-time visualization of rocket trajectory</p>
+  </div>
+  
+  <div class="simulation-canvas-container">
+    <div #simulationCanvas class="simulation-canvas"></div>
+  </div>
+  
+  <div class="video-player-controls">
+    <div class="player-main-controls">
+      <button 
+        class="player-btn play-btn" 
+        (click)="play()" 
+        [disabled]="isPlaying || isAtEnd"
+        title="Play">
+        <i class="bi bi-play-fill"></i>
+      </button>
+      <button 
+        class="player-btn pause-btn" 
+        (click)="pause()" 
+        [disabled]="!isPlaying"
+        title="Pause">
+        <i class="bi bi-pause-fill"></i>
+      </button>
+      <button 
+        class="player-btn reset-btn" 
+        (click)="reset()"
+        title="Reset">
+        <i class="bi bi-arrow-clockwise"></i>
+      </button>
+    </div>
+    
+    <div class="player-time-controls">
+      <div class="time-display">{{ currentTime.toFixed(1) }}s</div>
+      <div class="progress-container">
+        <input 
+          type="range" 
+          id="timeControl" 
+          [min]="0" 
+          [max]="maxTimeIndex" 
+          [value]="currentTimeIndex" 
+          (input)="onTimeChange($event)"
+          class="progress-slider">
+        <div class="progress-bar">
+          <div class="progress-fill" [style.width.%]="progress"></div>
+        </div>
+      </div>
+      <div class="total-time">{{ endSimulationTimeLabel }}s</div>
+    </div>
+    
+    <div class="player-speed-controls">
+      <label class="speed-select-label" for="playbackSpeedSelect">Speed</label>
+      <select
+        id="playbackSpeedSelect"
+        name="playbackSpeed"
+        class="speed-select"
+        [ngModelOptions]="{ standalone: true }"
+        [ngModel]="playbackSpeed"
+        (ngModelChange)="setPlaybackSpeed($event)"
+        title="Playback speed">
+        <option *ngFor="let opt of playbackSpeedOptions" [ngValue]="opt">{{ opt }}x</option>
+      </select>
+    </div>
+  </div>
+  
+</div>

@@ -1,0 +1,118 @@
+<nav class="navbar" [class.hidden]="isModalOpen">
+  <div class="navbar-container">
+    <div class="navbar-brand-row">
+      <div class="navbar-brand">
+        <div class="brand-link">
+          <img [src]="logoSrc" alt="213 Technic Logo" class="navbar-logo">
+          <div class="navbar-title">
+            <h1>LauncRPA &amp; Design</h1>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="navbar-toolbar-row">
+      <div class="navbar-toolbar-left">
+        <div class="navbar-toolbar-actions">
+          <button
+            type="button"
+            class="toolbar-pill-btn"
+            (click)="openAnalysisTool('launch', $event)"
+            [attr.title]="'navbar.launchConditions' | translate">
+            <i class="bi bi-cloud-sun" aria-hidden="true"></i>
+            <span>{{ 'navbar.launchConditions' | translate }}</span>
+          </button>
+
+          <div class="analysis-hub" [class.is-open]="analysisMenuOpen">
+            <button
+              type="button"
+              class="toolbar-pill-btn analysis-hub-trigger"
+              (click)="toggleAnalysisHub($event)"
+              [attr.aria-expanded]="analysisMenuOpen"
+              [attr.aria-haspopup]="true">
+              <i class="bi bi-grid-1x2-fill" aria-hidden="true"></i>
+              <span>{{ 'navbar.analysisMenu' | translate }}</span>
+              <i class="bi bi-chevron-down analysis-hub-chevron" aria-hidden="true"></i>
+            </button>
+
+            <div
+              class="analysis-hub-panel"
+              *ngIf="analysisMenuOpen"
+              role="menu"
+              (click)="$event.stopPropagation()">
+            <div class="analysis-hub-section">
+              <span class="analysis-hub-heading">{{ 'navbar.menuSetup' | translate }}</span>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('weights', $event)">
+                <i class="bi bi-speedometer2" aria-hidden="true"></i>
+                <span>{{ 'navbar.partWeights' | translate }}</span>
+              </button>
+            </div>
+
+            <div class="analysis-hub-section">
+              <span class="analysis-hub-heading">{{ 'navbar.menuFlight' | translate }}</span>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('trajectory', $event)">
+                <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+                <span>{{ 'navbar.trajectoryAnalysis' | translate }}</span>
+              </button>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('trajectory2d', $event)">
+                <i class="bi bi-play-circle" aria-hidden="true"></i>
+                <span>{{ 'navbar.trajectory2dSimulation' | translate }}</span>
+              </button>
+            </div>
+
+            <div class="analysis-hub-section">
+              <span class="analysis-hub-heading">{{ 'navbar.menuAero' | translate }}</span>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('cd', $event)">
+                <i class="bi bi-layers" aria-hidden="true"></i>
+                <span>{{ 'navbar.cdAnalysis' | translate }}</span>
+              </button>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('stability', $event)">
+                <i class="bi bi-arrows-collapse" aria-hidden="true"></i>
+                <span>{{ 'navbar.stabilityAnalysis' | translate }}</span>
+              </button>
+            </div>
+
+            <div class="analysis-hub-section">
+              <span class="analysis-hub-heading">{{ 'navbar.menuStructure' | translate }}</span>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('buckling', $event)">
+                <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+                <span>{{ 'navbar.bucklingAnalysis' | translate }}</span>
+              </button>
+              <button type="button" class="analysis-hub-item" role="menuitem" (click)="openAnalysisTool('bucklingSim', $event)">
+                <i class="bi bi-camera-video" aria-hidden="true"></i>
+                <span>{{ 'navbar.bucklingSimulation' | translate }}</span>
+              </button>
+            </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="navbar-right">
+        <div class="dropdown unit-system-dropdown" (mouseenter)="showUnitSystemDropdown($event); cancelHideDropdown()" (mouseleave)="hideDropdown('unitSystem')">
+          <a class="nav-link unit-system-trigger" href="#" (click)="$event.preventDefault()">
+            <span class="nav-text">{{ getUnitSystemDisplayName(currentUnitSystem, false) }}</span>
+            <i class="bi bi-chevron-down dropdown-icon" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <div class="language-switcher">
+          <button
+            class="lang-btn"
+            [class.active]="currentLanguage === 'en'"
+            (click)="switchLanguage('en')"
+            title="English">
+            EN
+          </button>
+          <button
+            class="lang-btn"
+            [class.active]="currentLanguage === 'tr'"
+            (click)="switchLanguage('tr')"
+            title="Türkçe">
+            TR
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>

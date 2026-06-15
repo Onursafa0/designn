@@ -1,0 +1,139 @@
+{
+  "name": "roket-simulasyonu",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "build:dev": "ng build --configuration development",
+    "preview": "ng build --configuration development && npx --yes http-server \"dist/roket-simulasyonu/browser\" -a 0.0.0.0 -p 8080 -c-1 -o",
+    "preview:prod": "ng build --configuration production && npx --yes http-server \"dist/roket-simulasyonu/browser\" -a 0.0.0.0 -p 8080 -c-1 -o",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "electron": "electron .",
+    "electron-dev": "ng build && electron .",
+    "build-electron": "ng build --configuration production && electron-builder",
+    "build-portable": "ng build --configuration production && electron-builder --win portable",
+    "build-single-exe": "ng build --configuration production && electron-builder --win portable --config.compression=maximum",
+    "build-standalone": "ng build --configuration production && electron-builder --win portable --config.asar=true --config.compression=maximum",
+    "build-standalone-ps": "powershell -ExecutionPolicy Bypass -File ./build-standalone.ps1",
+    "package": "ng build --configuration production && electron-packager . RoketSimulasyonu --platform=win32 --arch=x64 --out=dist-packaged --overwrite --icon=public/icon.ico"
+  },
+  "prettier": {
+    "overrides": [
+      {
+        "files": "*.html",
+        "options": {
+          "parser": "angular"
+        }
+      }
+    ]
+  },
+  "private": true,
+  "main": "electron.js",
+  "homepage": "./",
+  "dependencies": {
+    "@angular/animations": "^20.1.7",
+    "@angular/cdk": "^20.2.8",
+    "@angular/common": "^20.0.0",
+    "@angular/compiler": "^20.0.0",
+    "@angular/core": "^20.0.0",
+    "@angular/forms": "^20.0.0",
+    "@angular/platform-browser": "^20.0.0",
+    "@angular/router": "^20.0.0",
+    "@ngx-translate/core": "^17.0.0",
+    "@ngx-translate/http-loader": "^17.0.0",
+    "@types/chart.js": "^2.9.41",
+    "@types/jspdf": "^1.3.3",
+    "@types/matter-js": "^0.20.0",
+    "@types/p5": "^1.7.6",
+    "@types/three": "^0.180.0",
+    "better-sqlite3": "^12.4.1",
+    "bootstrap-icons": "^1.13.1",
+    "chart.js": "^4.5.0",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.1",
+    "jspdf-autotable": "^5.0.2",
+    "matter-js": "^0.20.0",
+    "ng2-charts": "^8.0.0",
+    "p5": "^2.0.5",
+    "rxjs": "~7.8.0",
+    "three": "^0.180.0",
+    "three-stdlib": "^2.36.0",
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
+  },
+  "devDependencies": {
+    "@angular/build": "^20.0.4",
+    "@angular/cli": "^20.0.4",
+    "@angular/compiler-cli": "^20.0.0",
+    "@types/jasmine": "~5.1.0",
+    "electron": "^32.0.0",
+    "electron-builder": "^25.0.0",
+    "electron-packager": "^17.1.2",
+    "jasmine-core": "~5.7.0",
+    "karma": "~6.4.0",
+    "karma-chrome-launcher": "~3.2.0",
+    "karma-coverage": "~2.2.0",
+    "karma-jasmine": "~5.1.0",
+    "karma-jasmine-html-reporter": "~2.1.0",
+    "typescript": "~5.8.2"
+  },
+  "build": {
+    "appId": "com.roket-simulasyonu.app",
+    "productName": "Roket Simulasyonu",
+    "directories": {
+      "output": "dist-electron"
+    },
+    "files": [
+      "dist/roket-simulasyonu/**/*",
+      "electron.js",
+      "public/icon.ico",
+      "package.json",
+      "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+      "!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}",
+      "!**/node_modules/*.d.ts",
+      "!**/node_modules/.bin",
+      "!**/*.{iml,o,hprof,orig,pyc,pyo,rbc,swp,csproj,sln,xproj}",
+      "!.editorconfig",
+      "!**/._*",
+      "!**/{.DS_Store,.git,.hg,.svn,CVS,RCS,SCCS,.gitignore,.gitattributes}",
+      "!**/{__pycache__,thumbs.db,.flowconfig,.idea,.vs,.nyc_output}",
+      "!**/{appveyor.yml,.travis.yml,circle.yml}",
+      "!**/{npm-debug.log,yarn.lock,.yarn-integrity,.yarn-metadata.json}"
+    ],
+    "asar": true,
+    "asarUnpack": [
+      "node_modules/better-sqlite3/**/*"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "public/icon.ico",
+      "sign": false,
+      "signingHashAlgorithms": [],
+      "signDlls": false,
+      "signAndEditExecutable": false,
+      "verifyUpdateCodeSignature": false,
+      "requestedExecutionLevel": "asInvoker",
+      "publisherName": null
+    },
+    "portable": {
+      "artifactName": "LaunchRPA Design.exe",
+      "requestExecutionLevel": "user"
+    },
+    "compression": "maximum",
+    "removePackageScripts": true,
+    "removePackageKeywords": true,
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    }
+  }
+}

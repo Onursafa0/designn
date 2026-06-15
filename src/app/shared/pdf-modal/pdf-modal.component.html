@@ -1,0 +1,24 @@
+<div class="pdf-modal-overlay" *ngIf="isOpen" (click)="onBackdropClick($event)">
+  <div class="pdf-modal-container">
+    <div class="pdf-modal-header">
+      <h3 class="pdf-modal-title">Kullanıcı Kılavuzu & Yasal Bilgiler</h3>
+      <button class="pdf-modal-close" (click)="onClose()" aria-label="Kapat">
+        <i class="bi bi-x-lg"></i>
+      </button>
+    </div>
+    
+    <div class="pdf-modal-content">
+      <div class="pdf-viewer-container" *ngFor="let pdf of pdfFiles; let i = index">
+        <div class="pdf-title">{{ pdf.title }}</div>
+        <div class="pdf-viewer">
+          <iframe 
+            [src]="getSafeUrl(pdf.path)" 
+            [title]="pdf.title"
+            class="pdf-iframe"
+            frameborder="0">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

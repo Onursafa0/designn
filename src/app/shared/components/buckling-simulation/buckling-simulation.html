@@ -1,0 +1,70 @@
+<div class="simulation-container">
+  <div class="simulation-header">
+    <h3>{{ 'buckling-simulation.title' | translate }}</h3>
+    <p>{{ 'designStudio.bucklingSimulationModal.subtitle' | translate }}</p>
+  </div>
+
+  <div class="simulation-content simulation-content--design">
+    <div class="canvas-container">
+      <canvas #simulationCanvas class="simulation-canvas" aria-hidden="true"></canvas>
+    </div>
+
+    <div class="controls-panel controls-panel--readonly">
+      <div class="simulation-info">
+        <div class="info-item">
+          <span class="info-label">{{ 'designStudio.bucklingSimulationModal.designLoad' | translate }}:</span>
+          <span class="info-value">{{ results.Pa_N.toFixed(0) }} N</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">{{ 'buckling-simulation.criticalLoad' | translate }}:</span>
+          <span class="info-value">{{ results.Pcr.toFixed(0) }} N</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">{{ 'buckling-simulation.loadRatio' | translate }}:</span>
+          <span class="info-value" [class.danger]="isBucklingState">
+            {{ loadRatioDisplay.toFixed(2) }}
+          </span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">{{ 'buckling-simulation.status' | translate }}:</span>
+          <span class="info-value" [class.safe]="!isBucklingState" [class.danger]="isBucklingState">
+            {{
+              isBucklingState
+                ? ('buckling-simulation.buckling' | translate)
+                : ('buckling-simulation.safe' | translate)
+            }}
+          </span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">{{ 'designStudio.bucklingSimulationModal.thickness' | translate }}:</span>
+          <span class="info-value">{{ results.t_min_mm.toFixed(3) }} mm</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">{{ 'designStudio.bucklingSimulationModal.bucklingDeformation' | translate }}:</span>
+          <span class="info-value">{{ results.delta_buckling_mm.toFixed(3) }} mm</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="simulation-legend">
+    <h4>{{ 'buckling-simulation.legend.title' | translate }}</h4>
+    <div class="legend-items">
+      <div class="legend-item">
+        <div class="legend-color safe"></div>
+        <span>{{ 'buckling-simulation.legend.safeZone' | translate }}</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-color warning"></div>
+        <span>{{ 'buckling-simulation.legend.warningZone' | translate }}</span>
+      </div>
+      <div class="legend-item">
+        <div class="legend-color danger"></div>
+        <span>{{ 'buckling-simulation.legend.bucklingZone' | translate }}</span>
+      </div>
+    </div>
+    <p class="legend-description">
+      {{ 'designStudio.bucklingSimulationModal.legendDescription' | translate }}
+    </p>
+  </div>
+</div>
